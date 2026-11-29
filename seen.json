@@ -34,11 +34,6 @@
 "_warm:US SEC EDGAR 19b-4": "2026-11-07T03:34:50Z",
 "_warm:US SEC EDGAR 424B": "2026-11-07T03:34:50Z",
 "_warm:US OCC": "2026-11-13T00:51:14Z",
-"trend:ni-hao-cat:20261115": "2026-11-15T16:38:26Z",
-"trend:macca-the-gator-2:20261115": "2026-11-15T20:04:48Z",
-"price:bitway:20261115:up": "2026-11-15T20:16:47Z",
-"price:aster-2:20261115:up": "2026-11-15T21:03:50Z",
-"price:bitway:20261115:down": "2026-11-15T21:03:50Z",
 "price:aster-2:20261115:down": "2026-11-15T22:01:25Z",
 "price:bitway:20261116:down": "2026-11-16T00:07:43Z",
 "trend:ni-hao-cat:20261116": "2026-11-16T01:16:56Z",
@@ -204,5 +199,6 @@
 "trend:world-liberty-financial:20261129": "2026-11-29T04:58:18Z",
 "trend:pumpchan:20261129": "2026-11-29T13:56:18Z",
 "trend:evaa-protocol:20261129": "2026-11-29T15:05:47Z",
-"trend:pepe-intelligence:20261129": "2026-11-29T15:39:59Z"
+"trend:pepe-intelligence:20261129": "2026-11-29T15:39:59Z",
+"price:rain:20261129:up": "2026-11-29T21:59:50Z"
 }
