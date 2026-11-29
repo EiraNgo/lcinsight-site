@@ -226,5 +226,29 @@
    "mcap_rank": 39
   },
   "found": "2026-11-29T21:59:50Z"
+ },
+ {
+  "id": "trend:fight-2:20261129",
+  "kind": "trending",
+  "hint": "FIGHT (FIGHT) trending #3 on CoinGecko, +364.7% 24h",
+  "source": "https://www.coingecko.com/en/coins/fight-2",
+  "data": {
+   "ch24": 364.73850806641883
+  },
+  "found": "2026-11-29T22:57:13Z"
+ },
+ {
+  "id": "hack:POTS Money:1795910400",
+  "kind": "hack",
+  "hint": "POTS Money hacked/exploited, ~$5.7M (Key Compromise)",
+  "source": "https://defillama.com/hacks",
+  "data": {
+   "amount": 5724519,
+   "chain": [
+    "BSC"
+   ],
+   "technique": "Private Key Compromised"
+  },
+  "found": "2026-11-29T22:57:13Z"
  }
 ]
