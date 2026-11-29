@@ -34,10 +34,6 @@
 "_warm:US SEC EDGAR 19b-4": "2026-11-07T03:34:50Z",
 "_warm:US SEC EDGAR 424B": "2026-11-07T03:34:50Z",
 "_warm:US OCC": "2026-11-13T00:51:14Z",
-"price:aster-2:20261114:down": "2026-11-14T20:01:45Z",
-"hack:Kava Lend:1794614400": "2026-11-14T20:59:09Z",
-"trend:aster-2:20261114": "2026-11-14T22:54:05Z",
-"trend:uniswap:20261115": "2026-11-15T01:01:53Z",
 "trend:kava:20261115": "2026-11-15T06:57:20Z",
 "trend:identity-md:20261115": "2026-11-15T13:01:14Z",
 "trend:gato-the-cat:20261115": "2026-11-15T13:13:16Z",
@@ -207,5 +203,7 @@
 "price:bitway:20261128:down": "2026-11-28T14:11:48Z",
 "trend:pumpchan:20261128": "2026-11-28T14:11:48Z",
 "trend:variational-x:20261128": "2026-11-28T14:58:22Z",
-"price:world-liberty-financial:20261128:up": "2026-11-28T19:02:19Z"
+"price:world-liberty-financial:20261128:up": "2026-11-28T19:02:19Z",
+"price:world-liberty-financial:20261129:down": "2026-11-29T04:58:18Z",
+"trend:world-liberty-financial:20261129": "2026-11-29T04:58:18Z"
 }

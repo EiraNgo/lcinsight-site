@@ -1,51 +1,5 @@
 [
  {
-  "id": "price:pieverse:20261125:up",
-  "kind": "price",
-  "hint": "Pieverse (PIEVERSE) +2.3% in 1h, +25.8% in 24h, now $3.73",
-  "source": "https://www.coingecko.com/en/coins/pieverse",
-  "data": {
-   "h1": 2.2632,
-   "h24": 25.79603,
-   "price": 3.73,
-   "mcap_rank": 67
-  },
-  "found": "2026-11-25T19:37:56Z"
- },
- {
-  "id": "price:pieverse:20261126:up",
-  "kind": "price",
-  "hint": "Pieverse (PIEVERSE) +4.0% in 1h, +30.9% in 24h, now $3.84",
-  "source": "https://www.coingecko.com/en/coins/pieverse",
-  "data": {
-   "h1": 3.9701,
-   "h24": 30.92773,
-   "price": 3.84,
-   "mcap_rank": 67
-  },
-  "found": "2026-11-26T02:35:56Z"
- },
- {
-  "id": "trend:venice-token:20261126",
-  "kind": "trending",
-  "hint": "Venice Token (VVV) trending #1 on CoinGecko, +21.6% 24h",
-  "source": "https://www.coingecko.com/en/coins/venice-token",
-  "data": {
-   "ch24": 21.63863707581643
-  },
-  "found": "2026-11-26T02:35:56Z"
- },
- {
-  "id": "trend:pieverse:20261126",
-  "kind": "trending",
-  "hint": "Pieverse (PIEVERSE) trending #3 on CoinGecko, +31.3% 24h",
-  "source": "https://www.coingecko.com/en/coins/pieverse",
-  "data": {
-   "ch24": 31.30421236209121
-  },
-  "found": "2026-11-26T02:35:56Z"
- },
- {
   "id": "price:bitway:20261126:up",
   "kind": "price",
   "hint": "Bitway (BTW) +5.3% in 1h, +25.3% in 24h, now $0.993171",
@@ -259,5 +213,28 @@
    "mcap_rank": 92
   },
   "found": "2026-11-28T19:02:19Z"
+ },
+ {
+  "id": "price:world-liberty-financial:20261129:down",
+  "kind": "price",
+  "hint": "World Liberty Financial (WLFI) -0.4% in 1h, -34.4% in 24h, now $0.01728845",
+  "source": "https://www.coingecko.com/en/coins/world-liberty-financial",
+  "data": {
+   "h1": -0.4193,
+   "h24": -34.39871,
+   "price": 0.01728845,
+   "mcap_rank": 91
+  },
+  "found": "2026-11-29T04:58:18Z"
+ },
+ {
+  "id": "trend:world-liberty-financial:20261129",
+  "kind": "trending",
+  "hint": "World Liberty Financial (WLFI) trending #1 on CoinGecko, -36.4% 24h",
+  "source": "https://www.coingecko.com/en/coins/world-liberty-financial",
+  "data": {
+   "ch24": -36.42987542538347
+  },
+  "found": "2026-11-29T04:58:18Z"
  }
 ]
