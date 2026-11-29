@@ -1,18 +1,5 @@
 [
  {
-  "id": "price:bitway:20261126:up",
-  "kind": "price",
-  "hint": "Bitway (BTW) +5.3% in 1h, +25.3% in 24h, now $0.993171",
-  "source": "https://www.coingecko.com/en/coins/bitway",
-  "data": {
-   "h1": 5.2601,
-   "h24": 25.30002,
-   "price": 0.993171,
-   "mcap_rank": 52
-  },
-  "found": "2026-11-26T05:05:07Z"
- },
- {
   "id": "trend:pepe-wojak:20261126",
   "kind": "trending",
   "hint": "Pepe Wojak (PEJAK) trending #1 on CoinGecko, +222.2% 24h",
@@ -236,5 +223,15 @@
    "ch24": -36.42987542538347
   },
   "found": "2026-11-29T04:58:18Z"
+ },
+ {
+  "id": "trend:pumpchan:20261129",
+  "kind": "trending",
+  "hint": "PumpChan (PUMPCHAN) trending #3 on CoinGecko, -16.6% 24h",
+  "source": "https://www.coingecko.com/en/coins/pumpchan",
+  "data": {
+   "ch24": -16.585613124928894
+  },
+  "found": "2026-11-29T13:56:18Z"
  }
 ]
