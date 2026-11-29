@@ -1,15 +1,5 @@
 [
  {
-  "id": "trend:non-playable-shiba:20261126",
-  "kind": "trending",
-  "hint": "Non-Playable Shiba (NPS) trending #2 on CoinGecko, +31.3% 24h",
-  "source": "https://www.coingecko.com/en/coins/non-playable-shiba",
-  "data": {
-   "ch24": 31.32678042170658
-  },
-  "found": "2026-11-26T15:36:28Z"
- },
- {
   "id": "trend:pepe-intelligence:20261126",
   "kind": "trending",
   "hint": "Pepe Intelligence (PEI) trending #3 on CoinGecko, -21.1% 24h",
@@ -223,5 +213,15 @@
    "ch24": 77.03130883024404
   },
   "found": "2026-11-29T15:05:47Z"
+ },
+ {
+  "id": "trend:pepe-intelligence:20261129",
+  "kind": "trending",
+  "hint": "Pepe Intelligence (PEI) trending #2 on CoinGecko, +139.7% 24h",
+  "source": "https://www.coingecko.com/en/coins/pepe-intelligence",
+  "data": {
+   "ch24": 139.67228327110962
+  },
+  "found": "2026-11-29T15:39:59Z"
  }
 ]
