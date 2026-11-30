@@ -1,5 +1,73 @@
 [
 {
+"slug": "all-four-crypto-etf-groups-lost-money-in-november-6-91b",
+"url": "https://lcinsight.net/news/investors-pulled-a-net-6-91-billion-from-bitcoin-ether-solana-and-xrp.html",
+"title": "Investors pulled a net $6.91 billion from bitcoin, ether, Solana and XRP ETFs in November",
+"dek": "With one trading day left, all four groups of U.S. spot crypto funds tracked by CoinMarketCap are in the red for the month. Ether funds have now lost $2.70 billion in two months, their worst two-month run in the data.",
+"category": "ETFs",
+"guide": false,
+"hot": true,
+"published": "2026-11-30T07:00:00-05:00",
+"image": "https://lcinsight.net/og/all-four-crypto-etf-groups-lost-money-in-november-6-91b.jpg",
+"hashtags": [
+"#ETF",
+"#FundFlows",
+"#Bitcoin",
+"#Ether",
+"#Solana"
+],
+"x_thread": [
+"🏦 Investors pulled a net $6.91 billion from bitcoin, ether, Solana and XRP ETFs in November\n\nWith one trading day left, all four groups of U.S. spot crypto funds tracked by CoinMarketCap are in the red for the month.",
+"U.S. spot crypto ETFs had net outflows of $6.91 billion in November through Friday, November 27, in CoinMarketCap's monthly data: bitcoin $5.65 billion, ether $1.18 billion, Solana $50.5 million and XRP $24.3 million.",
+"Spot ether ETFs lost $1.52 billion in October and $1.18 billion in November. The $2.70 billion two-month total is the largest in CoinMarketCap's ether series, which starts in July 2024.",
+"XRP funds are set for their first losing month since March. Solana funds are on their second straight losing month.",
+"Full story, with every source 👇\nhttps://lcinsight.net/news/investors-pulled-a-net-6-91-billion-from-bitcoin-ether-solana-and-xrp.html\n#ETF #FundFlows"
+]
+},
+{
+"slug": "rain-jumps-56-percent-in-an-hour-off-record-low-15m-traded",
+"url": "https://lcinsight.net/news/rain-token-jumps-56-percent-in-one-hour-six-hours-after-a-record-low.html",
+"title": "Rain token jumps 56% in one hour, six hours after a record low, on thin trading",
+"dek": "The prediction market token is up about 53% in 24 hours on CoinGecko, yet still 84% below its August record. Only $15.6 million traded in a day, mostly on three exchanges, and no cause is on the record.",
+"category": "Markets",
+"guide": false,
+"hot": false,
+"published": "2026-11-30T07:00:00-05:00",
+"image": "https://lcinsight.net/og/rain-jumps-56-percent-in-an-hour-off-record-low-15m-traded.jpg",
+"hashtags": [
+"#Rain",
+"#RAIN",
+"#Arbitrum",
+"#PredictionMarkets",
+"#Markets"
+]
+},
+{
+"slug": "rumor-vs-record-ai-lab-cracked-rsa-no-public-record",
+"url": "https://lcinsight.net/news/rumor-vs-record-no-public-proof-an-ai-lab-cracked-2048-bit-rsa-or.html",
+"title": "Rumor vs record: no public proof an AI lab cracked 2048-bit RSA or bitcoin's signatures",
+"dek": "Posts claiming an AI lab broke 2048-bit RSA spread over the weekend. We checked two of them against Anthropic's own research pages. Neither is backed by a public record.",
+"category": "Security",
+"guide": false,
+"hot": true,
+"published": "2026-11-30T07:00:00-05:00",
+"image": "https://lcinsight.net/og/rumor-vs-record-ai-lab-cracked-rsa-no-public-record.jpg",
+"hashtags": [
+"#RumorCheck",
+"#Bitcoin",
+"#AI",
+"#Security",
+"#PostQuantum"
+],
+"x_thread": [
+"🚨 Rumor vs record: no public proof an AI lab cracked 2048-bit RSA or bitcoin's signatures\n\nPosts claiming an AI lab broke 2048-bit RSA spread over the weekend. We checked two of them against Anthropic's own research pages. Neither is backed by a public record.",
+"Anthropic's research team page lists no post between November 17 and November 30, 2026. Its latest is from November 16, on disclosure timelines.",
+"Its July 28, 2026 cryptography post reports research attacks on a post-quantum candidate and a cut-down AES, and says neither has a practical impact on today's systems.",
+"Its October 16 post on how old NIST curves were made says it is not a break. It does not mention secp256k1, the curve bitcoin uses. Bitcoin was up 1.0% in 24 hours at 6:45 a.m. ET Monday.",
+"Full story, with every source 👇\nhttps://lcinsight.net/news/rumor-vs-record-no-public-proof-an-ai-lab-cracked-2048-bit-rsa-or.html\n#RumorCheck #Bitcoin"
+]
+},
+{
 "slug": "euler-eul-nearly-doubles-from-record-low-115m-traded-two-thirds-upbit",
 "url": "https://lcinsight.net/news/euler-eul-nearly-doubles-from-a-record-low-as-115-million-trades-in-a.html",
 "title": "Euler (EUL) nearly doubles from a record low as $115 million trades in a day, two-thirds of it on Upbit",
@@ -4405,66 +4473,6 @@
 "58 LIT perpetual markets held $237.1 million in open bets and traded $881 million in a day, about eight times LIT's $109.6 million spot volume.",
 "Funding was negative on 33 markets holding 76% of the bets, so traders betting on a fall were paying those betting on a rise.",
 "Full story, with every source 👇\nhttps://lcinsight.net/news/lighters-lit-fell-13-percent-in-a-day-shorts-now-pay-on-76-percent-of.html\n#PerpDEX #Hyperliquid"
-]
-},
-{
-"slug": "rumor-vs-record-mara-1-1b-bitcoin-sale-oversold-monday-claims",
-"url": "https://lcinsight.net/news/rumor-vs-record-maras-1-1-billion-bitcoin-sale-came-before-the-crash-5.html",
-"title": "Rumor vs record: MARA's $1.1 billion bitcoin sale came before the crash. 5 claims checked",
-"dek": "Monday's most shared posts said MARA dumped $1.1 billion of bitcoin into the slide, that bitcoin is deeply oversold and that big holders face record losses. MARA's own filing and CoinGecko's price records show three claims hold up, one is misleading and one cannot be checked.",
-"category": "Markets",
-"guide": false,
-"hot": true,
-"published": "2026-11-16T07:05:00-05:00",
-"image": "https://lcinsight.net/og/rumor-vs-record-mara-1-1b-bitcoin-sale-oversold-monday-claims.jpg",
-"hashtags": [
-"#RumorCheck",
-"#Bitcoin",
-"#MARA",
-"#Miners",
-"#PriceMoves"
-],
-"x_thread": [
-"🎁 Rumor vs record: MARA's $1.1 billion bitcoin sale came before the crash. 5 claims checked\n\nMonday's most shared posts said MARA dumped $1.1 billion of bitcoin into the slide, that bitcoin is deeply oversold and that big holders face record losses.",
-"Misleading: MARA did sell 13,597 bitcoin for about $1.1 billion, but at an average of about $81,039. CoinGecko shows no daily price that high since October 28, so the sales came before the November slide.",
-"True: MARA's filing says $750 million went to fully repay bitcoin-backed loans, freeing 17,477 pledged bitcoin.",
-"True: bitcoin's 14-day RSI, worked out from CoinGecko daily prices, was 23.5 to 24.4, and bitcoin sat below its 20-, 50- and 200-day averages.",
-"Full story, with every source 👇\nhttps://lcinsight.net/news/rumor-vs-record-maras-1-1-billion-bitcoin-sale-came-before-the-crash-5.html\n#RumorCheck #Bitcoin"
-]
-},
-{
-"slug": "ether-etfs-lost-2-19b-in-34-days-wiping-out-summer-inflows",
-"url": "https://lcinsight.net/news/ether-etfs-lost-2-19-billion-in-34-trading-days-erasing-all-their-late.html",
-"title": "Ether ETFs lost $2.19 billion in 34 trading days, erasing all their late-summer inflows",
-"dek": "U.S. spot ether funds had outflows on 29 of 34 trading days from September 29 to November 13, CoinMarketCap data show. Over 90 days they are now net sellers.",
-"category": "ETFs",
-"guide": false,
-"hot": false,
-"published": "2026-11-16T07:00:00-05:00",
-"image": "https://lcinsight.net/og/ether-etfs-lost-2-19b-in-34-days-wiping-out-summer-inflows.jpg",
-"hashtags": [
-"#ETF",
-"#Ethereum",
-"#BlackRock",
-"#Data"
-]
-},
-{
-"slug": "usd1-shrank-15-days-in-a-row-833m-gone-since-november-1",
-"url": "https://lcinsight.net/news/usd1-has-shrunk-15-days-in-a-row-833-million-is-gone-since-november-1.html",
-"title": "USD1 has shrunk 15 days in a row. $833 million is gone since November 1",
-"dek": "World Liberty's dollar token fell from $3.87 billion to $3.04 billion on CoinGecko, now below where it started 2026, while it still trades about $1 billion a day.",
-"category": "Markets",
-"guide": false,
-"hot": false,
-"published": "2026-11-16T06:57:00-05:00",
-"image": "https://lcinsight.net/og/usd1-shrank-15-days-in-a-row-833m-gone-since-november-1.jpg",
-"hashtags": [
-"#Stablecoins",
-"#USD1",
-"#WorldLibertyFinancial",
-"#OnChainData",
-"#Data"
 ]
 }
 ]
