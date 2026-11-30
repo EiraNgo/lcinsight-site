@@ -1,35 +1,5 @@
 [
  {
-  "id": "trend:kinetiq:20261127",
-  "kind": "trending",
-  "hint": "Kinetiq (KNTQ) trending #3 on CoinGecko, +38.5% 24h",
-  "source": "https://www.coingecko.com/en/coins/kinetiq",
-  "data": {
-   "ch24": 38.47685036659997
-  },
-  "found": "2026-11-27T06:20:31Z"
- },
- {
-  "id": "trend:akedo:20261127",
-  "kind": "trending",
-  "hint": "Akedo (AKE) trending #2 on CoinGecko, -26.6% 24h",
-  "source": "https://www.coingecko.com/en/coins/akedo",
-  "data": {
-   "ch24": -26.5909894748477
-  },
-  "found": "2026-11-27T07:06:16Z"
- },
- {
-  "id": "trend:pons:20261127",
-  "kind": "trending",
-  "hint": "Pons (PONS) trending #1 on CoinGecko, +21.4% 24h",
-  "source": "https://www.coingecko.com/en/coins/pons",
-  "data": {
-   "ch24": 21.44269094087169
-  },
-  "found": "2026-11-27T08:15:30Z"
- },
- {
   "id": "trend:portal-2:20261127",
   "kind": "trending",
   "hint": "Portal (PORTAL) trending #3 on CoinGecko, +216.8% 24h",
@@ -322,5 +292,15 @@
    "mcap_rank": 40
   },
   "found": "2026-11-30T02:11:31Z"
+ },
+ {
+  "id": "trend:euler:20261130",
+  "kind": "trending",
+  "hint": "Euler (EUL) trending #3 on CoinGecko, +96.6% 24h",
+  "source": "https://www.coingecko.com/en/coins/euler",
+  "data": {
+   "ch24": 96.6365604096453
+  },
+  "found": "2026-11-30T08:51:45Z"
  }
 ]
