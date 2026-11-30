@@ -1,5 +1,30 @@
 [
 {
+"slug": "wlfi-new-record-low-0-0131-682m-value-lost-since-friday",
+"url": "https://lcinsight.net/news/wlfi-sinks-to-a-new-record-low-of-0-0131-with-682-million-of-market.html",
+"title": "WLFI sinks to a new record low of $0.0131, with $682 million of market value gone since Friday night",
+"dek": "World Liberty Financial's token fell another 24% in a day on Sunday, November 29, while bitcoin rose and the USD1 stablecoin held its peg. It is down 69% in a week, and trading has cooled sharply from Saturday's frenzy.",
+"category": "Markets",
+"guide": false,
+"hot": true,
+"published": "2026-11-29T21:15:00-05:00",
+"image": "https://lcinsight.net/og/wlfi-new-record-low-0-0131-682m-value-lost-since-friday.jpg",
+"hashtags": [
+"#WorldLibertyFinancial",
+"#WLFI",
+"#USD1",
+"#PriceMoves",
+"#Trending"
+],
+"x_thread": [
+"📈 WLFI sinks to a new record low of $0.0131, with $682 million of market value gone since Friday night\n\nWorld Liberty Financial's token fell another 24% in a day on Sunday, November 29, while bitcoin rose and the USD1 stablecoin held its peg.",
+"CoinGecko shows WLFI hit a new all-time low of $0.01308 at 8:53 p.m. ET on Sunday, November 29, 2026, about 14% below the $0.01519 low from Saturday evening.",
+"At 9:03 p.m. ET, WLFI was $0.01350, down 24.1% in 24 hours and 68.9% in 7 days. Its market value was $427.3 million, against $1.11 billion at 10 p.m. ET on Friday, November 27.",
+"The fall was WLFI's own: bitcoin was up 1.1% in 24 hours at $59,878, and USD1, the project's stablecoin, traded at $0.9987.",
+"Full story, with every source 👇\nhttps://lcinsight.net/news/wlfi-sinks-to-a-new-record-low-of-0-0131-with-682-million-of-market.html\n#WorldLibertyFinancial #WLFI"
+]
+},
+{
 "slug": "fight-up-393-percent-in-a-day-116m-traded-29m-token",
 "url": "https://lcinsight.net/news/fight-nearly-quintuples-in-a-day-with-116-million-traded-in-a-token.html",
 "title": "FIGHT nearly quintuples in a day, with $116 million traded in a token worth $29 million",
@@ -4415,24 +4440,6 @@
 "#Staking",
 "#OnChainData",
 "#Data"
-]
-},
-{
-"slug": "kelp-rseth-lost-10-percent-of-supply-in-a-month-reth-down-3-6",
-"url": "https://lcinsight.net/news/kelps-rseth-lost-10-percent-of-its-supply-in-a-month-rocket-pools-reth.html",
-"title": "Kelp's rsETH lost 10% of its supply in a month. Rocket Pool's rETH fell 3.6%",
-"dek": "About 37,900 rsETH tokens were redeemed or burned between October 15 and November 15, CoinMarketCap data show, as ether fell a quarter. Ether.fi's weETH held steady.",
-"category": "DeFi",
-"guide": false,
-"hot": false,
-"published": "2026-11-16T00:56:00-05:00",
-"image": "https://lcinsight.net/og/kelp-rseth-lost-10-percent-of-supply-in-a-month-reth-down-3-6.jpg",
-"hashtags": [
-"#Restaking",
-"#Kelp",
-"#RocketPool",
-"#Ethereum",
-"#OnChainData"
 ]
 }
 ]
