@@ -1,5 +1,139 @@
 [
 {
+"slug": "buda-guessed-password-exposed-data-of-190000-customers",
+"url": "https://lcinsight.net/news/one-guessed-password-exposed-data-on-190-000-customers-of-chiles.html",
+"title": "One guessed password exposed data on 190,000 customers of Chile's crypto exchange Buda",
+"dek": "The Latin American crypto exchange says names and ID numbers from its accounting system were taken. It says wallets, funds and passwords were not touched.",
+"category": "Security",
+"guide": false,
+"hot": false,
+"published": "2026-11-30T01:25:00-05:00",
+"image": "https://lcinsight.net/og/buda-guessed-password-exposed-data-of-190000-customers.jpg",
+"hashtags": [
+"#Buda",
+"#DataBreach",
+"#Chile",
+"#Exchanges",
+"#Security"
+]
+},
+{
+"slug": "rumor-vs-record-evaa-700-percent-day-118m-deposits-claim",
+"url": "https://lcinsight.net/news/rumor-vs-record-evaas-700-percent-day-is-real-the-118-million-deposits.html",
+"title": "Rumor vs record: EVAA's 700% day is real, the '$118 million deposits' claim is unverified",
+"dek": "EVAA tops CoinGecko's trending list after a 723% jump in 24 hours. We checked three claims making the rounds. One is true. Two cannot be backed up by the records we can see.",
+"category": "Markets",
+"guide": false,
+"hot": true,
+"published": "2026-11-30T01:20:00-05:00",
+"image": "https://lcinsight.net/og/rumor-vs-record-evaa-700-percent-day-118m-deposits-claim.jpg",
+"hashtags": [
+"#RumorCheck",
+"#EVAA",
+"#TON",
+"#Markets"
+],
+"x_thread": [
+"🎁 Rumor vs record: EVAA's 700% day is real, the '$118 million deposits' claim is unverified\n\nEVAA tops CoinGecko's trending list after a 723% jump in 24 hours. We checked three claims making the rounds. One is true. Two cannot be backed up by the records we can see.",
+"EVAA rose from $1.51 to $12.25 between 1 a.m. ET Sunday and 12:46 a.m. ET Monday on CoinGecko, up 723.5% in 24 hours. It is still below its $13.62 record from October 2025.",
+"About $576 million of EVAA traded in a day, 7.3 times its $78.4 million market value. Gate handled 52.5% of it.",
+"DefiLlama shows EVAA's lending app holding $6.38 million in deposits, not the '$118M+ peak deposits' in a promotional post. Its record is $84.3 million.",
+"Full story, with every source 👇\nhttps://lcinsight.net/news/rumor-vs-record-evaas-700-percent-day-is-real-the-118-million-deposits.html\n#RumorCheck #EVAA"
+]
+},
+{
+"slug": "defillama-november-hacks-100-6-million-45-incidents",
+"url": "https://lcinsight.net/news/hackers-took-100-6-million-in-novembers-45-hacks-98-percent-less-than.html",
+"title": "Hackers took $100.6 million in November's 45 hacks, 98% less than October, DefiLlama shows",
+"dek": "October's total was swollen by the $6.36 billion Binance hack. Leave that out, and November is still about a quarter lighter. One Brazilian exchange accounts for 40% of the month.",
+"category": "Security",
+"guide": false,
+"hot": false,
+"published": "2026-11-30T01:15:00-05:00",
+"image": "https://lcinsight.net/og/defillama-november-hacks-100-6-million-45-incidents.jpg",
+"hashtags": [
+"#Hacks",
+"#DefiLlama",
+"#MercadoBitcoin",
+"#Chainflip",
+"#Hyperliquid"
+]
+},
+{
+"slug": "etf-whale-flows-november-30-6-21-billion-left-in-november",
+"url": "https://lcinsight.net/news/etf-and-whale-flows-november-30-6-21-billion-has-left-bitcoin-and.html",
+"title": "ETF & Whale Flows, November 30: $6.21 billion has left bitcoin and ether ETFs this month",
+"dek": "With one trading day left in the month, U.S. spot bitcoin funds are down a net $5.11 billion for November and ether funds $1.11 billion. Money came in on just two days for each.",
+"category": "ETFs",
+"guide": false,
+"hot": true,
+"published": "2026-11-30T01:10:00-05:00",
+"image": "https://lcinsight.net/og/etf-whale-flows-november-30-6-21-billion-left-in-november.jpg",
+"hashtags": [
+"#ETFWhaleFlows",
+"#ETF",
+"#Bitcoin",
+"#Ethereum"
+],
+"x_thread": [
+"🐋 ETF & Whale Flows, November 30: $6.21 billion has left bitcoin and ether ETFs this month\n\nWith one trading day left in the month, U.S. spot bitcoin funds are down a net $5.11 billion for November and ether funds $1.11 billion. Money came in on just two days for each.",
+"U.S. spot bitcoin ETFs lost a net $5.11 billion from November 2 to 27, adding up CoinMarketCap's daily rows for 19 trading days. Only November 4 and 16 had inflows.",
+"Spot ether ETFs lost a net $1.11 billion over the same days, with inflows only on November 4 and 13. Together the two groups are down $6.21 billion.",
+"The last full week, November 23 to 27, was the worst for bitcoin funds: $1.64 billion out in four trading days. Markets reopen Monday, November 30.",
+"Full story, with every source 👇\nhttps://lcinsight.net/news/etf-and-whale-flows-november-30-6-21-billion-has-left-bitcoin-and.html\n#ETFWhaleFlows #ETF"
+]
+},
+{
+"slug": "wlfi-7m-shark-selling-mostly-binance-wallets-usd1-down-331m",
+"url": "https://lcinsight.net/news/wlfis-7m-of-shark-selling-was-mostly-binance-moving-coins-as-usd1.html",
+"title": "WLFI's $7M of 'shark selling' was mostly Binance moving coins as USD1 shrank $331 million",
+"dek": "WLFI fell 21% in a day. DeepSea's shark table shows heavy selling, but on Etherscan most of the tokens went from one Binance wallet to five others. Meanwhile, USD1 supply had its biggest drop in our coverage.",
+"category": "Markets",
+"guide": false,
+"hot": true,
+"published": "2026-11-30T00:55:00-05:00",
+"image": "https://lcinsight.net/og/wlfi-7m-shark-selling-mostly-binance-wallets-usd1-down-331m.jpg",
+"hashtags": [
+"#DeepSea",
+"#Desea",
+"#WorldLibertyFinancial",
+"#WLFI",
+"#USD1"
+],
+"x_thread": [
+"🐋 WLFI's $7M of 'shark selling' was mostly Binance moving coins as USD1 shrank $331 million\n\nWLFI fell 21% in a day. DeepSea's shark table shows heavy selling, but on Etherscan most of the tokens went from one Binance wallet to five others.",
+"DeepSea's 24-hour table, built at 12:37 a.m. ET on November 30, 2026, shows sharks sold $7,017,694 of WLFI on Ethereum and bought $1,595,868, in 339 trades.",
+"The biggest source is the wallet Etherscan names Binance 151. From 8:14 a.m. ET Sunday to 12:46 a.m. ET Monday it sent out 400.5 million WLFI, and 332.7 million of that (83%) went to five wallets Etherscan names Binance 152, 153, 157, 158 and 159.",
+"USD1 traded at $0.9986 on CoinGecko, after a brief dip to about $0.96 on November 28, and DefiLlama shows its supply fell from $2.846 billion on November 28 to $2.515 billion, down $331 million in two days.",
+"Full story, with every source 👇\nhttps://lcinsight.net/news/wlfis-7m-of-shark-selling-was-mostly-binance-moving-coins-as-usd1.html\n#DeepSea #Desea"
+]
+},
+{
+"slug": "zro-6-83m-shark-buy-was-6-06m-zro-sent-to-binance",
+"url": "https://lcinsight.net/news/the-6-83-million-zro-shark-buy-was-mostly-one-6-06-million-zro-deposit.html",
+"title": "The $6.83 million ZRO 'shark buy' was mostly one 6.06 million ZRO deposit to Binance",
+"dek": "DeepSea's 24-hour table showed sharks buying $6.83 million of LayerZero's token. On the chain, almost all of it was one deposit into a Binance hot wallet.",
+"category": "Markets",
+"guide": false,
+"hot": true,
+"published": "2026-11-30T00:50:00-05:00",
+"image": "https://lcinsight.net/og/zro-6-83m-shark-buy-was-6-06m-zro-sent-to-binance.jpg",
+"hashtags": [
+"#DeepSea",
+"#Desea",
+"#LayerZero",
+"#ZRO",
+"#Sharks"
+],
+"x_thread": [
+"🐋 The $6.83 million ZRO 'shark buy' was mostly one 6.06 million ZRO deposit to Binance\n\nDeepSea's 24-hour table showed sharks buying $6.83 million of LayerZero's token. On the chain, almost all of it was one deposit into a Binance hot wallet.",
+"DeepSea's 24-hour table, built at 12:37 a.m. ET on November 30, 2026, put ZRO on the buying side on Ethereum: $6,831,298 bought and $376,862 sold, in 49 trades.",
+"On Blockscout and Etherscan, the address behind it is Binance 151, an exchange hot wallet. It took in 6,056,250 ZRO in one transfer at 1 a.m. ET on November 29, from a Binance deposit address.",
+"Those tokens left a multisignature wallet that received 8.55 million ZRO on January 20, 2026, and still holds 2,493,750 ZRO. ZRO was $1.12 on CoinGecko, up 6.0% in 24 hours.",
+"Full story, with every source 👇\nhttps://lcinsight.net/news/the-6-83-million-zro-shark-buy-was-mostly-one-6-06-million-zro-deposit.html\n#DeepSea #Desea"
+]
+},
+{
 "slug": "bitway-btw-more-than-doubles-in-a-week-to-1-71-on-25m-daily-trading",
 "url": "https://lcinsight.net/news/bitway-btw-more-than-doubles-in-a-week-to-1-71-on-just-25-5-million-of.html",
 "title": "Bitway (BTW) more than doubles in a week to $1.71, on just $25.5 million of daily trading",
@@ -4324,128 +4458,6 @@
 "#BUIDL",
 "#Circle",
 "#Ondo"
-]
-},
-{
-"slug": "ethena-usdtb-lost-a-third-in-11-days-usde-added-349m",
-"url": "https://lcinsight.net/news/ethenas-usdtb-lost-a-third-in-12-days-usde-added-349-million-in-one.html",
-"title": "Ethena's USDtb lost a third in 12 days. USDe added $349 million in one day",
-"dek": "Two steps took USDtb from $484 million to $318 million on CoinGecko. Its sister token USDe jumped $349 million in a single reading, then went flat.",
-"category": "Markets",
-"guide": false,
-"hot": false,
-"published": "2026-11-16T06:55:00-05:00",
-"image": "https://lcinsight.net/og/ethena-usdtb-lost-a-third-in-11-days-usde-added-349m.jpg",
-"hashtags": [
-"#Ethena",
-"#USDe",
-"#Stablecoins",
-"#AnchorageDigital",
-"#OnChainData"
-]
-},
-{
-"slug": "kol-mk4-4-66m-week-zcash-short-gone-now-short-ether-bitcoin",
-"url": "https://lcinsight.net/news/influencer-mk4-made-4-66-million-in-a-week-the-13-4-million-zcash.html",
-"title": "Influencer mk4 made $4.66 million in a week. The $13.4 million Zcash short is gone",
-"dek": "DeepSea now ranks the KOL first on its 7-day board. A week ago mk4 held a big Zcash short; now it bets against ether, bitcoin and Monero and sits mostly in cash.",
-"category": "Markets",
-"guide": false,
-"hot": false,
-"published": "2026-11-16T06:52:00-05:00",
-"image": "https://lcinsight.net/og/kol-mk4-4-66m-week-zcash-short-gone-now-short-ether-bitcoin.jpg",
-"hashtags": [
-"#DeepSea",
-"#Desea",
-"#KOLs",
-"#Hyperliquid",
-"#PerpetualFutures"
-]
-},
-{
-"slug": "smeb17-2-5m-trader-17-6m-ether-bitcoin-shorts-4-31m-week",
-"url": "https://lcinsight.net/news/trader-smeb17-has-2-5-million-made-4-31-million-in-a-week-and-holds-17.html",
-"title": "Trader SMeb17 has $2.5 million, made $4.31 million in a week and holds $17.6 million of shorts",
-"dek": "DeepSea's SMeb17 is short $12.59 million of ether and $4.97 million of bitcoin on Hyperliquid, about seven times its assets. On Arbitrum, the same address put 1,031 staked ether into Aave.",
-"category": "Markets",
-"guide": false,
-"hot": false,
-"published": "2026-11-16T06:51:00-05:00",
-"image": "https://lcinsight.net/og/smeb17-2-5m-trader-17-6m-ether-bitcoin-shorts-4-31m-week.jpg",
-"hashtags": [
-"#DeepSea",
-"#Desea",
-"#SmartMoney",
-"#Hyperliquid",
-"#PerpetualFutures"
-]
-},
-{
-"slug": "john-wick-trader-13-1m-week-59-8m-bitcoin-short",
-"url": "https://lcinsight.net/news/trader-john-wick-made-13-1-million-in-a-week-and-is-short-59-8-million.html",
-"title": "Trader 'John Wick' made $13.1 million in a week and is short $59.8 million of bitcoin",
-"dek": "DeepSea ranks the Hyperliquid trader No. 5 on its 7-day smart money board. The bitcoin short, opened near $74,700, shows a $9.3 million paper gain, while most big traders DeepSea tracks are long.",
-"category": "Markets",
-"guide": false,
-"hot": true,
-"published": "2026-11-16T06:50:00-05:00",
-"image": "https://lcinsight.net/og/john-wick-trader-13-1m-week-59-8m-bitcoin-short.jpg",
-"hashtags": [
-"#DeepSea",
-"#Desea",
-"#SmartMoney",
-"#Hyperliquid",
-"#PerpetualFutures"
-],
-"x_thread": [
-"⚡ Trader 'John Wick' made $13.1 million in a week and is short $59.8 million of bitcoin\n\nDeepSea ranks the Hyperliquid trader No. 5 on its 7-day smart money board. The bitcoin short, opened near $74,700, shows a $9.3 million paper gain, while most big traders DeepSea…",
-"DeepSea shows the Hyperliquid wallet labeled John Wick up $13.11 million in 7 days and $28.23 million in 30 days, with $44.37 million in total assets.",
-"Its largest open position is a $59.79 million bitcoin short at 25x leverage, entered near $74,700, with a $9.30 million paper profit.",
-"That one short equals about a third of the $172.48 million in bitcoin shorts on DeepSea's long/short board, where big traders are 3.94 to 1 long.",
-"Full story, with every source 👇\nhttps://lcinsight.net/news/trader-john-wick-made-13-1-million-in-a-week-and-is-short-59-8-million.html\n#DeepSea #Desea"
-]
-},
-{
-"slug": "rain-jumps-43-percent-in-an-hour-still-74-percent-below-record",
-"url": "https://lcinsight.net/news/rain-rain-jumped-43-percent-in-about-an-hour-overnight-and-it-is-still.html",
-"title": "Rain (RAIN) jumped 43% in about an hour overnight, and it is still 74% below its August record",
-"dek": "RAIN climbed from about $0.0036 to $0.0052 between 12:50 and 1:55 a.m. ET on thin trading, with BingX carrying more than half of the day's volume.",
-"category": "Markets",
-"guide": false,
-"hot": true,
-"published": "2026-11-16T02:20:00-05:00",
-"image": "https://lcinsight.net/og/rain-jumps-43-percent-in-an-hour-still-74-percent-below-record.jpg",
-"hashtags": [
-"#Rain",
-"#RAIN",
-"#PriceMoves",
-"#Altcoins",
-"#Arbitrum"
-],
-"x_thread": [
-"📈 Rain (RAIN) jumped 43% in about an hour overnight, and it is still 74% below its August record\n\nRAIN climbed from about $0.0036 to $0.0052 between 12:50 and 1:55 a.m. ET on thin trading, with BingX carrying more than half of the day's volume.",
-"CoinGecko shows RAIN at $0.00504 at 2:04 a.m. ET on November 16, 2026, up 38.8% in 24 hours and 37.1% in the last hour.",
-"It rose from about $0.00363 at 12:50 a.m. ET to about $0.00520 at 1:55 a.m. ET, a gain of about 43%, then eased back.",
-"About $20.6 million traded in 24 hours against a market value near $3.6 billion. BingX carried 56.8% of it.",
-"Full story, with every source 👇\nhttps://lcinsight.net/news/rain-rain-jumped-43-percent-in-about-an-hour-overnight-and-it-is-still.html\n#Rain #RAIN"
-]
-},
-{
-"slug": "solana-etfs-lost-136-7m-in-four-weeks-one-inflow-day",
-"url": "https://lcinsight.net/news/solana-etfs-lost-136-7-million-in-four-weeks-with-only-one-inflow-day.html",
-"title": "Solana ETFs lost $136.7 million in four weeks with only one inflow day",
-"dek": "U.S. spot Solana funds saw money leave on 14 of 20 trading days from October 19 to November 13, CoinMarketCap data show. XRP funds lost $19.1 million last week.",
-"category": "ETFs",
-"guide": false,
-"hot": false,
-"published": "2026-11-16T01:00:00-05:00",
-"image": "https://lcinsight.net/og/solana-etfs-lost-136-7m-in-four-weeks-one-inflow-day.jpg",
-"hashtags": [
-"#ETF",
-"#Solana",
-"#XRP",
-"#Ethereum",
-"#Data"
 ]
 }
 ]
