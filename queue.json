@@ -296,5 +296,31 @@
    "mcap_rank": 35
   },
   "found": "2026-11-30T01:37:26Z"
+ },
+ {
+  "id": "price:bitway:20261130:up",
+  "kind": "price",
+  "hint": "Bitway (BTW) +6.7% in 1h, +28.6% in 24h, now $1.6",
+  "source": "https://www.coingecko.com/en/coins/bitway",
+  "data": {
+   "h1": 6.6983,
+   "h24": 28.57602,
+   "price": 1.6,
+   "mcap_rank": 34
+  },
+  "found": "2026-11-30T02:11:31Z"
+ },
+ {
+  "id": "price:rain:20261130:up",
+  "kind": "price",
+  "hint": "Rain (RAIN) +1.1% in 1h, +47.2% in 24h, now $0.00303617",
+  "source": "https://www.coingecko.com/en/coins/rain",
+  "data": {
+   "h1": 1.0937,
+   "h24": 47.15235,
+   "price": 0.00303617,
+   "mcap_rank": 40
+  },
+  "found": "2026-11-30T02:11:31Z"
  }
 ]
