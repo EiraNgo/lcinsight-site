@@ -262,5 +262,6 @@
  "trend:world-liberty-financial:20261130",
  "price:bitway:20261130:down",
  "price:bitway:20261130:up",
- "price:rain:20261130:up"
+ "price:rain:20261130:up",
+ "trend:euler:20261130"
 ]
