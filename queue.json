@@ -1,15 +1,5 @@
 [
  {
-  "id": "trend:portal-2:20261127",
-  "kind": "trending",
-  "hint": "Portal (PORTAL) trending #3 on CoinGecko, +216.8% 24h",
-  "source": "https://www.coingecko.com/en/coins/portal-2",
-  "data": {
-   "ch24": 216.790349186964
-  },
-  "found": "2026-11-27T19:18:35Z"
- },
- {
   "id": "trend:portal-2:20261128",
   "kind": "trending",
   "hint": "Portal (PORTAL) trending #2 on CoinGecko, +217.2% 24h",
@@ -302,5 +292,15 @@
    "ch24": 96.6365604096453
   },
   "found": "2026-11-30T08:51:45Z"
+ },
+ {
+  "id": "reg:https://www.rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=64078",
+  "kind": "regulator",
+  "hint": "India RBI: Financial Action Task Force (FATF) High risk and other monitored jurisdictions \u2013 October 28-30, 2026         The Financial Action Task Force (FATF) vide public document &lsquo;High-Risk Jurisdictions ",
+  "source": "https://www.rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=64078",
+  "data": {
+   "source": "India RBI"
+  },
+  "found": "2026-11-30T23:03:11Z"
  }
 ]
