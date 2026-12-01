@@ -1,38 +1,5 @@
 [
  {
-  "id": "price:bitway:20261128:down",
-  "kind": "price",
-  "hint": "Bitway (BTW) -1.9% in 1h, +25.5% in 24h, now $1.48",
-  "source": "https://www.coingecko.com/en/coins/bitway",
-  "data": {
-   "h1": -1.8958,
-   "h24": 25.51612,
-   "price": 1.48,
-   "mcap_rank": 37
-  },
-  "found": "2026-11-28T14:11:48Z"
- },
- {
-  "id": "trend:pumpchan:20261128",
-  "kind": "trending",
-  "hint": "PumpChan (PUMPCHAN) trending #3 on CoinGecko, +35.7% 24h",
-  "source": "https://www.coingecko.com/en/coins/pumpchan",
-  "data": {
-   "ch24": 35.739245221082854
-  },
-  "found": "2026-11-28T14:11:48Z"
- },
- {
-  "id": "trend:variational-x:20261128",
-  "kind": "trending",
-  "hint": "Variational X (VAR) trending #2 on CoinGecko, +413.7% 24h",
-  "source": "https://www.coingecko.com/en/coins/variational-x",
-  "data": {
-   "ch24": 413.72592402190645
-  },
-  "found": "2026-11-28T14:58:22Z"
- },
- {
   "id": "price:world-liberty-financial:20261128:up",
   "kind": "price",
   "hint": "World Liberty Financial (WLFI) +5.0% in 1h, -54.6% in 24h, now $0.01699859",
@@ -312,5 +279,15 @@
    "mcap_rank": 42
   },
   "found": "2026-12-01T13:34:38Z"
+ },
+ {
+  "id": "trend:world-liberty-financial:20261201",
+  "kind": "trending",
+  "hint": "World Liberty Financial (WLFI) trending #2 on CoinGecko, +23.6% 24h",
+  "source": "https://www.coingecko.com/en/coins/world-liberty-financial",
+  "data": {
+   "ch24": 23.599410624026934
+  },
+  "found": "2026-12-01T15:39:27Z"
  }
 ]
