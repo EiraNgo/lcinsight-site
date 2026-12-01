@@ -264,5 +264,7 @@
  "price:bitway:20261130:up",
  "price:rain:20261130:up",
  "trend:euler:20261130",
- "reg:https://www.rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=64078"
+ "reg:https://www.rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=64078",
+ "price:bitway:20261201:up",
+ "trend:pumpchan:20261201"
 ]
