@@ -34,13 +34,6 @@
 "_warm:US SEC EDGAR 19b-4": "2026-11-07T03:34:50Z",
 "_warm:US SEC EDGAR 424B": "2026-11-07T03:34:50Z",
 "_warm:US OCC": "2026-11-13T00:51:14Z",
-"trend:backpack:20261116": "2026-11-16T23:37:30Z",
-"hack:Lighter Perps:1794787200": "2026-11-16T23:37:30Z",
-"reg:https://www.justice.gov/opa/pr/alleged-member-8-digits-team-ransomware-group-extradited-italy-role-major-data-extortion": "2026-11-16T23:38:00Z",
-"reg:https://www.sec.gov/Archives/edgar/data/2054247/000121390026120865/0001213900-26-120865-index.htm": "2026-11-16T23:39:18Z",
-"price:rain:20261117:down": "2026-11-17T00:01:21Z",
-"price:bitway:20261117:up": "2026-11-17T00:01:21Z",
-"trend:backpack:20261117": "2026-11-17T00:01:21Z",
 "price:rain:20261117:up": "2026-11-17T00:13:20Z",
 "price:bitway:20261117:down": "2026-11-17T00:13:20Z",
 "trend:bless-2:20261117": "2026-11-17T00:51:04Z",
@@ -201,5 +194,6 @@
 "price:bitway:20261130:up": "2026-11-30T02:11:31Z",
 "price:rain:20261130:up": "2026-11-30T02:11:31Z",
 "trend:euler:20261130": "2026-11-30T08:51:45Z",
-"reg:https://www.rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=64078": "2026-11-30T23:03:11Z"
+"reg:https://www.rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=64078": "2026-11-30T23:03:11Z",
+"price:bitway:20261201:up": "2026-12-01T00:10:50Z"
 }

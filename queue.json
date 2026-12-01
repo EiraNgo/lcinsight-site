@@ -302,5 +302,18 @@
    "source": "India RBI"
   },
   "found": "2026-11-30T23:03:11Z"
+ },
+ {
+  "id": "price:bitway:20261201:up",
+  "kind": "price",
+  "hint": "Bitway (BTW) +0.3% in 1h, +28.6% in 24h, now $1.95",
+  "source": "https://www.coingecko.com/en/coins/bitway",
+  "data": {
+   "h1": 0.3474,
+   "h24": 28.61644,
+   "price": 1.95,
+   "mcap_rank": 43
+  },
+  "found": "2026-12-01T00:10:50Z"
  }
 ]
