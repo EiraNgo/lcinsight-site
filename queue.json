@@ -302,5 +302,15 @@
    "mcap_rank": 74
   },
   "found": "2026-12-01T15:50:52Z"
+ },
+ {
+  "id": "trend:official-trump:20261201",
+  "kind": "trending",
+  "hint": "Official Trump (TRUMP) trending #3 on CoinGecko, +50.6% 24h",
+  "source": "https://www.coingecko.com/en/coins/official-trump",
+  "data": {
+   "ch24": 50.590852030454656
+  },
+  "found": "2026-12-01T16:13:14Z"
  }
 ]
