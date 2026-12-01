@@ -1,5 +1,30 @@
 [
 {
+"slug": "derive-climbs-13-percent-to-42-cents-as-trading-nearly-triples",
+"url": "https://lcinsight.net/news/derive-climbs-13-percent-to-0-42-as-trading-nearly-triples-its-second.html",
+"title": "Derive climbs 13% to $0.42 as trading nearly triples, its second jump in 10 days",
+"dek": "Most of the gain came in five hours on Monday evening, while bitcoin stood still. DRV is now 35% above its price after the November 21 jump and 26% below its October record.",
+"category": "Markets",
+"guide": false,
+"hot": true,
+"published": "2026-11-30T23:15:00-05:00",
+"image": "https://lcinsight.net/og/derive-climbs-13-percent-to-42-cents-as-trading-nearly-triples.jpg",
+"hashtags": [
+"#Derive",
+"#DRV",
+"#DeFi",
+"#Derivatives",
+"#PriceMoves"
+],
+"x_thread": [
+"📈 Derive climbs 13% to $0.42 as trading nearly triples, its second jump in 10 days\n\nMost of the gain came in five hours on Monday evening, while bitcoin stood still. DRV is now 35% above its price after the November 21 jump and 26% below its October record.",
+"Derive's DRV token traded at $0.4193 at 11:02 p.m. ET on Monday, November 30, 2026, up 12.8% in 24 hours and 26.3% in seven days, CoinGecko data show.",
+"Most of the move came between 4 p.m. ET ($0.3644) and 9 p.m. ET ($0.4266), a 17% climb in five hours. Bitcoin was flat over the same 24 hours at $60,461.",
+"About $16.5 million of DRV traded in 24 hours, up from about $6 million on Sunday evening. Upbit's Korean won market led with 14.2%, ahead of Coinbase (13.1%) and Gate (12.4%).",
+"Full story, with every source 👇\nhttps://lcinsight.net/news/derive-climbs-13-percent-to-0-42-as-trading-nearly-triples-its-second.html\n#Derive #DRV"
+]
+},
+{
 "slug": "river-jumps-163-percent-in-a-day-still-98-percent-below-record",
 "url": "https://lcinsight.net/news/river-jumps-163-percent-in-a-day-to-1-36-but-it-is-still-98-percent.html",
 "title": "River jumps 163% in a day to $1.36, but it is still 98% below its January record",
@@ -4455,31 +4480,6 @@
 "It rose from a low of about $0.00901 at 8:50 p.m. ET on Sunday to a peak of about $0.01940 at 12:10 p.m. ET on Monday, a gain of about 115%.",
 "About $20.7 million traded in 24 hours against a market value near $34.8 million. One PancakeSwap pool on BNB Chain carried about 41% of it.",
 "Full story, with every source 👇\nhttps://lcinsight.net/news/bless-bless-more-than-doubled-in-a-day-and-it-is-still-91-percent.html\n#Bless #BLESS"
-]
-},
-{
-"slug": "lighter-leaked-api-key-10-4m-usdc-withdrawals-paused",
-"url": "https://lcinsight.net/news/one-leaked-api-key-cost-a-lighter-trader-about-10-4-million-lighter.html",
-"title": "One leaked API key cost a Lighter trader about $10.4 million. Lighter froze all withdrawals",
-"dek": "Lighter says a single trader's leaked API key, not a bug in its contracts, let an attacker pull about $10.4 million in USDC on November 16, 2026. On-chain trackers show the money swapped to ether and sent to Hyperliquid.",
-"category": "Security",
-"guide": false,
-"hot": true,
-"published": "2026-11-16T19:30:00-05:00",
-"image": "https://lcinsight.net/og/lighter-leaked-api-key-10-4m-usdc-withdrawals-paused.jpg",
-"hashtags": [
-"#Hacks",
-"#Lighter",
-"#USDC",
-"#Hyperliquid",
-"#OnChainData"
-],
-"x_thread": [
-"🚨 One leaked API key cost a Lighter trader about $10.4 million. Lighter froze all withdrawals\n\nLighter says a single trader's leaked API key, not a bug in its contracts, let an attacker pull about $10.4 million in USDC on November 16, 2026.",
-"Lighter, an order-book perpetual futures exchange, paused all withdrawals and pool creation at about 6:02 a.m. ET on November 16, 2026, while it looked into a security incident.",
-"At 7:49 a.m. ET it said a leaked API key for one trader's account caused the incident, that its protocol and smart contracts were unaffected, and that it had switched on Guardian mode.",
-"DefiLlama lists the loss at about $10.39 million. Bubblemaps tracked about $10.4 million in USDC swapped to ether and sent in batches to Hyperliquid, where it was turned into a token called XMR1.",
-"Full story, with every source 👇\nhttps://lcinsight.net/news/one-leaked-api-key-cost-a-lighter-trader-about-10-4-million-lighter.html\n#Hacks #Lighter"
 ]
 }
 ]
