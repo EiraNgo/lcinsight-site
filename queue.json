@@ -335,5 +335,15 @@
    "ch24": 29.584325326684123
   },
   "found": "2026-12-01T01:19:48Z"
+ },
+ {
+  "id": "trend:evaa-protocol:20261201",
+  "kind": "trending",
+  "hint": "EVAA Protocol (EVAA) trending #3 on CoinGecko, +60.8% 24h",
+  "source": "https://www.coingecko.com/en/coins/evaa-protocol",
+  "data": {
+   "ch24": 60.847066795064805
+  },
+  "found": "2026-12-01T01:31:06Z"
  }
 ]
