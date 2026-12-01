@@ -1,15 +1,5 @@
 [
  {
-  "id": "reg:https://www.occ.gov/topics/charters-and-licensing/digital-assets-licensing-applications/index-digital-assets-licensing-applications.html",
-  "kind": "regulator",
-  "hint": "US OCC: Digital Assets Licensing Applications",
-  "source": "https://www.occ.gov/topics/charters-and-licensing/digital-assets-licensing-applications/index-digital-assets-licensing-applications.html",
-  "data": {
-   "source": "US OCC"
-  },
-  "found": "2026-11-28T03:01:32Z"
- },
- {
   "id": "price:world-liberty-financial:20261128:down",
   "kind": "price",
   "hint": "World Liberty Financial (WLFI) -1.2% in 1h, -36.7% in 24h, now $0.02644666",
@@ -345,5 +335,15 @@
    "ch24": 166.5682971424055
   },
   "found": "2026-12-01T02:39:34Z"
+ },
+ {
+  "id": "trend:derive:20261201",
+  "kind": "trending",
+  "hint": "Derive (DRV) trending #2 on CoinGecko, +16.0% 24h",
+  "source": "https://www.coingecko.com/en/coins/derive",
+  "data": {
+   "ch24": 16.040289042319085
+  },
+  "found": "2026-12-01T03:25:20Z"
  }
 ]
