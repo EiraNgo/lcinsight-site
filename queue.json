@@ -289,5 +289,18 @@
    "ch24": 23.599410624026934
   },
   "found": "2026-12-01T15:39:27Z"
+ },
+ {
+  "id": "price:pieverse:20261201:down",
+  "kind": "price",
+  "hint": "Pieverse (PIEVERSE) -2.1% in 1h, -26.2% in 24h, now $3.04",
+  "source": "https://www.coingecko.com/en/coins/pieverse",
+  "data": {
+   "h1": -2.0645,
+   "h24": -26.21395,
+   "price": 3.04,
+   "mcap_rank": 74
+  },
+  "found": "2026-12-01T15:50:52Z"
  }
 ]
