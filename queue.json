@@ -1,15 +1,5 @@
 [
  {
-  "id": "trend:portal-2:20261128",
-  "kind": "trending",
-  "hint": "Portal (PORTAL) trending #2 on CoinGecko, +217.2% 24h",
-  "source": "https://www.coingecko.com/en/coins/portal-2",
-  "data": {
-   "ch24": 217.214774621897
-  },
-  "found": "2026-11-28T02:26:36Z"
- },
- {
   "id": "reg:https://www.occ.gov/topics/charters-and-licensing/digital-assets-licensing-applications/index-digital-assets-licensing-applications.html",
   "kind": "regulator",
   "hint": "US OCC: Digital Assets Licensing Applications",
@@ -345,5 +335,15 @@
    "ch24": 60.847066795064805
   },
   "found": "2026-12-01T01:31:06Z"
+ },
+ {
+  "id": "trend:river:20261201",
+  "kind": "trending",
+  "hint": "River (RIVER) trending #3 on CoinGecko, +166.6% 24h",
+  "source": "https://www.coingecko.com/en/coins/river",
+  "data": {
+   "ch24": 166.5682971424055
+  },
+  "found": "2026-12-01T02:39:34Z"
  }
 ]
