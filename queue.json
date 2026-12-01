@@ -315,5 +315,15 @@
    "mcap_rank": 43
   },
   "found": "2026-12-01T00:10:50Z"
+ },
+ {
+  "id": "trend:pumpchan:20261201",
+  "kind": "trending",
+  "hint": "PumpChan (PUMPCHAN) trending #2 on CoinGecko, -19.5% 24h",
+  "source": "https://www.coingecko.com/en/coins/pumpchan",
+  "data": {
+   "ch24": -19.475502432506783
+  },
+  "found": "2026-12-01T00:57:05Z"
  }
 ]
