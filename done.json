@@ -266,5 +266,7 @@
  "trend:euler:20261130",
  "reg:https://www.rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=64078",
  "price:bitway:20261201:up",
- "trend:pumpchan:20261201"
+ "trend:pumpchan:20261201",
+ "trend:evaa-protocol:20261201",
+ "trend:montra:20261201"
 ]
