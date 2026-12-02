@@ -319,5 +319,15 @@
    "mcap_rank": 98
   },
   "found": "2026-12-02T14:07:41Z"
+ },
+ {
+  "id": "trend:asenseai:20261202",
+  "kind": "trending",
+  "hint": "AsenseAI (ASENSE) trending #3 on CoinGecko, -18.3% 24h",
+  "source": "https://www.coingecko.com/en/coins/asenseai",
+  "data": {
+   "ch24": -18.33080746342049
+  },
+  "found": "2026-12-02T14:29:45Z"
  }
 ]
