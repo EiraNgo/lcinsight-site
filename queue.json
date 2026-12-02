@@ -296,5 +296,15 @@
    "ch24": 154.19577313922255
   },
   "found": "2026-12-02T12:49:26Z"
+ },
+ {
+  "id": "trend:super-inu:20261202",
+  "kind": "trending",
+  "hint": "Super Inu (SI) trending #1 on CoinGecko, +16567.0% 24h",
+  "source": "https://www.coingecko.com/en/coins/super-inu",
+  "data": {
+   "ch24": 16567.036627987985
+  },
+  "found": "2026-12-02T13:23:07Z"
  }
 ]
