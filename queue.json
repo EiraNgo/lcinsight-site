@@ -1,25 +1,5 @@
 [
  {
-  "id": "trend:evaa-protocol:20261129",
-  "kind": "trending",
-  "hint": "EVAA Protocol (EVAA) trending #3 on CoinGecko, +77.0% 24h",
-  "source": "https://www.coingecko.com/en/coins/evaa-protocol",
-  "data": {
-   "ch24": 77.03130883024404
-  },
-  "found": "2026-11-29T15:05:47Z"
- },
- {
-  "id": "trend:pepe-intelligence:20261129",
-  "kind": "trending",
-  "hint": "Pepe Intelligence (PEI) trending #2 on CoinGecko, +139.7% 24h",
-  "source": "https://www.coingecko.com/en/coins/pepe-intelligence",
-  "data": {
-   "ch24": 139.67228327110962
-  },
-  "found": "2026-11-29T15:39:59Z"
- },
- {
   "id": "price:rain:20261129:up",
   "kind": "price",
   "hint": "Rain (RAIN) +9.6% in 1h, +44.1% in 24h, now $0.00302028",
@@ -329,5 +309,15 @@
    "ch24": -18.33080746342049
   },
   "found": "2026-12-02T14:29:45Z"
+ },
+ {
+  "id": "trend:super-inu-2:20261202",
+  "kind": "trending",
+  "hint": "Super Inu (SI) trending #2 on CoinGecko, +24.8% 24h",
+  "source": "https://www.coingecko.com/en/coins/super-inu-2",
+  "data": {
+   "ch24": 24.82075595134663
+  },
+  "found": "2026-12-02T16:44:11Z"
  }
 ]
