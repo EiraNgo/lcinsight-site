@@ -1,41 +1,5 @@
 [
  {
-  "id": "price:world-liberty-financial:20261128:up",
-  "kind": "price",
-  "hint": "World Liberty Financial (WLFI) +5.0% in 1h, -54.6% in 24h, now $0.01699859",
-  "source": "https://www.coingecko.com/en/coins/world-liberty-financial",
-  "data": {
-   "h1": 4.983,
-   "h24": -54.56516,
-   "price": 0.01699859,
-   "mcap_rank": 92
-  },
-  "found": "2026-11-28T19:02:19Z"
- },
- {
-  "id": "price:world-liberty-financial:20261129:down",
-  "kind": "price",
-  "hint": "World Liberty Financial (WLFI) -0.4% in 1h, -34.4% in 24h, now $0.01728845",
-  "source": "https://www.coingecko.com/en/coins/world-liberty-financial",
-  "data": {
-   "h1": -0.4193,
-   "h24": -34.39871,
-   "price": 0.01728845,
-   "mcap_rank": 91
-  },
-  "found": "2026-11-29T04:58:18Z"
- },
- {
-  "id": "trend:world-liberty-financial:20261129",
-  "kind": "trending",
-  "hint": "World Liberty Financial (WLFI) trending #1 on CoinGecko, -36.4% 24h",
-  "source": "https://www.coingecko.com/en/coins/world-liberty-financial",
-  "data": {
-   "ch24": -36.42987542538347
-  },
-  "found": "2026-11-29T04:58:18Z"
- },
- {
   "id": "trend:pumpchan:20261129",
   "kind": "trending",
   "hint": "PumpChan (PUMPCHAN) trending #3 on CoinGecko, -16.6% 24h",
@@ -312,5 +276,25 @@
    "ch24": 50.590852030454656
   },
   "found": "2026-12-01T16:13:14Z"
+ },
+ {
+  "id": "trend:ritual:20261202",
+  "kind": "trending",
+  "hint": "Ritual (RITUAL) trending #1 on CoinGecko, +782.8% 24h",
+  "source": "https://www.coingecko.com/en/coins/ritual",
+  "data": {
+   "ch24": 782.8254112913493
+  },
+  "found": "2026-12-02T12:49:26Z"
+ },
+ {
+  "id": "trend:memecoin-2:20261202",
+  "kind": "trending",
+  "hint": "Memecoin (MEME) trending #3 on CoinGecko, +154.2% 24h",
+  "source": "https://www.coingecko.com/en/coins/memecoin-2",
+  "data": {
+   "ch24": 154.19577313922255
+  },
+  "found": "2026-12-02T12:49:26Z"
  }
 ]
