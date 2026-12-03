@@ -1,134 +1,5 @@
 [
  {
-  "id": "price:rain:20261129:up",
-  "kind": "price",
-  "hint": "Rain (RAIN) +9.6% in 1h, +44.1% in 24h, now $0.00302028",
-  "source": "https://www.coingecko.com/en/coins/rain",
-  "data": {
-   "h1": 9.5526,
-   "h24": 44.10887,
-   "price": 0.00302028,
-   "mcap_rank": 39
-  },
-  "found": "2026-11-29T21:59:50Z"
- },
- {
-  "id": "trend:fight-2:20261129",
-  "kind": "trending",
-  "hint": "FIGHT (FIGHT) trending #3 on CoinGecko, +364.7% 24h",
-  "source": "https://www.coingecko.com/en/coins/fight-2",
-  "data": {
-   "ch24": 364.73850806641883
-  },
-  "found": "2026-11-29T22:57:13Z"
- },
- {
-  "id": "hack:POTS Money:1795910400",
-  "kind": "hack",
-  "hint": "POTS Money hacked/exploited, ~$5.7M (Key Compromise)",
-  "source": "https://defillama.com/hacks",
-  "data": {
-   "amount": 5724519,
-   "chain": [
-    "BSC"
-   ],
-   "technique": "Private Key Compromised"
-  },
-  "found": "2026-11-29T22:57:13Z"
- },
- {
-  "id": "price:rain:20261130:down",
-  "kind": "price",
-  "hint": "Rain (RAIN) -4.3% in 1h, +35.5% in 24h, now $0.00291938",
-  "source": "https://www.coingecko.com/en/coins/rain",
-  "data": {
-   "h1": -4.3247,
-   "h24": 35.53496,
-   "price": 0.00291938,
-   "mcap_rank": 42
-  },
-  "found": "2026-11-30T00:06:03Z"
- },
- {
-  "id": "trend:evaa-protocol:20261130",
-  "kind": "trending",
-  "hint": "EVAA Protocol (EVAA) trending #3 on CoinGecko, +194.6% 24h",
-  "source": "https://www.coingecko.com/en/coins/evaa-protocol",
-  "data": {
-   "ch24": 194.60192294883473
-  },
-  "found": "2026-11-30T00:06:03Z"
- },
- {
-  "id": "trend:fight-2:20261130",
-  "kind": "trending",
-  "hint": "FIGHT (FIGHT) trending #3 on CoinGecko, +329.9% 24h",
-  "source": "https://www.coingecko.com/en/coins/fight-2",
-  "data": {
-   "ch24": 329.881148347333
-  },
-  "found": "2026-11-30T00:17:34Z"
- },
- {
-  "id": "trend:world-liberty-financial:20261130",
-  "kind": "trending",
-  "hint": "World Liberty Financial (WLFI) trending #2 on CoinGecko, -17.5% 24h",
-  "source": "https://www.coingecko.com/en/coins/world-liberty-financial",
-  "data": {
-   "ch24": -17.502368290065334
-  },
-  "found": "2026-11-30T01:25:48Z"
- },
- {
-  "id": "price:bitway:20261130:down",
-  "kind": "price",
-  "hint": "Bitway (BTW) -0.7% in 1h, +25.7% in 24h, now $1.56",
-  "source": "https://www.coingecko.com/en/coins/bitway",
-  "data": {
-   "h1": -0.6975,
-   "h24": 25.67835,
-   "price": 1.56,
-   "mcap_rank": 35
-  },
-  "found": "2026-11-30T01:37:26Z"
- },
- {
-  "id": "price:bitway:20261130:up",
-  "kind": "price",
-  "hint": "Bitway (BTW) +6.7% in 1h, +28.6% in 24h, now $1.6",
-  "source": "https://www.coingecko.com/en/coins/bitway",
-  "data": {
-   "h1": 6.6983,
-   "h24": 28.57602,
-   "price": 1.6,
-   "mcap_rank": 34
-  },
-  "found": "2026-11-30T02:11:31Z"
- },
- {
-  "id": "price:rain:20261130:up",
-  "kind": "price",
-  "hint": "Rain (RAIN) +1.1% in 1h, +47.2% in 24h, now $0.00303617",
-  "source": "https://www.coingecko.com/en/coins/rain",
-  "data": {
-   "h1": 1.0937,
-   "h24": 47.15235,
-   "price": 0.00303617,
-   "mcap_rank": 40
-  },
-  "found": "2026-11-30T02:11:31Z"
- },
- {
-  "id": "trend:euler:20261130",
-  "kind": "trending",
-  "hint": "Euler (EUL) trending #3 on CoinGecko, +96.6% 24h",
-  "source": "https://www.coingecko.com/en/coins/euler",
-  "data": {
-   "ch24": 96.6365604096453
-  },
-  "found": "2026-11-30T08:51:45Z"
- },
- {
   "id": "reg:https://www.rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=64078",
   "kind": "regulator",
   "hint": "India RBI: Financial Action Task Force (FATF) High risk and other monitored jurisdictions \u2013 October 28-30, 2026         The Financial Action Task Force (FATF) vide public document &lsquo;High-Risk Jurisdictions ",
@@ -319,5 +190,43 @@
    "ch24": 24.82075595134663
   },
   "found": "2026-12-02T16:44:11Z"
+ },
+ {
+  "id": "price:bitcoin:20261203:up",
+  "kind": "price",
+  "hint": "Bitcoin (BTC) +3.3% in 1h, -9.4% in 24h, now $54,124",
+  "source": "https://www.coingecko.com/en/coins/bitcoin",
+  "data": {
+   "h1": 3.2623,
+   "h24": -9.37534,
+   "price": 54124,
+   "mcap_rank": 1
+  },
+  "found": "2026-12-03T16:59:25Z"
+ },
+ {
+  "id": "trend:algorand:20261203",
+  "kind": "trending",
+  "hint": "Algorand (ALGO) trending #2 on CoinGecko, +24.0% 24h",
+  "source": "https://www.coingecko.com/en/coins/algorand",
+  "data": {
+   "ch24": 23.953671589444575
+  },
+  "found": "2026-12-03T16:59:26Z"
+ },
+ {
+  "id": "hack:ApeChain Bridge:1796169600",
+  "kind": "hack",
+  "hint": "ApeChain Bridge hacked/exploited, ~$9.9M (Token & Share Accounting)",
+  "source": "https://defillama.com/hacks",
+  "data": {
+   "amount": 9870000,
+   "chain": [
+    "ApeChain",
+    "Ethereum"
+   ],
+   "technique": "Unbacked Mint"
+  },
+  "found": "2026-12-03T16:59:26Z"
  }
 ]
