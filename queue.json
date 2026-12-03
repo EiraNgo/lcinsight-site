@@ -307,5 +307,15 @@
    "mcap_rank": 89
   },
   "found": "2026-12-03T20:08:30Z"
+ },
+ {
+  "id": "trend:quantum-resistant-ledger:20261203",
+  "kind": "trending",
+  "hint": "Quantum Resistant Ledger (QRL) trending #3 on CoinGecko, +44.3% 24h",
+  "source": "https://www.coingecko.com/en/coins/quantum-resistant-ledger",
+  "data": {
+   "ch24": 44.33683605410225
+  },
+  "found": "2026-12-03T20:30:41Z"
  }
 ]
