@@ -284,5 +284,15 @@
    "ch24": 17.98175984967061
   },
   "found": "2026-12-03T19:01:28Z"
+ },
+ {
+  "id": "reg:https://www.sec.gov/newsroom/press-releases/2026-115-sec-eight-entities-used-fake-crypto-asset-trading-platforms-steal-more-37-million-us-investors",
+  "kind": "regulator",
+  "hint": "US SEC: SEC: Eight Entities Used Fake Crypto Asset Trading Platforms to Steal More Than $37 Million From U.S. Investors\n The Securities and Exchange Commission today charged eight Colorado-based entities, lik",
+  "source": "https://www.sec.gov/newsroom/press-releases/2026-115-sec-eight-entities-used-fake-crypto-asset-trading-platforms-steal-more-37-million-us-investors",
+  "data": {
+   "source": "US SEC"
+  },
+  "found": "2026-12-03T19:12:38Z"
  }
 ]
