@@ -294,5 +294,18 @@
    "source": "US SEC"
   },
   "found": "2026-12-03T19:12:38Z"
+ },
+ {
+  "id": "price:beldex:20261203:up",
+  "kind": "price",
+  "hint": "Beldex (BDX) +10.3% in 1h, +13.0% in 24h, now $0.072144",
+  "source": "https://www.coingecko.com/en/coins/beldex",
+  "data": {
+   "h1": 10.3382,
+   "h24": 13.0306,
+   "price": 0.072144,
+   "mcap_rank": 89
+  },
+  "found": "2026-12-03T20:08:30Z"
  }
 ]
