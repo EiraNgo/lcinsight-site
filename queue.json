@@ -261,5 +261,18 @@
    "ch24": 57.927701765315064
   },
   "found": "2026-12-03T17:43:48Z"
+ },
+ {
+  "id": "price:algorand:20261203:up",
+  "kind": "price",
+  "hint": "Algorand (ALGO) +0.8% in 1h, +26.3% in 24h, now $0.100737",
+  "source": "https://www.coingecko.com/en/coins/algorand",
+  "data": {
+   "h1": 0.8132,
+   "h24": 26.28056,
+   "price": 0.100737,
+   "mcap_rank": 69
+  },
+  "found": "2026-12-03T18:06:03Z"
  }
 ]
