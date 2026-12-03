@@ -228,5 +228,18 @@
    "technique": "Unbacked Mint"
   },
   "found": "2026-12-03T16:59:26Z"
+ },
+ {
+  "id": "price:algorand:20261203:down",
+  "kind": "price",
+  "hint": "Algorand (ALGO) -6.5% in 1h, +26.2% in 24h, now $0.100775",
+  "source": "https://www.coingecko.com/en/coins/algorand",
+  "data": {
+   "h1": -6.4674,
+   "h24": 26.17006,
+   "price": 0.100775,
+   "mcap_rank": 70
+  },
+  "found": "2026-12-03T17:21:45Z"
  }
 ]
