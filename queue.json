@@ -274,5 +274,15 @@
    "mcap_rank": 69
   },
   "found": "2026-12-03T18:06:03Z"
+ },
+ {
+  "id": "trend:zcash:20261203",
+  "kind": "trending",
+  "hint": "Zcash (ZEC) trending #3 on CoinGecko, +18.0% 24h",
+  "source": "https://www.coingecko.com/en/coins/zcash",
+  "data": {
+   "ch24": 17.98175984967061
+  },
+  "found": "2026-12-03T19:01:28Z"
  }
 ]
