@@ -300,5 +300,15 @@
    "mcap_rank": 10
   },
   "found": "2026-12-04T12:07:24Z"
+ },
+ {
+  "id": "trend:quantus:20261204",
+  "kind": "trending",
+  "hint": "Quantus (QTC) trending #3 on CoinGecko, -33.0% 24h",
+  "source": "https://www.coingecko.com/en/coins/quantus",
+  "data": {
+   "ch24": -33.00908263633634
+  },
+  "found": "2026-12-04T12:18:34Z"
  }
 ]
