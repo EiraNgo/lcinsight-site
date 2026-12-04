@@ -1,78 +1,5 @@
 [
  {
-  "id": "reg:https://www.rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=64078",
-  "kind": "regulator",
-  "hint": "India RBI: Financial Action Task Force (FATF) High risk and other monitored jurisdictions \u2013 October 28-30, 2026         The Financial Action Task Force (FATF) vide public document &lsquo;High-Risk Jurisdictions ",
-  "source": "https://www.rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=64078",
-  "data": {
-   "source": "India RBI"
-  },
-  "found": "2026-11-30T23:03:11Z"
- },
- {
-  "id": "price:bitway:20261201:up",
-  "kind": "price",
-  "hint": "Bitway (BTW) +0.3% in 1h, +28.6% in 24h, now $1.95",
-  "source": "https://www.coingecko.com/en/coins/bitway",
-  "data": {
-   "h1": 0.3474,
-   "h24": 28.61644,
-   "price": 1.95,
-   "mcap_rank": 43
-  },
-  "found": "2026-12-01T00:10:50Z"
- },
- {
-  "id": "trend:pumpchan:20261201",
-  "kind": "trending",
-  "hint": "PumpChan (PUMPCHAN) trending #2 on CoinGecko, -19.5% 24h",
-  "source": "https://www.coingecko.com/en/coins/pumpchan",
-  "data": {
-   "ch24": -19.475502432506783
-  },
-  "found": "2026-12-01T00:57:05Z"
- },
- {
-  "id": "trend:montra:20261201",
-  "kind": "trending",
-  "hint": "Montra (MONTRA) trending #3 on CoinGecko, +29.6% 24h",
-  "source": "https://www.coingecko.com/en/coins/montra",
-  "data": {
-   "ch24": 29.584325326684123
-  },
-  "found": "2026-12-01T01:19:48Z"
- },
- {
-  "id": "trend:evaa-protocol:20261201",
-  "kind": "trending",
-  "hint": "EVAA Protocol (EVAA) trending #3 on CoinGecko, +60.8% 24h",
-  "source": "https://www.coingecko.com/en/coins/evaa-protocol",
-  "data": {
-   "ch24": 60.847066795064805
-  },
-  "found": "2026-12-01T01:31:06Z"
- },
- {
-  "id": "trend:river:20261201",
-  "kind": "trending",
-  "hint": "River (RIVER) trending #3 on CoinGecko, +166.6% 24h",
-  "source": "https://www.coingecko.com/en/coins/river",
-  "data": {
-   "ch24": 166.5682971424055
-  },
-  "found": "2026-12-01T02:39:34Z"
- },
- {
-  "id": "trend:derive:20261201",
-  "kind": "trending",
-  "hint": "Derive (DRV) trending #2 on CoinGecko, +16.0% 24h",
-  "source": "https://www.coingecko.com/en/coins/derive",
-  "data": {
-   "ch24": 16.040289042319085
-  },
-  "found": "2026-12-01T03:25:20Z"
- },
- {
   "id": "price:bitway:20261201:down",
   "kind": "price",
   "hint": "Bitway (BTW) -1.8% in 1h, +32.5% in 24h, now $2.1",
@@ -317,5 +244,25 @@
    "ch24": 44.33683605410225
   },
   "found": "2026-12-03T20:30:41Z"
+ },
+ {
+  "id": "trend:quantum-resistant-ledger:20261204",
+  "kind": "trending",
+  "hint": "Quantum Resistant Ledger (QRL) trending #2 on CoinGecko, +27.8% 24h",
+  "source": "https://www.coingecko.com/en/coins/quantum-resistant-ledger",
+  "data": {
+   "ch24": 27.815448640216893
+  },
+  "found": "2026-12-04T10:04:54Z"
+ },
+ {
+  "id": "trend:zcash:20261204",
+  "kind": "trending",
+  "hint": "Zcash (ZEC) trending #3 on CoinGecko, +27.3% 24h",
+  "source": "https://www.coingecko.com/en/coins/zcash",
+  "data": {
+   "ch24": 27.335895477056887
+  },
+  "found": "2026-12-04T10:04:54Z"
  }
 ]

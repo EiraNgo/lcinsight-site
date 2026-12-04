@@ -34,9 +34,6 @@
 "_warm:US SEC EDGAR 19b-4": "2026-11-07T03:34:50Z",
 "_warm:US SEC EDGAR 424B": "2026-11-07T03:34:50Z",
 "_warm:US OCC": "2026-11-13T00:51:14Z",
-"reg:https://www.justice.gov/opa/pr/3-mexican-nationals-plead-guilty-laundering-millions-dollars-drug-proceeds-united-states": "2026-11-19T20:33:29Z",
-"trend:pearl-2:20261120": "2026-11-20T04:40:52Z",
-"trend:anthropic-prestocks-2:20261120": "2026-11-20T04:40:52Z",
 "price:pearl-2:20261120:down": "2026-11-20T13:46:33Z",
 "trend:wasted-4:20261120": "2026-11-20T13:46:33Z",
 "trend:chunkee-the-manatee:20261120": "2026-11-20T13:46:33Z",
@@ -188,5 +185,7 @@
 "trend:zcash:20261203": "2026-12-03T19:01:28Z",
 "reg:https://www.sec.gov/newsroom/press-releases/2026-115-sec-eight-entities-used-fake-crypto-asset-trading-platforms-steal-more-37-million-us-investors": "2026-12-03T19:12:38Z",
 "price:beldex:20261203:up": "2026-12-03T20:08:30Z",
-"trend:quantum-resistant-ledger:20261203": "2026-12-03T20:30:41Z"
+"trend:quantum-resistant-ledger:20261203": "2026-12-03T20:30:41Z",
+"trend:quantum-resistant-ledger:20261204": "2026-12-04T10:04:54Z",
+"trend:zcash:20261204": "2026-12-04T10:04:54Z"
 }
