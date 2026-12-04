@@ -188,5 +188,17 @@
 "reg:https://www.sec.gov/Archives/edgar/data/2041869/000199937126027072/0001999371-26-027072-index.htm": "2026-12-04T22:18:00Z",
 "reg:https://www.sec.gov/Archives/edgar/data/2039461/000199937126027070/0001999371-26-027070-index.htm": "2026-12-04T22:18:00Z",
 "reg:https://www.sec.gov/Archives/edgar/data/2074409/000119312526488553/0001193125-26-488553-index.htm": "2026-12-04T22:40:09Z",
-"price:bitway:20261204:down": "2026-12-04T22:50:11Z"
+"price:bitway:20261204:down": "2026-12-04T22:50:11Z",
+"price:bitcoin:20261204:down": "2026-12-04T23:01:22Z",
+"price:ethereum:20261204:down": "2026-12-04T23:01:22Z",
+"price:dogecoin:20261204:down": "2026-12-04T23:01:22Z",
+"price:bitway:20261204:up": "2026-12-04T23:01:22Z",
+"price:the-open-network:20261204:down": "2026-12-04T23:01:22Z",
+"price:mantle:20261204:down": "2026-12-04T23:01:22Z",
+"price:polkadot:20261204:down": "2026-12-04T23:01:22Z",
+"price:internet-computer:20261204:down": "2026-12-04T23:01:22Z",
+"price:worldcoin-wld:20261204:down": "2026-12-04T23:01:22Z",
+"price:injective-protocol:20261204:down": "2026-12-04T23:01:22Z",
+"price:lighter:20261204:down": "2026-12-04T23:01:22Z",
+"trend:solana:20261204": "2026-12-04T23:01:22Z"
 }

@@ -321,5 +321,158 @@
    "mcap_rank": 25
   },
   "found": "2026-12-04T22:50:11Z"
+ },
+ {
+  "id": "price:bitcoin:20261204:down",
+  "kind": "price",
+  "hint": "Bitcoin (BTC) -4.3% in 1h, -14.3% in 24h, now $45,937",
+  "source": "https://www.coingecko.com/en/coins/bitcoin",
+  "data": {
+   "h1": -4.342,
+   "h24": -14.30948,
+   "price": 45937,
+   "mcap_rank": 1
+  },
+  "found": "2026-12-04T23:01:22Z"
+ },
+ {
+  "id": "price:ethereum:20261204:down",
+  "kind": "price",
+  "hint": "Ethereum (ETH) -6.6% in 1h, -14.0% in 24h, now $1,400.78",
+  "source": "https://www.coingecko.com/en/coins/ethereum",
+  "data": {
+   "h1": -6.5566,
+   "h24": -14.03567,
+   "price": 1400.78,
+   "mcap_rank": 3
+  },
+  "found": "2026-12-04T23:01:22Z"
+ },
+ {
+  "id": "price:dogecoin:20261204:down",
+  "kind": "price",
+  "hint": "Dogecoin (DOGE) -10.3% in 1h, -17.3% in 24h, now $0.04710507",
+  "source": "https://www.coingecko.com/en/coins/dogecoin",
+  "data": {
+   "h1": -10.3183,
+   "h24": -17.32905,
+   "price": 0.04710507,
+   "mcap_rank": 13
+  },
+  "found": "2026-12-04T23:01:22Z"
+ },
+ {
+  "id": "price:bitway:20261204:up",
+  "kind": "price",
+  "hint": "Bitway (BTW) +4.4% in 1h, +32.1% in 24h, now $2.99",
+  "source": "https://www.coingecko.com/en/coins/bitway",
+  "data": {
+   "h1": 4.4196,
+   "h24": 32.07912,
+   "price": 2.99,
+   "mcap_rank": 25
+  },
+  "found": "2026-12-04T23:01:22Z"
+ },
+ {
+  "id": "price:the-open-network:20261204:down",
+  "kind": "price",
+  "hint": "Gram (prev. Toncoin) (GRAM) -12.8% in 1h, -21.3% in 24h, now $0.677963",
+  "source": "https://www.coingecko.com/en/coins/the-open-network",
+  "data": {
+   "h1": -12.7792,
+   "h24": -21.29224,
+   "price": 0.677963,
+   "mcap_rank": 38
+  },
+  "found": "2026-12-04T23:01:22Z"
+ },
+ {
+  "id": "price:mantle:20261204:down",
+  "kind": "price",
+  "hint": "Mantle (MNT) -21.8% in 1h, -28.6% in 24h, now $0.259714",
+  "source": "https://www.coingecko.com/en/coins/mantle",
+  "data": {
+   "h1": -21.8102,
+   "h24": -28.59294,
+   "price": 0.259714,
+   "mcap_rank": 66
+  },
+  "found": "2026-12-04T23:01:22Z"
+ },
+ {
+  "id": "price:polkadot:20261204:down",
+  "kind": "price",
+  "hint": "Polkadot (DOT) -10.8% in 1h, -22.5% in 24h, now $0.503994",
+  "source": "https://www.coingecko.com/en/coins/polkadot",
+  "data": {
+   "h1": -10.7501,
+   "h24": -22.52734,
+   "price": 0.503994,
+   "mcap_rank": 67
+  },
+  "found": "2026-12-04T23:01:22Z"
+ },
+ {
+  "id": "price:internet-computer:20261204:down",
+  "kind": "price",
+  "hint": "Internet Computer (ICP) -10.3% in 1h, -19.7% in 24h, now $1.51",
+  "source": "https://www.coingecko.com/en/coins/internet-computer",
+  "data": {
+   "h1": -10.2706,
+   "h24": -19.69788,
+   "price": 1.51,
+   "mcap_rank": 68
+  },
+  "found": "2026-12-04T23:01:22Z"
+ },
+ {
+  "id": "price:worldcoin-wld:20261204:down",
+  "kind": "price",
+  "hint": "Worldcoin (WLD) -11.4% in 1h, -20.3% in 24h, now $0.18851",
+  "source": "https://www.coingecko.com/en/coins/worldcoin-wld",
+  "data": {
+   "h1": -11.371,
+   "h24": -20.33869,
+   "price": 0.18851,
+   "mcap_rank": 75
+  },
+  "found": "2026-12-04T23:01:22Z"
+ },
+ {
+  "id": "price:injective-protocol:20261204:down",
+  "kind": "price",
+  "hint": "Injective (INJ) -10.5% in 1h, -18.0% in 24h, now $5.19",
+  "source": "https://www.coingecko.com/en/coins/injective-protocol",
+  "data": {
+   "h1": -10.5294,
+   "h24": -17.99316,
+   "price": 5.19,
+   "mcap_rank": 89
+  },
+  "found": "2026-12-04T23:01:22Z"
+ },
+ {
+  "id": "price:lighter:20261204:down",
+  "kind": "price",
+  "hint": "Lighter (LIT) -13.8% in 1h, -19.8% in 24h, now $1.95",
+  "source": "https://www.coingecko.com/en/coins/lighter",
+  "data": {
+   "h1": -13.7846,
+   "h24": -19.83137,
+   "price": 1.95,
+   "mcap_rank": 95
+  },
+  "found": "2026-12-04T23:01:22Z"
+ },
+ {
+  "id": "trend:solana:20261204",
+  "kind": "trending",
+  "hint": "Solana (SOL) trending #2 on CoinGecko, -18.9% 24h",
+  "source": "https://www.coingecko.com/en/coins/solana",
+  "data": {
+   "ch24": -18.907811164204734
+  },
+  "found": "2026-12-04T23:01:22Z"
  }
 ]
