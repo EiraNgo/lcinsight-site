@@ -1,5 +1,89 @@
 [
 {
+"slug": "usdt-supply-cut-598-6m-in-one-hour-as-bitcoin-slid",
+"url": "https://lcinsight.net/news/usdt-supply-fell-598-6-million-in-one-hour-thursday-night-as-bitcoin.html",
+"title": "USDT supply fell $598.6 million in one hour Thursday night as bitcoin slid below $52,000",
+"dek": "Tether's dollar coin was flat all day, then lost $598.6 million of circulating supply between 9 p.m. and 10 p.m. ET. USDC and USDS shrank too, and the four big dollar stablecoins we checked are down $773.9 million since Thursday morning.",
+"category": "Markets",
+"guide": false,
+"hot": false,
+"published": "2026-12-04T01:05:00-05:00",
+"image": "https://lcinsight.net/og/usdt-supply-cut-598-6m-in-one-hour-as-bitcoin-slid.jpg",
+"hashtags": [
+"#Stablecoins",
+"#USDT",
+"#USDC",
+"#OnChainData"
+]
+},
+{
+"slug": "etf-whale-flows-december-4-bitcoin-etfs-lose-299-7m",
+"url": "https://lcinsight.net/news/etf-and-whale-flows-december-4-bitcoin-etfs-lose-299-7m-erasing.html",
+"title": "ETF & Whale Flows, December 4: bitcoin ETFs lose $299.7M, erasing Wednesday's $191.1M inflow",
+"dek": "Early figures show U.S. spot bitcoin funds lost $299.7 million on Thursday, one day after their first inflow in 11 sessions. Ether funds lost $53.1 million. Bitcoin is now near $51,500.",
+"category": "ETFs",
+"guide": false,
+"hot": true,
+"published": "2026-12-04T01:00:00-05:00",
+"image": "https://lcinsight.net/og/etf-whale-flows-december-4-bitcoin-etfs-lose-299-7m.jpg",
+"hashtags": [
+"#ETFWhaleFlows",
+"#ETF",
+"#Bitcoin",
+"#Ethereum"
+],
+"x_thread": [
+"🐋 ETF & Whale Flows, December 4: bitcoin ETFs lose $299.7M, erasing Wednesday's $191.1M inflow\n\nEarly figures show U.S. spot bitcoin funds lost $299.7 million on Thursday, one day after their first inflow in 11 sessions. Ether funds lost $53.1 million.",
+"U.S. spot bitcoin ETFs had net outflows of $299.7 million on Thursday, December 3, in CoinMarketCap's preliminary figure.",
+"That erases Wednesday's $191.1 million inflow and leaves the funds down $428.2 million in the first three trading days of December.",
+"Spot ether ETFs lost $53.1 million, their biggest daily outflow since November 30 ($107.3 million).",
+"Full story, with every source 👇\nhttps://lcinsight.net/news/etf-and-whale-flows-december-4-bitcoin-etfs-lose-299-7m-erasing.html\n#ETFWhaleFlows #ETF"
+]
+},
+{
+"slug": "rumor-vs-record-crash-explainer-prices-true-nsa-whale-unverified",
+"url": "https://lcinsight.net/news/rumor-vs-record-crash-posts-prices-check-out-but-its-nsa-and-whale.html",
+"title": "Rumor vs record: crash post's prices check out, but its NSA and whale claims lack proof",
+"dek": "An explainer shared on social media blamed bitcoin's fall on liquidations, an NSA quantum warning and whale deposits. Of the seven lines we checked, the two price figures hold up and five could not be confirmed on primary records.",
+"category": "Markets",
+"guide": false,
+"hot": true,
+"published": "2026-12-04T01:00:00-05:00",
+"image": "https://lcinsight.net/og/rumor-vs-record-crash-explainer-prices-true-nsa-whale-unverified.jpg",
+"hashtags": [
+"#RumorCheck",
+"#Bitcoin",
+"#Ethereum",
+"#Whales",
+"#Data"
+],
+"x_thread": [
+"🐋 Rumor vs record: crash post's prices check out, but its NSA and whale claims lack proof\n\nAn explainer shared on social media blamed bitcoin's fall on liquidations, an NSA quantum warning and whale deposits.",
+"The post's bitcoin price of $52,846.86 and ether price of $1,527.40 match CoinGecko and CoinMarketCap data from about 6 a.m. to 6:35 a.m. ET on December 3, 2026.",
+"Its claim that the NSA advised an \"immediate shift\" to post-quantum cryptography on December 2 has no match on the NSA's post-quantum page, whose latest dated post-quantum item is from March 4, 2025.",
+"A 4,501 BTC whale deposit, six 17-year-old miner wallets and $1.86 billion in liquidations come with no addresses or primary data, so we rate them unverified.",
+"Full story, with every source 👇\nhttps://lcinsight.net/news/rumor-vs-record-crash-posts-prices-check-out-but-its-nsa-and-whale.html\n#RumorCheck #Bitcoin"
+]
+},
+{
+"slug": "bitcoin-low-deepens-to-50785-three-rebounds-fade",
+"url": "https://lcinsight.net/news/bitcoin-sinks-to-50-785-its-lowest-since-august-2024-as-three-rebounds.html",
+"title": "Bitcoin sinks to $50,785, its lowest since August 2024, as three rebounds above $53,000 fade",
+"dek": "After our $52,515 report, bitcoin kept falling to a daily low of $50,785.41 on December 3. It bounced to $54,834, slid back twice and sat near $51,500 at midnight ET. Ether held up far better.",
+"category": "Markets",
+"guide": false,
+"hot": false,
+"published": "2026-12-04T00:55:00-05:00",
+"image": "https://lcinsight.net/og/bitcoin-low-deepens-to-50785-three-rebounds-fade.jpg",
+"hashtags": [
+"#Bitcoin",
+"#Ethereum",
+"#PriceMoves",
+"#Markets",
+"#Data"
+]
+},
+{
 "slug": "hyperliquid-24h-volume-doubles-to-16-35b-in-six-hours",
 "url": "https://lcinsight.net/news/hyperliquids-24-hour-volume-more-than-doubled-to-16-35-billion-in-six.html",
 "title": "Hyperliquid's 24-hour volume more than doubled to $16.35 billion in six hours of the crash",
@@ -4430,84 +4514,6 @@
 "CoinGecko lists a total supply of 1 billion PREDICT. We could not reopen Predict.fun's own posts today, so the 70 million airdrop size, the 35% or 100% choice and a November 26 deadline stay unverified.",
 "MetaMask's own support page says: \"At this time, there are no plans for a $MASK token.\" Any page offering a MetaMask token claim should be treated as fake.",
 "Full story, with every source 👇\nhttps://lcinsight.net/news/rumor-vs-record-no-official-date-for-predict-funs-airdrop-claim-and-no.html\n#RumorCheck #Predictfun"
-]
-},
-{
-"slug": "hyperliquid-bridge-lost-515m-in-8-days-arbitrum-usdc-up-92m",
-"url": "https://lcinsight.net/news/515-million-left-hyperliquids-bridge-in-8-days-arbitrums-usdc-rose-92.html",
-"title": "$515 million left Hyperliquid's bridge in 8 days. Arbitrum's USDC rose $92 million in a day",
-"dek": "DefiLlama data show the Hyperliquid Bridge fell 8.4% since November 9 and USDC on Hyperliquid's chain dropped $194 million in a day. USDC on Arbitrum, Base Bridge and LayerZero gained.",
-"category": "DeFi",
-"guide": false,
-"hot": false,
-"published": "2026-11-18T01:02:00-05:00",
-"image": "https://lcinsight.net/og/hyperliquid-bridge-lost-515m-in-8-days-arbitrum-usdc-up-92m.jpg",
-"hashtags": [
-"#Hyperliquid",
-"#Bridges",
-"#Arbitrum",
-"#USDC",
-"#DefiLlama"
-]
-},
-{
-"slug": "pearl-up-53-percent-in-six-days-18-percent-of-coins-circulate",
-"url": "https://lcinsight.net/news/pearl-climbed-53-percent-in-six-days-to-1-84-as-bitcoin-fell-only-18.html",
-"title": "Pearl climbed 53% in six days to $1.84 as bitcoin fell. Only 18% of its coins are out",
-"dek": "The coin of Pearl, a blockchain that pays GPU miners for AI math, is back on CoinGecko's trending list. Its market value rose by about $184 million in a week, but all 2.1 billion coins would be worth $3.86 billion.",
-"category": "Markets",
-"guide": false,
-"hot": true,
-"published": "2026-11-18T01:00:00-05:00",
-"image": "https://lcinsight.net/og/pearl-up-53-percent-in-six-days-18-percent-of-coins-circulate.jpg",
-"hashtags": [
-"#Pearl",
-"#PEARL",
-"#AI",
-"#Mining",
-"#Trending"
-],
-"x_thread": [
-"📉 Pearl climbed 53% in six days to $1.84 as bitcoin fell. Only 18% of its coins are out\n\nThe coin of Pearl, a blockchain that pays GPU miners for AI math, is back on CoinGecko's trending list.",
-"CoinGecko shows PEARL at about $1.84 at 12:44 a.m. ET on November 18, 2026, up 8.6% in 24 hours. It ranks 85th by market value, at about $704 million.",
-"The climb from the week's low of about $1.20 at 10 a.m. ET on November 12 is 53%. Over the same seven days bitcoin fell 12.7%, to about $64,650.",
-"Only about 382.7 million of a maximum 2.1 billion PEARL circulate, about 18%. The fully diluted value is about $3.86 billion. PEARL is still 25% below its $2.46 record from October 21.",
-"Full story, with every source 👇\nhttps://lcinsight.net/news/pearl-climbed-53-percent-in-six-days-to-1-84-as-bitcoin-fell-only-18.html\n#Pearl #PEARL"
-]
-},
-{
-"slug": "sky-usds-lost-1-63b-in-a-month-12-dollar-tokens-shrank-850m",
-"url": "https://lcinsight.net/news/skys-usds-lost-1-63-billion-in-a-month-almost-a-quarter-of-its-supply.html",
-"title": "Sky's USDS lost $1.63 billion in a month, almost a quarter of its supply",
-"dek": "The 12 biggest dollar stablecoins shrank $850 million in a day and $3.61 billion in a week, DefiLlama data show. USDS fell $121 million in a day, and USDC lost ground on Hyperliquid, Solana and Base.",
-"category": "Markets",
-"guide": false,
-"hot": false,
-"published": "2026-11-18T01:00:00-05:00",
-"image": "https://lcinsight.net/og/sky-usds-lost-1-63b-in-a-month-12-dollar-tokens-shrank-850m.jpg",
-"hashtags": [
-"#Stablecoins",
-"#USDS",
-"#Sky",
-"#USDC",
-"#DefiLlama"
-]
-},
-{
-"slug": "binance-anthropic-ipo-token-sale-500m-cap-perp-resized-13x",
-"url": "https://lcinsight.net/news/binance-opens-a-500-million-anthropic-ipo-token-sale-a-day-after.html",
-"title": "Binance opens a $500 million Anthropic IPO token sale, a day after cutting its perp price 13x",
-"dek": "Binance Wallet takes USDC orders for Anthropic stock tokens from 1 a.m. to 9 a.m. ET on Wednesday, at an indicative $70 to $78 each. On Tuesday, Binance Futures shrank the price of its Anthropic pre-IPO contract by a factor of 13.116 and renamed it ANTUSDT.",
-"category": "Exchanges",
-"guide": false,
-"hot": false,
-"published": "2026-11-18T00:55:00-05:00",
-"image": "https://lcinsight.net/og/binance-anthropic-ipo-token-sale-500m-cap-perp-resized-13x.jpg",
-"hashtags": [
-"#Binance",
-"#TokenizedStocks",
-"#IPO",
-"#Derivatives"
 ]
 }
 ]
