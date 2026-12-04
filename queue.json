@@ -474,5 +474,15 @@
    "ch24": -18.907811164204734
   },
   "found": "2026-12-04T23:01:22Z"
+ },
+ {
+  "id": "trend:bitcoin:20261204",
+  "kind": "trending",
+  "hint": "Bitcoin (BTC) trending #1 on CoinGecko, -17.5% 24h",
+  "source": "https://www.coingecko.com/en/coins/bitcoin",
+  "data": {
+   "ch24": -17.476262196621743
+  },
+  "found": "2026-12-04T23:23:36Z"
  }
 ]
