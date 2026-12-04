@@ -281,5 +281,15 @@
  "trend:evaa-protocol:20261202",
  "price:ritual:20261202:up",
  "trend:asenseai:20261202",
- "trend:super-inu-2:20261202"
+ "trend:super-inu-2:20261202",
+ "price:bitcoin:20261203:up",
+ "trend:algorand:20261203",
+ "hack:ApeChain Bridge:1796169600",
+ "price:algorand:20261203:down",
+ "trend:quantus:20261203",
+ "trend:starknet:20261203",
+ "price:algorand:20261203:up",
+ "trend:zcash:20261203",
+ "price:beldex:20261203:up",
+ "trend:quantum-resistant-ledger:20261203"
 ]
