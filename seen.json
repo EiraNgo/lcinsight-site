@@ -34,14 +34,6 @@
 "_warm:US SEC EDGAR 19b-4": "2026-11-07T03:34:50Z",
 "_warm:US SEC EDGAR 424B": "2026-11-07T03:34:50Z",
 "_warm:US OCC": "2026-11-13T00:51:14Z",
-"price:pearl-2:20261120:down": "2026-11-20T13:46:33Z",
-"trend:wasted-4:20261120": "2026-11-20T13:46:33Z",
-"trend:chunkee-the-manatee:20261120": "2026-11-20T13:46:33Z",
-"price:bitcoin:20261120:down": "2026-11-20T16:06:12Z",
-"price:ethereum:20261120:down": "2026-11-20T16:06:12Z",
-"price:rain:20261120:up": "2026-11-20T17:53:18Z",
-"trend:lucia-2:20261120": "2026-11-20T18:40:55Z",
-"hack:Wagyu (XMR1):1795132800": "2026-11-20T19:04:17Z",
 "trend:pearl-2:20261121": "2026-11-21T00:04:31Z",
 "trend:lighter:20261121": "2026-11-21T00:16:29Z",
 "price:bitcoin:20261121:up": "2026-11-21T07:01:22Z",
@@ -191,5 +183,8 @@
 "trend:evaa-protocol:20261204": "2026-12-04T10:16:03Z",
 "price:zcash:20261204:up": "2026-12-04T10:27:17Z",
 "price:zcash:20261204:down": "2026-12-04T12:07:24Z",
-"trend:quantus:20261204": "2026-12-04T12:18:34Z"
+"trend:quantus:20261204": "2026-12-04T12:18:34Z",
+"hack:Hydration Lending:1796256000": "2026-12-04T22:16:48Z",
+"reg:https://www.sec.gov/Archives/edgar/data/2041869/000199937126027072/0001999371-26-027072-index.htm": "2026-12-04T22:18:00Z",
+"reg:https://www.sec.gov/Archives/edgar/data/2039461/000199937126027070/0001999371-26-027070-index.htm": "2026-12-04T22:18:00Z"
 }

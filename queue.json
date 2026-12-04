@@ -1,51 +1,5 @@
 [
  {
-  "id": "price:bitway:20261201:down",
-  "kind": "price",
-  "hint": "Bitway (BTW) -1.8% in 1h, +32.5% in 24h, now $2.1",
-  "source": "https://www.coingecko.com/en/coins/bitway",
-  "data": {
-   "h1": -1.7898,
-   "h24": 32.54277,
-   "price": 2.1,
-   "mcap_rank": 42
-  },
-  "found": "2026-12-01T13:34:38Z"
- },
- {
-  "id": "trend:world-liberty-financial:20261201",
-  "kind": "trending",
-  "hint": "World Liberty Financial (WLFI) trending #2 on CoinGecko, +23.6% 24h",
-  "source": "https://www.coingecko.com/en/coins/world-liberty-financial",
-  "data": {
-   "ch24": 23.599410624026934
-  },
-  "found": "2026-12-01T15:39:27Z"
- },
- {
-  "id": "price:pieverse:20261201:down",
-  "kind": "price",
-  "hint": "Pieverse (PIEVERSE) -2.1% in 1h, -26.2% in 24h, now $3.04",
-  "source": "https://www.coingecko.com/en/coins/pieverse",
-  "data": {
-   "h1": -2.0645,
-   "h24": -26.21395,
-   "price": 3.04,
-   "mcap_rank": 74
-  },
-  "found": "2026-12-01T15:50:52Z"
- },
- {
-  "id": "trend:official-trump:20261201",
-  "kind": "trending",
-  "hint": "Official Trump (TRUMP) trending #3 on CoinGecko, +50.6% 24h",
-  "source": "https://www.coingecko.com/en/coins/official-trump",
-  "data": {
-   "ch24": 50.590852030454656
-  },
-  "found": "2026-12-01T16:13:14Z"
- },
- {
   "id": "trend:ritual:20261202",
   "kind": "trending",
   "hint": "Ritual (RITUAL) trending #1 on CoinGecko, +782.8% 24h",
@@ -310,5 +264,39 @@
    "ch24": -33.00908263633634
   },
   "found": "2026-12-04T12:18:34Z"
+ },
+ {
+  "id": "hack:Hydration Lending:1796256000",
+  "kind": "hack",
+  "hint": "Hydration Lending hacked/exploited, ~$2.2M (Access Control)",
+  "source": "https://defillama.com/hacks",
+  "data": {
+   "amount": 2230000,
+   "chain": [
+    "Hydration"
+   ],
+   "technique": "Caller Impersonation"
+  },
+  "found": "2026-12-04T22:16:48Z"
+ },
+ {
+  "id": "reg:https://www.sec.gov/Archives/edgar/data/2041869/000199937126027072/0001999371-26-027072-index.htm",
+  "kind": "regulator",
+  "hint": "US SEC EDGAR 424B: 424B3 - Canary Marinade Solana ETF (0002041869) (Filer)",
+  "source": "https://www.sec.gov/Archives/edgar/data/2041869/000199937126027072/0001999371-26-027072-index.htm",
+  "data": {
+   "source": "US SEC EDGAR 424B"
+  },
+  "found": "2026-12-04T22:18:00Z"
+ },
+ {
+  "id": "reg:https://www.sec.gov/Archives/edgar/data/2039461/000199937126027070/0001999371-26-027070-index.htm",
+  "kind": "regulator",
+  "hint": "US SEC EDGAR 424B: 424B3 - Canary Litecoin ETF (0002039461) (Filer)",
+  "source": "https://www.sec.gov/Archives/edgar/data/2039461/000199937126027070/0001999371-26-027070-index.htm",
+  "data": {
+   "source": "US SEC EDGAR 424B"
+  },
+  "found": "2026-12-04T22:18:00Z"
  }
 ]
