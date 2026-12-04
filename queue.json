@@ -287,5 +287,18 @@
    "mcap_rank": 10
   },
   "found": "2026-12-04T10:27:17Z"
+ },
+ {
+  "id": "price:zcash:20261204:down",
+  "kind": "price",
+  "hint": "Zcash (ZEC) -0.5% in 1h, +31.5% in 24h, now $917.56",
+  "source": "https://www.coingecko.com/en/coins/zcash",
+  "data": {
+   "h1": -0.5485,
+   "h24": 31.50452,
+   "price": 917.56,
+   "mcap_rank": 10
+  },
+  "found": "2026-12-04T12:07:24Z"
  }
 ]
