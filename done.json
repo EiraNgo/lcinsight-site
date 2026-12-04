@@ -291,5 +291,9 @@
  "price:algorand:20261203:up",
  "trend:zcash:20261203",
  "price:beldex:20261203:up",
- "trend:quantum-resistant-ledger:20261203"
+ "trend:quantum-resistant-ledger:20261203",
+ "trend:quantum-resistant-ledger:20261204",
+ "trend:zcash:20261204",
+ "trend:evaa-protocol:20261204",
+ "price:zcash:20261204:up"
 ]
