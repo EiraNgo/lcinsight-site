@@ -308,5 +308,18 @@
    "source": "US SEC EDGAR 424B"
   },
   "found": "2026-12-04T22:40:09Z"
+ },
+ {
+  "id": "price:bitway:20261204:down",
+  "kind": "price",
+  "hint": "Bitway (BTW) -4.4% in 1h, +35.1% in 24h, now $3.03",
+  "source": "https://www.coingecko.com/en/coins/bitway",
+  "data": {
+   "h1": -4.4093,
+   "h24": 35.10869,
+   "price": 3.03,
+   "mcap_rank": 25
+  },
+  "found": "2026-12-04T22:50:11Z"
  }
 ]
