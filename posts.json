@@ -1,5 +1,84 @@
 [
 {
+"slug": "10m-jusdt-shark-buy-was-a-usdt-deposit-into-justlend",
+"url": "https://lcinsight.net/news/the-10-million-jusdt-shark-buy-on-tron-was-a-usdt-deposit-into.html",
+"title": "The $10 million jUSDT 'shark buy' on Tron was a USDT deposit into JustLend",
+"dek": "DeepSea's biggest shark buy of the last 24 hours was one Tron wallet putting 10 million USDT into JustLend, a lending market, as bitcoin slid. Tronscan shows the deposit, and 18 later transfers all with one unlabeled address.",
+"category": "DeFi",
+"guide": false,
+"hot": true,
+"published": "2026-12-04T07:05:00-05:00",
+"image": "https://lcinsight.net/og/10m-jusdt-shark-buy-was-a-usdt-deposit-into-justlend.jpg",
+"hashtags": [
+"#DeepSea",
+"#Desea",
+"#Sharks",
+"#USDT",
+"#TRON"
+],
+"x_thread": [
+"🐋 The $10 million jUSDT 'shark buy' on Tron was a USDT deposit into JustLend\n\nDeepSea's biggest shark buy of the last 24 hours was one Tron wallet putting 10 million USDT into JustLend, a lending market, as bitcoin slid.",
+"DeepSea's 24-hour shark table, built at 6:35 a.m. ET on December 4, puts jUSDT on Tron at the top of the buying side: $10,000,000 bought, nothing sold, by one shark wallet.",
+"Tronscan shows the trade was a deposit. At 11:33 a.m. ET on December 3, the wallet called mint on JustLend's jUSDT contract, sent 10,000,000 USDT and got back 916,703,343.85 jUSDT, the token JustLend issues to lenders.",
+"The wallet's only 'sale' in the table, $204,292, was 4 BTC tokens sent to another address at 3:49 a.m. ET. All 18 of its transfers since the deposit were with that same unlabeled address.",
+"Full story, with every source 👇\nhttps://lcinsight.net/news/the-10-million-jusdt-shark-buy-on-tron-was-a-usdt-deposit-into.html\n#DeepSea #Desea"
+]
+},
+{
+"slug": "aave-daily-fees-jump-to-6-16m-highest-since-june-in-crash",
+"url": "https://lcinsight.net/news/aaves-daily-fees-jump-more-than-fivefold-to-6-16-million-in-the-crash.html",
+"title": "Aave's daily fees jump more than fivefold to $6.16 million in the crash, most since June",
+"dek": "DefiLlama's data shows the lending app's fees went from about $1.09 million on December 1 to $6.16 million in its latest daily count, as bitcoin fell toward $50,000.",
+"category": "DeFi",
+"guide": false,
+"hot": false,
+"published": "2026-12-04T07:05:00-05:00",
+"image": "https://lcinsight.net/og/aave-daily-fees-jump-to-6-16m-highest-since-june-in-crash.jpg",
+"hashtags": [
+"#Aave",
+"#DeFi",
+"#DefiLlama",
+"#Liquidations",
+"#Bitcoin"
+]
+},
+{
+"slug": "binance-200m-usdt-outflows-went-to-another-binance-wallet",
+"url": "https://lcinsight.net/news/binances-200-million-of-usdt-outflows-in-the-crash-went-to-another.html",
+"title": "Binance's $200 million of USDT 'outflows' in the crash went to another Binance wallet",
+"dek": "Five USDT transfers worth $200 million, the biggest moves out of Binance that DeepSea logged overnight, went from one Binance wallet to another, Etherscan shows. Across all exchange wallets, DefiLlama counts $510.2 million flowing into Binance in a day.",
+"category": "Exchanges",
+"guide": false,
+"hot": false,
+"published": "2026-12-04T07:00:00-05:00",
+"image": "https://lcinsight.net/og/binance-200m-usdt-outflows-went-to-another-binance-wallet.jpg",
+"hashtags": [
+"#DeepSea",
+"#Desea",
+"#Binance",
+"#USDT",
+"#RLUSD"
+]
+},
+{
+"slug": "strategy-852500-bitcoin-20-8b-below-cost-near-51000",
+"url": "https://lcinsight.net/news/strategys-852-500-bitcoin-now-sit-20-8-billion-below-cost-with-bitcoin.html",
+"title": "Strategy's 852,500 bitcoin now sit $20.8 billion below cost with bitcoin near $51,000",
+"dek": "Strategy paid an average of $75,424 per coin, its latest SEC filing shows. At Friday morning's price of about $51,000, its stack is worth roughly $43.5 billion against a $64.3 billion cost.",
+"category": "Markets",
+"guide": false,
+"hot": false,
+"published": "2026-12-04T07:00:00-05:00",
+"image": "https://lcinsight.net/og/strategy-852500-bitcoin-20-8b-below-cost-near-51000.jpg",
+"hashtags": [
+"#CryptoStocks",
+"#Strategy",
+"#MSTR",
+"#Bitcoin",
+"#BitcoinTreasury"
+]
+},
+{
 "slug": "usdt-supply-cut-598-6m-in-one-hour-as-bitcoin-slid",
 "url": "https://lcinsight.net/news/usdt-supply-fell-598-6-million-in-one-hour-thursday-night-as-bitcoin.html",
 "title": "USDT supply fell $598.6 million in one hour Thursday night as bitcoin slid below $52,000",
@@ -18,9 +97,9 @@
 },
 {
 "slug": "etf-whale-flows-december-4-bitcoin-etfs-lose-299-7m",
-"url": "https://lcinsight.net/news/etf-and-whale-flows-december-4-bitcoin-etfs-lose-299-7m-erasing.html",
-"title": "ETF & Whale Flows, December 4: bitcoin ETFs lose $299.7M, erasing Wednesday's $191.1M inflow",
-"dek": "Early figures show U.S. spot bitcoin funds lost $299.7 million on Thursday, one day after their first inflow in 11 sessions. Ether funds lost $53.1 million. Bitcoin is now near $51,500.",
+"url": "https://lcinsight.net/news/etf-and-whale-flows-december-4-bitcoin-etfs-lose-720-1m-worst-day-in.html",
+"title": "ETF & Whale Flows, December 4: bitcoin ETFs lose $720.1M, worst day in at least 3 months",
+"dek": "Final figures show U.S. spot bitcoin funds lost $720.1 million on Thursday, more than any day since at least early September. Ether funds lost $154.3 million. Bitcoin is near $51,000.",
 "category": "ETFs",
 "guide": false,
 "hot": true,
@@ -33,11 +112,11 @@
 "#Ethereum"
 ],
 "x_thread": [
-"🐋 ETF & Whale Flows, December 4: bitcoin ETFs lose $299.7M, erasing Wednesday's $191.1M inflow\n\nEarly figures show U.S. spot bitcoin funds lost $299.7 million on Thursday, one day after their first inflow in 11 sessions. Ether funds lost $53.1 million.",
-"U.S. spot bitcoin ETFs had net outflows of $299.7 million on Thursday, December 3, in CoinMarketCap's preliminary figure.",
-"That erases Wednesday's $191.1 million inflow and leaves the funds down $428.2 million in the first three trading days of December.",
-"Spot ether ETFs lost $53.1 million, their biggest daily outflow since November 30 ($107.3 million).",
-"Full story, with every source 👇\nhttps://lcinsight.net/news/etf-and-whale-flows-december-4-bitcoin-etfs-lose-299-7m-erasing.html\n#ETFWhaleFlows #ETF"
+"🐋 ETF & Whale Flows, December 4: bitcoin ETFs lose $720.1M, worst day in at least 3 months\n\nFinal figures show U.S. spot bitcoin funds lost $720.1 million on Thursday, more than any day since at least early September. Ether funds lost $154.3 million.",
+"U.S. spot bitcoin ETFs had net outflows of $720.1 million on Thursday, December 3, in CoinMarketCap's final figure.",
+"That is the largest daily outflow in CoinMarketCap's 90-day series, which starts September 7. The previous biggest was $643.2 million on October 30.",
+"Spot ether ETFs lost $154.3 million, their biggest daily outflow since November 9 ($163.4 million).",
+"Full story, with every source 👇\nhttps://lcinsight.net/news/etf-and-whale-flows-december-4-bitcoin-etfs-lose-720-1m-worst-day-in.html\n#ETFWhaleFlows #ETF"
 ]
 },
 {
@@ -4421,99 +4500,6 @@
 "Its 90-day result is only +$171,300, so the month's gain followed a loss of about $28.4 million in the two months before.",
 "Its 30 open positions total $3.06 million, all at 3x leverage. A $2.75 million bitcoin short is 90% of that.",
 "Full story, with every source 👇\nhttps://lcinsight.net/news/smart-money-trader-smad53-traded-47-6-billion-in-30-days-its-open-bets.html\n#DeepSea #Desea"
-]
-},
-{
-"slug": "sharks-pulled-18-5m-usdc-from-aave-arbitrum-both-now-zero",
-"url": "https://lcinsight.net/news/two-sharks-pulled-18-5-million-of-usdc-from-aave-on-arbitrum-in-a-day.html",
-"title": "Two sharks pulled $18.5 million of USDC from Aave on Arbitrum in a day. Both now hold none",
-"dek": "The No. 2 trader on DeepSea's smart money board took out its last $10.05 million. An unlabeled wallet withdrew $8.46 million. Arbiscan shows both balances at zero.",
-"category": "DeFi",
-"guide": false,
-"hot": true,
-"published": "2026-11-18T01:12:00-05:00",
-"image": "https://lcinsight.net/og/sharks-pulled-18-5m-usdc-from-aave-arbitrum-both-now-zero.jpg",
-"hashtags": [
-"#DeepSea",
-"#Desea",
-"#Sharks",
-"#Aave",
-"#Arbitrum"
-],
-"x_thread": [
-"🐋 Two sharks pulled $18.5 million of USDC from Aave on Arbitrum in a day. Both now hold none\n\nThe No. 2 trader on DeepSea's smart money board took out its last $10.05 million. An unlabeled wallet withdrew $8.46 million. Arbiscan shows both balances at zero.",
-"DeepSea's 24-hour shark feed shows $18.52 million of Aave's Arbitrum USDC deposit token sold and none bought, in 3 trades by 2 wallets: the biggest shark sale on any chain.",
-"SM6e36, No. 2 on DeepSea's 7-day smart money board, withdrew $9.50 million at 8:27 a.m. ET and $551,869 at 5:50 p.m. ET on November 17.",
-"An unlabeled wallet withdrew 8.46 million USDC at 5:05 p.m. ET. Arbiscan shows the Aave withdrawal, and zero left in both wallets.",
-"Full story, with every source 👇\nhttps://lcinsight.net/news/two-sharks-pulled-18-5-million-of-usdc-from-aave-on-arbitrum-in-a-day.html\n#DeepSea #Desea"
-]
-},
-{
-"slug": "kol-tech-bought-five-pika-tokens-at-launch-second",
-"url": "https://lcinsight.net/news/kol-tech-bought-five-pika-tokens-within-a-second-of-launch-each-pool.html",
-"title": "KOL 'tech' bought five PIKA tokens within a second of launch. Each pool now holds under $1",
-"dek": "DeepSea logs the BNB Chain wallet buying every new PIKA within one second of launch. DexScreener now shows all five pools with less than $1 of liquidity.",
-"category": "Markets",
-"guide": false,
-"hot": true,
-"published": "2026-11-18T01:10:00-05:00",
-"image": "https://lcinsight.net/og/kol-tech-bought-five-pika-tokens-at-launch-second.jpg",
-"hashtags": [
-"#DeepSea",
-"#Desea",
-"#KOLs",
-"#BSC",
-"#Memecoins"
-],
-"x_thread": [
-"👀 KOL 'tech' bought five PIKA tokens within a second of launch. Each pool now holds under $1\n\nDeepSea logs the BNB Chain wallet buying every new PIKA within one second of launch. DexScreener now shows all five pools with less than $1 of liquidity.",
-"DeepSea's trade feed shows the wallet it labels as KOL \"tech\" buying five different tokens named PIKA on BNB Chain between 2:22 p.m. and 9:23 p.m. ET on November 17.",
-"DexScreener's pool records match: each buy came in the same second as, or one second after, the PancakeSwap pool for that PIKA was created.",
-"By 12:50 a.m. ET each pool held $0.18 or less, and all five were down 99.9% or more in 24 hours.",
-"Full story, with every source 👇\nhttps://lcinsight.net/news/kol-tech-bought-five-pika-tokens-within-a-second-of-launch-each-pool.html\n#DeepSea #Desea"
-]
-},
-{
-"slug": "sparklend-shrank-447m-in-7-days-maple-up-5-7-percent-in-a-day",
-"url": "https://lcinsight.net/news/sparklend-shrank-447-million-in-seven-days-while-maple-grew-5-7.html",
-"title": "SparkLend shrank $447 million in seven days while Maple grew 5.7% in a single day",
-"dek": "DefiLlama data show the lender SparkLend fell 10% since November 10 to $4.00 billion, with a $404 million drop in one day. Lender Maple rose to $2.33 billion.",
-"category": "DeFi",
-"guide": false,
-"hot": false,
-"published": "2026-11-18T01:06:00-05:00",
-"image": "https://lcinsight.net/og/sparklend-shrank-447m-in-7-days-maple-up-5-7-percent-in-a-day.jpg",
-"hashtags": [
-"#DeFi",
-"#Sky",
-"#Ethereum",
-"#DefiLlama",
-"#Data"
-]
-},
-{
-"slug": "rumor-vs-record-predict-airdrop-claim-today-metamask-token",
-"url": "https://lcinsight.net/news/rumor-vs-record-no-official-date-for-predict-funs-airdrop-claim-and-no.html",
-"title": "Rumor vs record: no official date for Predict.fun's airdrop claim, and no MetaMask token",
-"dek": "Posts say PREDICT's delayed Season 1 claim opens November 18 and that a MetaMask token claim closes November 26. We checked four claims against official pages and CoinGecko. Three could not be confirmed on any official page we could open, and one is wrong.",
-"category": "Airdrops",
-"guide": false,
-"hot": true,
-"published": "2026-11-18T01:05:00-05:00",
-"image": "https://lcinsight.net/og/rumor-vs-record-predict-airdrop-claim-today-metamask-token.jpg",
-"hashtags": [
-"#RumorCheck",
-"#Predictfun",
-"#PREDICT",
-"#MetaMask",
-"#Airdrops"
-],
-"x_thread": [
-"🎁 Rumor vs record: no official date for Predict.fun's airdrop claim, and no MetaMask token\n\nPosts say PREDICT's delayed Season 1 claim opens November 18 and that a MetaMask token claim closes November 26. We checked four claims against official pages and CoinGecko.",
-"We found no official Predict.fun or Binance page we could open that confirms a November 18 claim date. At 12:40 a.m. ET, CoinGecko still showed no price, no trading markets and no circulating supply for PREDICT.",
-"CoinGecko lists a total supply of 1 billion PREDICT. We could not reopen Predict.fun's own posts today, so the 70 million airdrop size, the 35% or 100% choice and a November 26 deadline stay unverified.",
-"MetaMask's own support page says: \"At this time, there are no plans for a $MASK token.\" Any page offering a MetaMask token claim should be treated as fake.",
-"Full story, with every source 👇\nhttps://lcinsight.net/news/rumor-vs-record-no-official-date-for-predict-funs-airdrop-claim-and-no.html\n#RumorCheck #Predictfun"
 ]
 }
 ]
