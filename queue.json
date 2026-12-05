@@ -579,5 +579,15 @@
    "ch24": 32.64043787997475
   },
   "found": "2026-12-05T01:03:37Z"
+ },
+ {
+  "id": "trend:starknet:20261205",
+  "kind": "trending",
+  "hint": "Starknet (STRK) trending #3 on CoinGecko, +23.9% 24h",
+  "source": "https://www.coingecko.com/en/coins/starknet",
+  "data": {
+   "ch24": 23.871665828700593
+  },
+  "found": "2026-12-05T05:46:47Z"
  }
 ]
