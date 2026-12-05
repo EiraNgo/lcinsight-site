@@ -318,5 +318,8 @@
  "trend:bitcoin:20261204",
  "price:algorand:20261205:up",
  "price:mantle:20261205:down",
- "trend:solana:20261205"
+ "trend:solana:20261205",
+ "price:bitway:20261205:down",
+ "price:rain:20261205:down",
+ "trend:bitcoin:20261205"
 ]
