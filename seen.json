@@ -203,5 +203,7 @@
 "price:ethereum:20261205:up": "2026-12-05T18:34:35Z",
 "price:mantle:20261205:up": "2026-12-05T18:34:35Z",
 "price:starknet:20261205:down": "2026-12-05T18:34:35Z",
-"trend:algorand:20261205": "2026-12-05T18:34:35Z"
+"trend:algorand:20261205": "2026-12-05T18:34:35Z",
+"price:algorand:20261205:down": "2026-12-05T19:07:44Z",
+"price:starknet:20261205:up": "2026-12-05T19:07:44Z"
 }
