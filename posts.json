@@ -1,5 +1,30 @@
 [
 {
+"slug": "bitcoin-flash-crash-to-45505-lowest-since-february-2024",
+"url": "https://lcinsight.net/news/bitcoin-dropped-10-percent-in-30-minutes-and-sits-at-45-505-its-lowest.html",
+"title": "Bitcoin dropped 10% in 30 minutes and sits at $45,505, its lowest since February 2024",
+"dek": "A sharp drop on Friday evening took bitcoin from $47,689 to as low as $42,716 on one CoinMarketCap reading before a partial bounce. Polkadot and Mantle hit record lows. No official cause has been announced.",
+"category": "Markets",
+"guide": false,
+"hot": true,
+"published": "2026-12-04T19:15:00-05:00",
+"image": "https://lcinsight.net/og/bitcoin-flash-crash-to-45505-lowest-since-february-2024.jpg",
+"hashtags": [
+"#Bitcoin",
+"#Ethereum",
+"#PriceMoves",
+"#Markets",
+"#Data"
+],
+"x_thread": [
+"📉 Bitcoin dropped 10% in 30 minutes and sits at $45,505, its lowest since February 2024\n\nA sharp drop on Friday evening took bitcoin from $47,689 to as low as $42,716 on one CoinMarketCap reading before a partial bounce. Polkadot and Mantle hit record lows.",
+"Bitcoin traded at $45,505 at 7:01 p.m. ET on Friday, down 13.8% in 24 hours and 24.1% in seven days, CoinGecko shows.",
+"Most of the fall came in 30 minutes: CoinMarketCap's five-minute chart went from $47,689 at 5:40 p.m. ET to $42,716 at 6:10 p.m. ET, then back to about $45,350 by 7 p.m.",
+"Ether fell to $1,414, down 12.0% in a day. Polkadot and Mantle set all-time lows at about 6:10 p.m. ET.",
+"Full story, with every source 👇\nhttps://lcinsight.net/news/bitcoin-dropped-10-percent-in-30-minutes-and-sits-at-45-505-its-lowest.html\n#Bitcoin #Ethereum"
+]
+},
+{
 "slug": "zcash-jumps-31-percent-to-916-as-bitcoin-sits-near-51000",
 "url": "https://lcinsight.net/news/zcash-jumped-31-percent-to-916-in-a-day-as-bitcoin-fell-top-traders.html",
 "title": "Zcash jumped 31% to $916 in a day as bitcoin fell. Top traders are still 69% short",
@@ -4475,31 +4500,6 @@
 "#Bitcoin",
 "#Ethereum",
 "#Data"
-]
-},
-{
-"slug": "fake-usdc-copied-8-46m-aave-withdrawal-to-the-cent",
-"url": "https://lcinsight.net/news/fake-usdc-copied-an-8-46-million-aave-withdrawal-to-the-cent-minutes.html",
-"title": "Fake 'USDC' copied an $8.46 million Aave withdrawal to the cent, minutes after it happened",
-"dek": "Two big wallets left Aave on Arbitrum on Tuesday. Within minutes, lookalike tokens started writing the same amounts into their histories, and Arbiscan tags the sender as phishing.",
-"category": "Security",
-"guide": false,
-"hot": true,
-"published": "2026-11-18T01:16:00-05:00",
-"image": "https://lcinsight.net/og/fake-usdc-copied-8-46m-aave-withdrawal-to-the-cent.jpg",
-"hashtags": [
-"#DeepSea",
-"#Desea",
-"#ScamAlerts",
-"#USDC",
-"#Arbitrum"
-],
-"x_thread": [
-"🚨 Fake 'USDC' copied an $8.46 million Aave withdrawal to the cent, minutes after it happened\n\nTwo big wallets left Aave on Arbitrum on Tuesday. Within minutes, lookalike tokens started writing the same amounts into their histories, and Arbiscan tags the sender as…",
-"An unlabeled wallet took 8,463,320.57 USDC out of Aave at 5:05 p.m. ET on November 17. From 5:13 p.m., DeepSea logs six transfers of fake \"USDC\" for exactly that amount.",
-"SM6e36, No. 2 on DeepSea's smart money board, got the same treatment: five fakes after each of its two withdrawals.",
-"Arbiscan tags the account behind one of the fake transfers \"Fake_Phishing1208614\". That one transaction wrote 39 token transfers across many wallets.",
-"Full story, with every source 👇\nhttps://lcinsight.net/news/fake-usdc-copied-an-8-46-million-aave-withdrawal-to-the-cent-minutes.html\n#DeepSea #Desea"
 ]
 }
 ]
