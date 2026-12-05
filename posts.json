@@ -1,5 +1,30 @@
 [
 {
+"slug": "monero-xmr-falls-22-percent-in-a-day-lowest-in-a-year",
+"url": "https://lcinsight.net/news/monero-falls-22-percent-in-a-day-twice-bitcoins-drop-to-its-lowest.html",
+"title": "Monero falls 22% in a day, twice bitcoin's drop, to its lowest price in a year",
+"dek": "XMR touched $263 overnight and traded near $270 at 3:01 a.m. ET Saturday, below every daily price on CoinGecko's one-year chart. It has lost about 57% since early November.",
+"category": "Markets",
+"guide": false,
+"hot": true,
+"published": "2026-12-05T03:25:00-05:00",
+"image": "https://lcinsight.net/og/monero-xmr-falls-22-percent-in-a-day-lowest-in-a-year.jpg",
+"hashtags": [
+"#Monero",
+"#XMR",
+"#PrivacyCoins",
+"#PriceMoves",
+"#Altcoins"
+],
+"x_thread": [
+"📉 Monero falls 22% in a day, twice bitcoin's drop, to its lowest price in a year\n\nXMR touched $263 overnight and traded near $270 at 3:01 a.m. ET Saturday, below every daily price on CoinGecko's one-year chart. It has lost about 57% since early November.",
+"Monero's XMR traded at $270.12 at 3:01 a.m. ET on Saturday, December 5, 2026, down 22.4% in 24 hours, per CoinGecko. Bitcoin fell 11.1% over the same 24 hours.",
+"XMR hit about $263.26 at 2:25 a.m. ET, more than eight hours after bitcoin's low, and below every daily price in CoinGecko's past 365 days.",
+"XMR is down 36.3% in seven days and 57.5% in 30 days. It traded near $630 on November 4, 2026.",
+"Full story, with every source 👇\nhttps://lcinsight.net/news/monero-falls-22-percent-in-a-day-twice-bitcoins-drop-to-its-lowest.html\n#Monero #XMR"
+]
+},
+{
 "slug": "sharks-net-sold-20-4m-of-wrapped-bitcoin-in-the-crash",
 "url": "https://lcinsight.net/news/sharks-sold-81-3m-of-wrapped-bitcoin-in-the-crash-and-bought-only-60.html",
 "title": "Sharks sold $81.3M of wrapped bitcoin in the crash and bought only $60.9M",
@@ -4482,31 +4507,6 @@
 "#SmartMoney",
 "#Hyperliquid",
 "#Perps"
-]
-},
-{
-"slug": "shark-pulled-10-2m-usdc-from-aave-arbitrum-one-trade",
-"url": "https://lcinsight.net/news/one-shark-pulled-10-2-million-of-usdc-from-aave-on-arbitrum-in-a.html",
-"title": "One shark pulled $10.2 million of USDC from Aave on Arbitrum in a single trade",
-"dek": "An unlabeled wallet made the day's biggest shark sale on any chain, more than 10 times the next one. Arbiscan shows it now holds none of the Aave token, and the pool's supply fell 7% in a day.",
-"category": "DeFi",
-"guide": false,
-"hot": true,
-"published": "2026-11-19T00:50:00-05:00",
-"image": "https://lcinsight.net/og/shark-pulled-10-2m-usdc-from-aave-arbitrum-one-trade.jpg",
-"hashtags": [
-"#DeepSea",
-"#Desea",
-"#Sharks",
-"#Aave",
-"#Arbitrum"
-],
-"x_thread": [
-"🐋 One shark pulled $10.2 million of USDC from Aave on Arbitrum in a single trade\n\nAn unlabeled wallet made the day's biggest shark sale on any chain, more than 10 times the next one.",
-"DeepSea's 24-hour shark feed shows $10.18 million of Aave's Arbitrum USDC deposit token sold and none bought, by one wallet in one trade.",
-"That is more than 10 times the next biggest shark sale on any chain: $968,495 of USDT0 on Optimism.",
-"Arbiscan shows the wallet at zero, and 182.65 million of the token left in total, down from 196.41 million a day earlier.",
-"Full story, with every source 👇\nhttps://lcinsight.net/news/one-shark-pulled-10-2-million-of-usdc-from-aave-on-arbitrum-in-a.html\n#DeepSea #Desea"
 ]
 }
 ]
