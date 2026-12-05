@@ -324,5 +324,7 @@
  "trend:bitcoin:20261205",
  "price:bitway:20261205:up",
  "trend:quantus:20261205",
- "trend:starknet:20261205"
+ "trend:starknet:20261205",
+ "price:monero:20261205:down",
+ "price:memecore:20261205:up"
 ]
