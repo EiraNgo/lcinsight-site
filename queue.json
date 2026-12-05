@@ -1,78 +1,5 @@
 [
  {
-  "id": "trend:ritual:20261202",
-  "kind": "trending",
-  "hint": "Ritual (RITUAL) trending #1 on CoinGecko, +782.8% 24h",
-  "source": "https://www.coingecko.com/en/coins/ritual",
-  "data": {
-   "ch24": 782.8254112913493
-  },
-  "found": "2026-12-02T12:49:26Z"
- },
- {
-  "id": "trend:memecoin-2:20261202",
-  "kind": "trending",
-  "hint": "Memecoin (MEME) trending #3 on CoinGecko, +154.2% 24h",
-  "source": "https://www.coingecko.com/en/coins/memecoin-2",
-  "data": {
-   "ch24": 154.19577313922255
-  },
-  "found": "2026-12-02T12:49:26Z"
- },
- {
-  "id": "trend:super-inu:20261202",
-  "kind": "trending",
-  "hint": "Super Inu (SI) trending #1 on CoinGecko, +16567.0% 24h",
-  "source": "https://www.coingecko.com/en/coins/super-inu",
-  "data": {
-   "ch24": 16567.036627987985
-  },
-  "found": "2026-12-02T13:23:07Z"
- },
- {
-  "id": "trend:evaa-protocol:20261202",
-  "kind": "trending",
-  "hint": "EVAA Protocol (EVAA) trending #2 on CoinGecko, +27.5% 24h",
-  "source": "https://www.coingecko.com/en/coins/evaa-protocol",
-  "data": {
-   "ch24": 27.529869979258304
-  },
-  "found": "2026-12-02T13:34:24Z"
- },
- {
-  "id": "price:ritual:20261202:up",
-  "kind": "price",
-  "hint": "Ritual (RITUAL) +5.3% in 1h, +1030.5% in 24h, now $0.272247",
-  "source": "https://www.coingecko.com/en/coins/ritual",
-  "data": {
-   "h1": 5.3487,
-   "h24": 1030.46135,
-   "price": 0.272247,
-   "mcap_rank": 98
-  },
-  "found": "2026-12-02T14:07:41Z"
- },
- {
-  "id": "trend:asenseai:20261202",
-  "kind": "trending",
-  "hint": "AsenseAI (ASENSE) trending #3 on CoinGecko, -18.3% 24h",
-  "source": "https://www.coingecko.com/en/coins/asenseai",
-  "data": {
-   "ch24": -18.33080746342049
-  },
-  "found": "2026-12-02T14:29:45Z"
- },
- {
-  "id": "trend:super-inu-2:20261202",
-  "kind": "trending",
-  "hint": "Super Inu (SI) trending #2 on CoinGecko, +24.8% 24h",
-  "source": "https://www.coingecko.com/en/coins/super-inu-2",
-  "data": {
-   "ch24": 24.82075595134663
-  },
-  "found": "2026-12-02T16:44:11Z"
- },
- {
   "id": "price:bitcoin:20261203:up",
   "kind": "price",
   "hint": "Bitcoin (BTC) +3.3% in 1h, -9.4% in 24h, now $54,124",
@@ -858,5 +785,54 @@
    "mcap_rank": 57
   },
   "found": "2026-12-05T08:10:36Z"
+ },
+ {
+  "id": "price:ethereum:20261205:up",
+  "kind": "price",
+  "hint": "Ethereum (ETH) +3.6% in 1h, -14.6% in 24h, now $1,329.47",
+  "source": "https://www.coingecko.com/en/coins/ethereum",
+  "data": {
+   "h1": 3.6207,
+   "h24": -14.57807,
+   "price": 1329.47,
+   "mcap_rank": 3
+  },
+  "found": "2026-12-05T18:34:35Z"
+ },
+ {
+  "id": "price:mantle:20261205:up",
+  "kind": "price",
+  "hint": "Mantle (MNT) +3.0% in 1h, -25.0% in 24h, now $0.254811",
+  "source": "https://www.coingecko.com/en/coins/mantle",
+  "data": {
+   "h1": 2.9776,
+   "h24": -25.00662,
+   "price": 0.254811,
+   "mcap_rank": 68
+  },
+  "found": "2026-12-05T18:34:35Z"
+ },
+ {
+  "id": "price:starknet:20261205:down",
+  "kind": "price",
+  "hint": "Starknet (STRK) -4.6% in 1h, +40.6% in 24h, now $0.04750934",
+  "source": "https://www.coingecko.com/en/coins/starknet",
+  "data": {
+   "h1": -4.5831,
+   "h24": 40.59326,
+   "price": 0.04750934,
+   "mcap_rank": 100
+  },
+  "found": "2026-12-05T18:34:35Z"
+ },
+ {
+  "id": "trend:algorand:20261205",
+  "kind": "trending",
+  "hint": "Algorand (ALGO) trending #2 on CoinGecko, +34.3% 24h",
+  "source": "https://www.coingecko.com/en/coins/algorand",
+  "data": {
+   "ch24": 34.27699145577155
+  },
+  "found": "2026-12-05T18:34:35Z"
  }
 ]

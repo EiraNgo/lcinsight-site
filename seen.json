@@ -34,11 +34,6 @@
 "_warm:US SEC EDGAR 19b-4": "2026-11-07T03:34:50Z",
 "_warm:US SEC EDGAR 424B": "2026-11-07T03:34:50Z",
 "_warm:US OCC": "2026-11-13T00:51:14Z",
-"price:a7a5:20261121:down": "2026-11-21T17:03:02Z",
-"trend:wanted-star:20261121": "2026-11-21T17:14:36Z",
-"price:pieverse:20261121:up": "2026-11-21T17:26:05Z",
-"price:rain:20261121:up": "2026-11-21T18:12:34Z",
-"price:a7a5:20261121:up": "2026-11-21T18:24:02Z",
 "price:rain:20261121:down": "2026-11-21T19:09:56Z",
 "trend:pipi-2:20261121": "2026-11-21T19:21:30Z",
 "price:venice-token:20261121:up": "2026-11-21T19:33:01Z",
@@ -204,5 +199,9 @@
 "reg:https://www.fsa.go.jp/en/refer/councils/singie_kinyu/20260216.html": "2026-12-05T07:37:33Z",
 "reg:https://spk.gov.tr/kurumlar/kripto-varlik-hizmet-saglayicilar": "2026-12-05T07:38:10Z",
 "price:memecore:20261205:up": "2026-12-05T07:48:27Z",
-"price:memecore:20261205:down": "2026-12-05T08:10:36Z"
+"price:memecore:20261205:down": "2026-12-05T08:10:36Z",
+"price:ethereum:20261205:up": "2026-12-05T18:34:35Z",
+"price:mantle:20261205:up": "2026-12-05T18:34:35Z",
+"price:starknet:20261205:down": "2026-12-05T18:34:35Z",
+"trend:algorand:20261205": "2026-12-05T18:34:35Z"
 }
