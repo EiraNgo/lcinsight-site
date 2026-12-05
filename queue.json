@@ -832,5 +832,18 @@
    "source": "Turkey SPK"
   },
   "found": "2026-12-05T07:38:10Z"
+ },
+ {
+  "id": "price:memecore:20261205:up",
+  "kind": "price",
+  "hint": "MemeCore (M) +1.9% in 1h, -25.1% in 24h, now $0.475257",
+  "source": "https://www.coingecko.com/en/coins/memecore",
+  "data": {
+   "h1": 1.8984,
+   "h24": -25.11738,
+   "price": 0.475257,
+   "mcap_rank": 57
+  },
+  "found": "2026-12-05T07:48:27Z"
  }
 ]
