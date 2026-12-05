@@ -323,5 +323,6 @@
  "price:rain:20261205:down",
  "trend:bitcoin:20261205",
  "price:bitway:20261205:up",
- "trend:quantus:20261205"
+ "trend:quantus:20261205",
+ "trend:starknet:20261205"
 ]
