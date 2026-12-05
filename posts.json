@@ -1,5 +1,30 @@
 [
 {
+"slug": "usdt-passes-ether-as-no-2-crypto-172-5b-vs-171-6b",
+"url": "https://lcinsight.net/news/tethers-usdt-passes-ether-as-cryptos-no-2-172-5-billion-vs-171-6.html",
+"title": "Tether's USDT passes ether as crypto's No. 2, $172.5 billion vs $171.6 billion",
+"dek": "A dollar stablecoin has passed ether to become the No. 2 crypto asset on CoinGecko, a first in its daily data for the past year. A year ago, ether was worth twice as much as USDT; this week's crash erased the gap.",
+"category": "Markets",
+"guide": false,
+"hot": true,
+"published": "2026-12-05T07:00:00-05:00",
+"image": "https://lcinsight.net/og/usdt-passes-ether-as-no-2-crypto-172-5b-vs-171-6b.jpg",
+"hashtags": [
+"#Stablecoins",
+"#USDT",
+"#Ethereum",
+"#USDC",
+"#Markets"
+],
+"x_thread": [
+"⚡ Tether's USDT passes ether as crypto's No. 2, $172.5 billion vs $171.6 billion\n\nA dollar stablecoin has passed ether to become the No. 2 crypto asset on CoinGecko, a first in its daily data for the past year. A year ago, ether was worth twice as much as USDT;",
+"At 6:42 a.m. ET on December 5, USDT's market value was $172.51 billion and ether's $171.59 billion, CoinGecko shows. USDT now ranks No. 2, behind bitcoin.",
+"Ether's market value first slipped below USDT's at 6 p.m. ET on Friday, when ether fell to about $1,406. It has stayed below since 8 p.m. ET.",
+"A year ago, on December 6, 2025, ether was worth $366.2 billion and USDT $185.6 billion, in CoinGecko's daily data.",
+"Full story, with every source 👇\nhttps://lcinsight.net/news/tethers-usdt-passes-ether-as-cryptos-no-2-172-5-billion-vs-171-6.html\n#Stablecoins #USDT"
+]
+},
+{
 "slug": "memecore-m-falls-25-percent-in-a-day-lowest-in-a-year",
 "url": "https://lcinsight.net/news/memecore-falls-25-percent-in-a-day-twice-bitcoins-drop-to-its-lowest.html",
 "title": "MemeCore falls 25% in a day, twice bitcoin's drop, to its lowest price in a year",
@@ -145,8 +170,8 @@
 {
 "slug": "etf-whale-flows-december-5-bitcoin-etfs-down-858-9m-in-december",
 "url": "https://lcinsight.net/news/etf-and-whale-flows-december-5-bitcoin-etfs-bleed-858-9m-this-month-as.html",
-"title": "ETF & Whale Flows, December 5: bitcoin ETFs bleed $858.9M this month as BTC sinks below $45,000",
-"dek": "An early count shows U.S. spot bitcoin funds lost another $10.3 million on Friday, putting December's outflows at $858.9 million after four trading days. Bitcoin is near $44,900, down 13% in a day.",
+"title": "ETF & Whale Flows, December 5: bitcoin ETFs bleed $1.39B this month as BTC sinks below $45,000",
+"dek": "U.S. spot bitcoin funds lost $538.7 million on Friday, final figures show, putting December's outflows at $1.39 billion after four trading days. Bitcoin is near $44,000, down about 14% in 24 hours.",
 "category": "ETFs",
 "guide": false,
 "hot": true,
@@ -160,9 +185,8 @@
 "#Bitcoin"
 ],
 "x_thread": [
-"🐋 ETF & Whale Flows, December 5: bitcoin ETFs bleed $858.9M this month as BTC sinks below $45,000\n\nAn early count shows U.S. spot bitcoin funds lost another $10.3 million on Friday, putting December's outflows at $858.9 million after four trading days.",
-"U.S. spot bitcoin ETFs had preliminary net outflows of $10.3 million on Friday, December 4, CoinMarketCap showed at 12:37 a.m. ET on Saturday.",
-"Counting Friday's early figure, U.S. spot bitcoin ETFs have lost a net $858.9 million in December's first four trading days.",
+"🐋 ETF & Whale Flows, December 5: bitcoin ETFs bleed $1.39B this month as BTC sinks below $45,000\n\nU.S. spot bitcoin funds lost $538.7 million on Friday, final figures show, putting December's outflows at $1.39 billion after four trading days.",
+"That puts U.S. spot bitcoin ETFs at a net $1.39 billion lost in December's first four trading days.",
 "DeepSea's 24-hour shark table shows one wallet cutting $59.5 million of Aave USDC debt in four trades.",
 "Full story, with every source 👇\nhttps://lcinsight.net/news/etf-and-whale-flows-december-5-bitcoin-etfs-bleed-858-9m-this-month-as.html\n#DeepSea #Desea"
 ]
@@ -4496,24 +4520,6 @@
 "#Stablecoins",
 "#DefiLlama",
 "#OnChainData"
-]
-},
-{
-"slug": "usdc-on-arc-up-245m-in-a-week-3-5-times-september-low",
-"url": "https://lcinsight.net/news/usdc-on-circles-arc-chain-grew-245-million-in-a-week-as-total-usdc.html",
-"title": "USDC on Circle's Arc chain grew $245 million in a week as total USDC shrank $1.1 billion",
-"dek": "DefiLlama data put USDC on Arc at $1.60 billion, up 18% in a week and 3.5 times its September low. It is level with Polygon, a hair behind in seventh place among USDC chains.",
-"category": "Infrastructure",
-"guide": false,
-"hot": false,
-"published": "2026-11-19T00:56:00-05:00",
-"image": "https://lcinsight.net/og/usdc-on-arc-up-245m-in-a-week-3-5-times-september-low.jpg",
-"hashtags": [
-"#Arc",
-"#Circle",
-"#USDC",
-"#Stablecoins",
-"#DefiLlama"
 ]
 }
 ]
