@@ -34,7 +34,6 @@
 "_warm:US SEC EDGAR 19b-4": "2026-11-07T03:34:50Z",
 "_warm:US SEC EDGAR 424B": "2026-11-07T03:34:50Z",
 "_warm:US OCC": "2026-11-13T00:51:14Z",
-"price:rain:20261121:down": "2026-11-21T19:09:56Z",
 "trend:pipi-2:20261121": "2026-11-21T19:21:30Z",
 "price:venice-token:20261121:up": "2026-11-21T19:33:01Z",
 "hack:Chainflip AMM:1795219200": "2026-11-21T21:04:15Z",
@@ -205,5 +204,6 @@
 "price:starknet:20261205:down": "2026-12-05T18:34:35Z",
 "trend:algorand:20261205": "2026-12-05T18:34:35Z",
 "price:algorand:20261205:down": "2026-12-05T19:07:44Z",
-"price:starknet:20261205:up": "2026-12-05T19:07:44Z"
+"price:starknet:20261205:up": "2026-12-05T19:07:44Z",
+"trend:nervos-network:20261205": "2026-12-05T19:18:49Z"
 }

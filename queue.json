@@ -860,5 +860,15 @@
    "mcap_rank": 100
   },
   "found": "2026-12-05T19:07:44Z"
+ },
+ {
+  "id": "trend:nervos-network:20261205",
+  "kind": "trending",
+  "hint": "Nervos Network (CKB) trending #3 on CoinGecko, +84.8% 24h",
+  "source": "https://www.coingecko.com/en/coins/nervos-network",
+  "data": {
+   "ch24": 84.77569786396384
+  },
+  "found": "2026-12-05T19:18:49Z"
  }
 ]
