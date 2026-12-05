@@ -589,5 +589,18 @@
    "ch24": 23.871665828700593
   },
   "found": "2026-12-05T05:46:47Z"
+ },
+ {
+  "id": "price:monero:20261205:down",
+  "kind": "price",
+  "hint": "Monero (XMR) -4.2% in 1h, -25.0% in 24h, now $263.33",
+  "source": "https://www.coingecko.com/en/coins/monero",
+  "data": {
+   "h1": -4.2337,
+   "h24": -25.01503,
+   "price": 263.33,
+   "mcap_rank": 17
+  },
+  "found": "2026-12-05T07:26:11Z"
  }
 ]
