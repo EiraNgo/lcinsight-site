@@ -556,5 +556,28 @@
    "ch24": -15.30345769761851
   },
   "found": "2026-12-05T00:41:23Z"
+ },
+ {
+  "id": "price:bitway:20261205:up",
+  "kind": "price",
+  "hint": "Bitway (BTW) +1.8% in 1h, +28.7% in 24h, now $3.0",
+  "source": "https://www.coingecko.com/en/coins/bitway",
+  "data": {
+   "h1": 1.7995,
+   "h24": 28.69551,
+   "price": 3.0,
+   "mcap_rank": 25
+  },
+  "found": "2026-12-05T01:03:37Z"
+ },
+ {
+  "id": "trend:quantus:20261205",
+  "kind": "trending",
+  "hint": "Quantus (QTC) trending #3 on CoinGecko, +32.6% 24h",
+  "source": "https://www.coingecko.com/en/coins/quantus",
+  "data": {
+   "ch24": 32.64043787997475
+  },
+  "found": "2026-12-05T01:03:37Z"
  }
 ]
