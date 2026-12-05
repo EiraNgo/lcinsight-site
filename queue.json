@@ -870,5 +870,18 @@
    "ch24": 84.77569786396384
   },
   "found": "2026-12-05T19:18:49Z"
+ },
+ {
+  "id": "price:hedera-hashgraph:20261205:up",
+  "kind": "price",
+  "hint": "Hedera (HBAR) +5.2% in 1h, +26.1% in 24h, now $0.05146",
+  "source": "https://www.coingecko.com/en/coins/hedera-hashgraph",
+  "data": {
+   "h1": 5.1753,
+   "h24": 26.13688,
+   "price": 0.05146,
+   "mcap_rank": 34
+  },
+  "found": "2026-12-05T23:12:01Z"
  }
 ]
