@@ -845,5 +845,18 @@
    "mcap_rank": 57
   },
   "found": "2026-12-05T07:48:27Z"
+ },
+ {
+  "id": "price:memecore:20261205:down",
+  "kind": "price",
+  "hint": "MemeCore (M) -4.7% in 1h, -25.0% in 24h, now $0.474855",
+  "source": "https://www.coingecko.com/en/coins/memecore",
+  "data": {
+   "h1": -4.7412,
+   "h24": -25.01254,
+   "price": 0.474855,
+   "mcap_rank": 57
+  },
+  "found": "2026-12-05T08:10:36Z"
  }
 ]
