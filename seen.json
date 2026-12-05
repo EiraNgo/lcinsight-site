@@ -34,7 +34,6 @@
 "_warm:US SEC EDGAR 19b-4": "2026-11-07T03:34:50Z",
 "_warm:US SEC EDGAR 424B": "2026-11-07T03:34:50Z",
 "_warm:US OCC": "2026-11-13T00:51:14Z",
-"trend:pearl-2:20261121": "2026-11-21T00:04:31Z",
 "trend:lighter:20261121": "2026-11-21T00:16:29Z",
 "price:bitcoin:20261121:up": "2026-11-21T07:01:22Z",
 "price:ethereum:20261121:up": "2026-11-21T07:01:22Z",
@@ -201,5 +200,8 @@
 "price:injective-protocol:20261204:down": "2026-12-04T23:01:22Z",
 "price:lighter:20261204:down": "2026-12-04T23:01:22Z",
 "trend:solana:20261204": "2026-12-04T23:01:22Z",
-"trend:bitcoin:20261204": "2026-12-04T23:23:36Z"
+"trend:bitcoin:20261204": "2026-12-04T23:23:36Z",
+"price:algorand:20261205:up": "2026-12-05T00:07:57Z",
+"price:mantle:20261205:down": "2026-12-05T00:07:57Z",
+"trend:solana:20261205": "2026-12-05T00:07:57Z"
 }

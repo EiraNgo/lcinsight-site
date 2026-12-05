@@ -484,5 +484,41 @@
    "ch24": -17.476262196621743
   },
   "found": "2026-12-04T23:23:36Z"
+ },
+ {
+  "id": "price:algorand:20261205:up",
+  "kind": "price",
+  "hint": "Algorand (ALGO) +14.4% in 1h, +9.3% in 24h, now $0.104328",
+  "source": "https://www.coingecko.com/en/coins/algorand",
+  "data": {
+   "h1": 14.4371,
+   "h24": 9.27153,
+   "price": 0.104328,
+   "mcap_rank": 63
+  },
+  "found": "2026-12-05T00:07:57Z"
+ },
+ {
+  "id": "price:mantle:20261205:down",
+  "kind": "price",
+  "hint": "Mantle (MNT) -0.4% in 1h, -27.1% in 24h, now $0.262823",
+  "source": "https://www.coingecko.com/en/coins/mantle",
+  "data": {
+   "h1": -0.4066,
+   "h24": -27.08285,
+   "price": 0.262823,
+   "mcap_rank": 67
+  },
+  "found": "2026-12-05T00:07:57Z"
+ },
+ {
+  "id": "trend:solana:20261205",
+  "kind": "trending",
+  "hint": "Solana (SOL) trending #2 on CoinGecko, -16.5% 24h",
+  "source": "https://www.coingecko.com/en/coins/solana",
+  "data": {
+   "ch24": -16.49823706618379
+  },
+  "found": "2026-12-05T00:07:57Z"
  }
 ]
