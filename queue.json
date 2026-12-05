@@ -546,5 +546,15 @@
    "mcap_rank": 62
   },
   "found": "2026-12-05T00:30:06Z"
+ },
+ {
+  "id": "trend:bitcoin:20261205",
+  "kind": "trending",
+  "hint": "Bitcoin (BTC) trending #1 on CoinGecko, -15.3% 24h",
+  "source": "https://www.coingecko.com/en/coins/bitcoin",
+  "data": {
+   "ch24": -15.30345769761851
+  },
+  "found": "2026-12-05T00:41:23Z"
  }
 ]
