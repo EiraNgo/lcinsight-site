@@ -520,5 +520,31 @@
    "ch24": -16.49823706618379
   },
   "found": "2026-12-05T00:07:57Z"
+ },
+ {
+  "id": "price:bitway:20261205:down",
+  "kind": "price",
+  "hint": "Bitway (BTW) -2.0% in 1h, +27.2% in 24h, now $2.93",
+  "source": "https://www.coingecko.com/en/coins/bitway",
+  "data": {
+   "h1": -1.9898,
+   "h24": 27.17507,
+   "price": 2.93,
+   "mcap_rank": 25
+  },
+  "found": "2026-12-05T00:30:06Z"
+ },
+ {
+  "id": "price:rain:20261205:down",
+  "kind": "price",
+  "hint": "Rain (RAIN) -1.6% in 1h, -27.0% in 24h, now $0.00133857",
+  "source": "https://www.coingecko.com/en/coins/rain",
+  "data": {
+   "h1": -1.5529,
+   "h24": -26.99747,
+   "price": 0.00133857,
+   "mcap_rank": 62
+  },
+  "found": "2026-12-05T00:30:06Z"
  }
 ]
