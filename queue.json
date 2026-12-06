@@ -965,5 +965,18 @@
    "mcap_rank": 38
   },
   "found": "2026-12-06T14:08:04Z"
+ },
+ {
+  "id": "price:pepe:20261206:up",
+  "kind": "price",
+  "hint": "Pepe (PEPE) +1.4% in 1h, +25.9% in 24h, now $3.54e-06",
+  "source": "https://www.coingecko.com/en/coins/pepe",
+  "data": {
+   "h1": 1.4184,
+   "h24": 25.85716,
+   "price": 3.54e-06,
+   "mcap_rank": 49
+  },
+  "found": "2026-12-06T15:13:53Z"
  }
 ]
