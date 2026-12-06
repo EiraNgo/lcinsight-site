@@ -335,5 +335,10 @@
  "price:algorand:20261205:down",
  "price:starknet:20261205:up",
  "trend:nervos-network:20261205",
- "price:hedera-hashgraph:20261205:up"
+ "price:hedera-hashgraph:20261205:up",
+ "price:algorand:20261206:down",
+ "price:starknet:20261206:up",
+ "trend:starknet:20261206",
+ "trend:algorand:20261206",
+ "trend:nervos-network:20261206"
 ]
