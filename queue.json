@@ -1,132 +1,5 @@
 [
  {
-  "id": "price:bitcoin:20261203:up",
-  "kind": "price",
-  "hint": "Bitcoin (BTC) +3.3% in 1h, -9.4% in 24h, now $54,124",
-  "source": "https://www.coingecko.com/en/coins/bitcoin",
-  "data": {
-   "h1": 3.2623,
-   "h24": -9.37534,
-   "price": 54124,
-   "mcap_rank": 1
-  },
-  "found": "2026-12-03T16:59:25Z"
- },
- {
-  "id": "trend:algorand:20261203",
-  "kind": "trending",
-  "hint": "Algorand (ALGO) trending #2 on CoinGecko, +24.0% 24h",
-  "source": "https://www.coingecko.com/en/coins/algorand",
-  "data": {
-   "ch24": 23.953671589444575
-  },
-  "found": "2026-12-03T16:59:26Z"
- },
- {
-  "id": "hack:ApeChain Bridge:1796169600",
-  "kind": "hack",
-  "hint": "ApeChain Bridge hacked/exploited, ~$9.9M (Token & Share Accounting)",
-  "source": "https://defillama.com/hacks",
-  "data": {
-   "amount": 9870000,
-   "chain": [
-    "ApeChain",
-    "Ethereum"
-   ],
-   "technique": "Unbacked Mint"
-  },
-  "found": "2026-12-03T16:59:26Z"
- },
- {
-  "id": "price:algorand:20261203:down",
-  "kind": "price",
-  "hint": "Algorand (ALGO) -6.5% in 1h, +26.2% in 24h, now $0.100775",
-  "source": "https://www.coingecko.com/en/coins/algorand",
-  "data": {
-   "h1": -6.4674,
-   "h24": 26.17006,
-   "price": 0.100775,
-   "mcap_rank": 70
-  },
-  "found": "2026-12-03T17:21:45Z"
- },
- {
-  "id": "trend:quantus:20261203",
-  "kind": "trending",
-  "hint": "Quantus (QTC) trending #3 on CoinGecko, +91.7% 24h",
-  "source": "https://www.coingecko.com/en/coins/quantus",
-  "data": {
-   "ch24": 91.670672230968
-  },
-  "found": "2026-12-03T17:32:41Z"
- },
- {
-  "id": "trend:starknet:20261203",
-  "kind": "trending",
-  "hint": "Starknet (STRK) trending #3 on CoinGecko, +57.9% 24h",
-  "source": "https://www.coingecko.com/en/coins/starknet",
-  "data": {
-   "ch24": 57.927701765315064
-  },
-  "found": "2026-12-03T17:43:48Z"
- },
- {
-  "id": "price:algorand:20261203:up",
-  "kind": "price",
-  "hint": "Algorand (ALGO) +0.8% in 1h, +26.3% in 24h, now $0.100737",
-  "source": "https://www.coingecko.com/en/coins/algorand",
-  "data": {
-   "h1": 0.8132,
-   "h24": 26.28056,
-   "price": 0.100737,
-   "mcap_rank": 69
-  },
-  "found": "2026-12-03T18:06:03Z"
- },
- {
-  "id": "trend:zcash:20261203",
-  "kind": "trending",
-  "hint": "Zcash (ZEC) trending #3 on CoinGecko, +18.0% 24h",
-  "source": "https://www.coingecko.com/en/coins/zcash",
-  "data": {
-   "ch24": 17.98175984967061
-  },
-  "found": "2026-12-03T19:01:28Z"
- },
- {
-  "id": "reg:https://www.sec.gov/newsroom/press-releases/2026-115-sec-eight-entities-used-fake-crypto-asset-trading-platforms-steal-more-37-million-us-investors",
-  "kind": "regulator",
-  "hint": "US SEC: SEC: Eight Entities Used Fake Crypto Asset Trading Platforms to Steal More Than $37 Million From U.S. Investors\n The Securities and Exchange Commission today charged eight Colorado-based entities, lik",
-  "source": "https://www.sec.gov/newsroom/press-releases/2026-115-sec-eight-entities-used-fake-crypto-asset-trading-platforms-steal-more-37-million-us-investors",
-  "data": {
-   "source": "US SEC"
-  },
-  "found": "2026-12-03T19:12:38Z"
- },
- {
-  "id": "price:beldex:20261203:up",
-  "kind": "price",
-  "hint": "Beldex (BDX) +10.3% in 1h, +13.0% in 24h, now $0.072144",
-  "source": "https://www.coingecko.com/en/coins/beldex",
-  "data": {
-   "h1": 10.3382,
-   "h24": 13.0306,
-   "price": 0.072144,
-   "mcap_rank": 89
-  },
-  "found": "2026-12-03T20:08:30Z"
- },
- {
-  "id": "trend:quantum-resistant-ledger:20261203",
-  "kind": "trending",
-  "hint": "Quantum Resistant Ledger (QRL) trending #3 on CoinGecko, +44.3% 24h",
-  "source": "https://www.coingecko.com/en/coins/quantum-resistant-ledger",
-  "data": {
-   "ch24": 44.33683605410225
-  },
-  "found": "2026-12-03T20:30:41Z"
- },
- {
   "id": "trend:quantum-resistant-ledger:20261204",
   "kind": "trending",
   "hint": "Quantum Resistant Ledger (QRL) trending #2 on CoinGecko, +27.8% 24h",
@@ -978,5 +851,19 @@
    "mcap_rank": 49
   },
   "found": "2026-12-06T15:13:53Z"
+ },
+ {
+  "id": "hack:Dory:1796515200",
+  "kind": "hack",
+  "hint": "Dory hacked/exploited, ~$2.3M (Protocol Logic)",
+  "source": "https://defillama.com/hacks",
+  "data": {
+   "amount": 2314164,
+   "chain": [
+    "Arbitrum"
+   ],
+   "technique": "Unknown"
+  },
+  "found": "2026-12-06T22:13:14Z"
  }
 ]

@@ -34,8 +34,6 @@
 "_warm:US SEC EDGAR 19b-4": "2026-11-07T03:34:50Z",
 "_warm:US SEC EDGAR 424B": "2026-11-07T03:34:50Z",
 "_warm:US OCC": "2026-11-13T00:51:14Z",
-"trend:wanted-star:20261122": "2026-11-22T17:33:06Z",
-"trend:popo-the-turtle:20261122": "2026-11-22T17:33:06Z",
 "hack:Endurance Bridge:1795305600": "2026-11-23T00:34:24Z",
 "price:pieverse:20261123:down": "2026-11-23T03:09:16Z",
 "reg:https://www.justice.gov/opa/pr/united-states-files-action-recover-more-1-billion-cryptocurrency-assets-stolen-north-korean": "2026-11-23T18:28:24Z",
@@ -202,5 +200,6 @@
 "trend:nervos-network:20261206": "2026-12-06T01:58:05Z",
 "price:starknet:20261206:down": "2026-12-06T03:04:29Z",
 "price:rain:20261206:up": "2026-12-06T14:08:04Z",
-"price:pepe:20261206:up": "2026-12-06T15:13:53Z"
+"price:pepe:20261206:up": "2026-12-06T15:13:53Z",
+"hack:Dory:1796515200": "2026-12-06T22:13:14Z"
 }
