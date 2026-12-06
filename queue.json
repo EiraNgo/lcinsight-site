@@ -939,5 +939,18 @@
    "ch24": 92.01956587466694
   },
   "found": "2026-12-06T01:58:05Z"
+ },
+ {
+  "id": "price:starknet:20261206:down",
+  "kind": "price",
+  "hint": "Starknet (STRK) -6.9% in 1h, +82.5% in 24h, now $0.064546",
+  "source": "https://www.coingecko.com/en/coins/starknet",
+  "data": {
+   "h1": -6.9198,
+   "h24": 82.5033,
+   "price": 0.064546,
+   "mcap_rank": 91
+  },
+  "found": "2026-12-06T03:04:29Z"
  }
 ]
