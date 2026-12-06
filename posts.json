@@ -1,5 +1,65 @@
 [
 {
+"slug": "staked-ether-slipped-to-0-9913-eth-widest-gap-in-90-days",
+"url": "https://lcinsight.net/news/lidos-steth-fell-to-0-9913-ether-on-saturday-its-widest-discount-in-90.html",
+"title": "Lido's stETH fell to 0.9913 ether on Saturday, its widest discount in 90 days of data",
+"dek": "Lido's stETH is meant to track ether one for one. As ether fell to about $1,300 on Saturday, stETH traded 0.87% below it, the biggest discount in three months of CoinGecko's hourly data. By early Sunday the gap had narrowed to 0.28%.",
+"category": "DeFi",
+"guide": false,
+"hot": false,
+"published": "2026-12-06T00:58:00-05:00",
+"image": "https://lcinsight.net/og/staked-ether-slipped-to-0-9913-eth-widest-gap-in-90-days.jpg",
+"hashtags": [
+"#Ethereum",
+"#Lido",
+"#StETH",
+"#Staking",
+"#OnChainData"
+]
+},
+{
+"slug": "etf-whale-flows-december-6-bitcoin-etfs-lose-1-81b-in-a-week",
+"url": "https://lcinsight.net/news/etf-and-whale-flows-december-6-bitcoin-etfs-lose-1-81b-a-fourth-weekly.html",
+"title": "ETF & Whale Flows, December 6: bitcoin ETFs lose $1.81B, a fourth weekly outflow, each bigger",
+"dek": "U.S. spot bitcoin funds lost a net $1.81 billion from November 30 to December 4, more than in any of the three losing weeks before. ETFs were closed when bitcoin fell to $41,034 on Saturday, so Monday's flows are the next test.",
+"category": "ETFs",
+"guide": false,
+"hot": true,
+"published": "2026-12-06T00:55:00-05:00",
+"image": "https://lcinsight.net/og/etf-whale-flows-december-6-bitcoin-etfs-lose-1-81b-in-a-week.jpg",
+"hashtags": [
+"#DeepSea",
+"#Desea",
+"#ETFWhaleFlows",
+"#ETF",
+"#Bitcoin"
+],
+"x_thread": [
+"🐋 ETF & Whale Flows, December 6: bitcoin ETFs lose $1.81B, a fourth weekly outflow, each bigger\n\nU.S. spot bitcoin funds lost a net $1.81 billion from November 30 to December 4, more than in any of the three losing weeks before.",
+"It is the fourth weekly outflow in a row, and each was bigger than the last: $881 million, $1.30 billion, $1.64 billion, then $1.81 billion.",
+"In DeepSea's 24-hour shark table, three wallets sold $132.0 million of Lido staked ether, while four bought a net $12.7 million of PAXG, a gold-backed token.",
+"Full story, with every source 👇\nhttps://lcinsight.net/news/etf-and-whale-flows-december-6-bitcoin-etfs-lose-1-81b-a-fourth-weekly.html\n#DeepSea #Desea"
+]
+},
+{
+"slug": "usdc-added-497m-in-one-hour-usdt-supply-flat-51-hours",
+"url": "https://lcinsight.net/news/usdc-added-497-million-in-one-hour-after-bitcoins-flash-crash-as-usdt.html",
+"title": "USDC added $497 million in one hour after bitcoin's flash crash as USDT sat flat for 51 hours",
+"dek": "Circle's dollar coin added nearly half a billion dollars late Friday, with bitcoin near $44,000. Tether's USDT, the biggest stablecoin, has shown the same supply since Thursday night, right through Saturday's second crash leg.",
+"category": "Markets",
+"guide": false,
+"hot": false,
+"published": "2026-12-06T00:55:00-05:00",
+"image": "https://lcinsight.net/og/usdc-added-497m-in-one-hour-usdt-supply-flat-51-hours.jpg",
+"hashtags": [
+"#Stablecoins",
+"#USDC",
+"#USDT",
+"#Circle",
+"#Tether"
+]
+},
+{
 "slug": "starknet-nearly-doubles-nervos-up-83-percent-as-bitcoin-sinks",
 "url": "https://lcinsight.net/news/starknet-nearly-doubles-nervos-up-83-percent-as-bitcoin-sinks.html",
 "title": "Starknet nearly doubles in a day and Nervos jumps 83% while bitcoin sinks to $41,034",
@@ -4474,67 +4534,6 @@
 "About $34.9 million traded across CoinGecko's listed markets in 24 hours. Binance carried about $14.3 million (41%), BTCC 11.5%, LBank 9% and Pionex 6.6%.",
 "Even after the jump, LUNC is 99.99996% below the $119.18 record that CoinGecko lists for this asset from April 5, 2022.",
 "Full story, with every source 👇\nhttps://lcinsight.net/news/terra-luna-classic-lunc-jumps-17-percent-in-a-day-as-binance-carries.html\n#TerraLunaClassic #LUNC"
-]
-},
-{
-"slug": "k3-sbold-vault-exploit-10000-wsteth-flash-loan-9m-bold",
-"url": "https://lcinsight.net/news/k3s-sbold-vault-hit-with-10-000-borrowed-wsteth-and-9-million-new-bold.html",
-"title": "K3's sBOLD vault hit with 10,000 borrowed wstETH and 9 million new BOLD in one transaction",
-"dek": "An attacker hit K3 Capital's sBOLD savings vault on Ethereum on Wednesday morning. In one public transaction it borrowed 10,000 wstETH from Morpho, minted 9 million BOLD, cycled it through the vault and then paid ether to the wallet that built the attack contract.",
-"category": "Security",
-"guide": false,
-"hot": true,
-"published": "2026-11-19T01:05:00-05:00",
-"image": "https://lcinsight.net/og/k3-sbold-vault-exploit-10000-wsteth-flash-loan-9m-bold.jpg",
-"hashtags": [
-"#Hacks",
-"#DeFiVaults",
-"#Ethereum",
-"#Morpho",
-"#OnChainData"
-],
-"x_thread": [
-"🚨 K3's sBOLD vault hit with 10,000 borrowed wstETH and 9 million new BOLD in one transaction\n\nAn attacker hit K3 Capital's sBOLD savings vault on Ethereum on Wednesday morning. In one public transaction it borrowed 10,000 wstETH from Morpho, minted 9 million BOLD…",
-"At 7:25 a.m. ET on November 18, an Ethereum transaction called a brand-new contract that borrowed 10,000 wstETH from Morpho and 5 WETH from Balancer, Etherscan shows.",
-"Inside the same transaction, 9,010,000 BOLD (Liquity's dollar token) were minted to the attack contract and 9,000,000 BOLD went into the sBOLD vault, which spread them across three Liquity pools.",
-"The wallet that deployed the attack contract then received 13 ether payments of about 12 to 13 ETH each from it. We could not confirm the total loss on a source we could open.",
-"Full story, with every source 👇\nhttps://lcinsight.net/news/k3s-sbold-vault-hit-with-10-000-borrowed-wsteth-and-9-million-new-bold.html\n#Hacks #DeFiVaults"
-]
-},
-{
-"slug": "bitcoin-63k-top-traders-93-percent-short-694m",
-"url": "https://lcinsight.net/news/bitcoin-fell-to-62-068-and-97-top-hyperliquid-traders-are-93-percent.html",
-"title": "Bitcoin fell to $62,068, and 97 top Hyperliquid traders are 93% short with $694 million",
-"dek": "DeepSea counts $693.71 million of bitcoin shorts against $55.60 million of longs among 97 top Hyperliquid traders. With an average short entry of $72,018, the group is well in profit as bitcoin trades near $63,400.",
-"category": "Markets",
-"guide": false,
-"hot": false,
-"published": "2026-11-19T01:02:00-05:00",
-"image": "https://lcinsight.net/og/bitcoin-63k-top-traders-93-percent-short-694m.jpg",
-"hashtags": [
-"#DeepSea",
-"#Desea",
-"#Bitcoin",
-"#SmartMoney",
-"#PerpetualFutures"
-]
-},
-{
-"slug": "irys-jumps-51-percent-volume-20x-korean-won-trading-leads",
-"url": "https://lcinsight.net/news/irys-jumped-58-percent-in-a-day-as-trading-volume-rose-more-than-40.html",
-"title": "Irys jumped 58% in a day as trading volume rose more than 40 times, led by Korean won pairs",
-"dek": "IRYS climbed to about $0.025 while bitcoin fell. Daily volume went from about $3.4 million to $161 million, and Upbit's won market carried the most trading, CoinGecko data show.",
-"category": "Markets",
-"guide": false,
-"hot": false,
-"published": "2026-11-19T01:01:00-05:00",
-"image": "https://lcinsight.net/og/irys-jumps-51-percent-volume-20x-korean-won-trading-leads.jpg",
-"hashtags": [
-"#Layer1",
-"#SouthKorea",
-"#BNBChain",
-"#OnChainData",
-"#Liquidity"
 ]
 }
 ]
