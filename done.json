@@ -327,5 +327,13 @@
  "trend:starknet:20261205",
  "price:monero:20261205:down",
  "price:memecore:20261205:up",
- "price:memecore:20261205:down"
+ "price:memecore:20261205:down",
+ "price:ethereum:20261205:up",
+ "price:mantle:20261205:up",
+ "price:starknet:20261205:down",
+ "trend:algorand:20261205",
+ "price:algorand:20261205:down",
+ "price:starknet:20261205:up",
+ "trend:nervos-network:20261205",
+ "price:hedera-hashgraph:20261205:up"
 ]
