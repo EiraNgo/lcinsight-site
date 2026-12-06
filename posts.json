@@ -1,5 +1,55 @@
 [
 {
+"slug": "starknet-nearly-doubles-nervos-up-83-percent-as-bitcoin-sinks",
+"url": "https://lcinsight.net/news/starknet-nearly-doubles-nervos-up-83-percent-as-bitcoin-sinks.html",
+"title": "Starknet nearly doubles in a day and Nervos jumps 83% while bitcoin sinks to $41,034",
+"dek": "STRK, CKB, ALGO and HBAR all rose 22% or more in 24 hours as bitcoin and ether hit their lowest prices in a year. For STRK and CKB, a day's trading now exceeds the coin's whole market value.",
+"category": "Markets",
+"guide": false,
+"hot": true,
+"published": "2026-12-05T19:40:00-05:00",
+"image": "https://lcinsight.net/og/starknet-nearly-doubles-nervos-up-83-percent-as-bitcoin-sinks.jpg",
+"hashtags": [
+"#Starknet",
+"#Altcoins",
+"#PriceMoves",
+"#Algorand",
+"#Hedera"
+],
+"x_thread": [
+"📈 Starknet nearly doubles in a day and Nervos jumps 83% while bitcoin sinks to $41,034\n\nSTRK, CKB, ALGO and HBAR all rose 22% or more in 24 hours as bitcoin and ether hit their lowest prices in a year.",
+"Starknet's STRK rose 95.0% in 24 hours to $0.0627 at 7:08 p.m. ET on Saturday, December 5, 2026, per CoinGecko. Nervos Network's CKB rose 82.6%, Algorand's ALGO 26.0% and Hedera's HBAR 22.5%.",
+"Bitcoin fell 3.3% and ether 5.1% over the same 24 hours, after touching $41,034 and $1,253.92.",
+"About $627 million of STRK traded in 24 hours against a market value of $497 million. CKB traded $153 million against $87 million.",
+"Full story, with every source 👇\nhttps://lcinsight.net/news/starknet-nearly-doubles-nervos-up-83-percent-as-bitcoin-sinks.html\n#Starknet #Altcoins"
+]
+},
+{
+"slug": "ether-1254-bitcoin-41034-lowest-in-a-year-second-drop",
+"url": "https://lcinsight.net/news/ether-1254-bitcoin-41034-lowest-in-a-year-second-drop.html",
+"title": "Ether falls to $1,254 and bitcoin to $41,034 in a second crash leg, lowest in a year",
+"dek": "A day after Friday's flash crash, both coins dropped again on Saturday morning. Ether lost almost 10% in about three hours. Both have bounced since, but sit below every daily price on CoinGecko's one-year charts.",
+"category": "Markets",
+"guide": false,
+"hot": true,
+"published": "2026-12-05T19:30:00-05:00",
+"image": "https://lcinsight.net/og/ether-1254-bitcoin-41034-lowest-in-a-year-second-drop.jpg",
+"hashtags": [
+"#Ethereum",
+"#Bitcoin",
+"#PriceMoves",
+"#MarketCrash",
+"#ETH"
+],
+"x_thread": [
+"📉 Ether falls to $1,254 and bitcoin to $41,034 in a second crash leg, lowest in a year\n\nA day after Friday's flash crash, both coins dropped again on Saturday morning. Ether lost almost 10% in about three hours.",
+"Ether touched $1,253.92 and bitcoin $41,034 in the 24 hours to 7:08 p.m. ET on Saturday, December 5, 2026, CoinGecko's 24-hour lows show.",
+"The drop came Saturday morning: on CoinGecko's five-minute chart, ether slid from $1,399 at 5:05 a.m. ET to $1,263 at 8:10 a.m. ET (down 9.7%), and bitcoin from $44,667 to $41,195 (down 7.8%).",
+"At 7:08 p.m. ET ether traded at $1,333 and bitcoin at $43,157. Over seven days ether is down 19.3% and bitcoin 27.5%.",
+"Full story, with every source 👇\nhttps://lcinsight.net/news/ether-1254-bitcoin-41034-lowest-in-a-year-second-drop.html\n#Ethereum #Bitcoin"
+]
+},
+{
 "slug": "usdt-passes-ether-as-no-2-crypto-172-5b-vs-171-6b",
 "url": "https://lcinsight.net/news/tethers-usdt-passes-ether-as-cryptos-no-2-172-5-billion-vs-171-6.html",
 "title": "Tether's USDT passes ether as crypto's No. 2, $172.5 billion vs $171.6 billion",
@@ -4485,41 +4535,6 @@
 "#BNBChain",
 "#OnChainData",
 "#Liquidity"
-]
-},
-{
-"slug": "bitcoin-etfs-wednesday-outflow-157m-november-2-55b",
-"url": "https://lcinsight.net/news/bitcoin-etfs-lost-157-5-million-wednesday-pushing-novembers-outflow-to.html",
-"title": "Bitcoin ETFs lost $157.5 million Wednesday, pushing November's outflow to $2.55 billion",
-"dek": "U.S. spot bitcoin funds had a second straight outflow day as bitcoin closed near $62,500. Ether funds lost $17 million, their third outflow day in a row.",
-"category": "ETFs",
-"guide": false,
-"hot": false,
-"published": "2026-11-19T01:00:00-05:00",
-"image": "https://lcinsight.net/og/bitcoin-etfs-wednesday-outflow-157m-november-2-55b.jpg",
-"hashtags": [
-"#ETF",
-"#Bitcoin",
-"#Ethereum",
-"#Data"
-]
-},
-{
-"slug": "usdt-on-plasma-up-58-percent-since-november-2-back-above-1b",
-"url": "https://lcinsight.net/news/usdt-on-plasma-jumped-58-percent-in-17-days-to-1-09-billion-while.html",
-"title": "USDT on Plasma jumped 58% in 17 days to $1.09 billion while total USDT shrank",
-"dek": "DefiLlama data show USDT on the Plasma chain rose $401 million since November 2, even as total USDT fell $598 million in a week. It is still about 80% below its October 18, 2025, peak of $5.35 billion.",
-"category": "Markets",
-"guide": false,
-"hot": false,
-"published": "2026-11-19T00:57:00-05:00",
-"image": "https://lcinsight.net/og/usdt-on-plasma-up-58-percent-since-november-2-back-above-1b.jpg",
-"hashtags": [
-"#USDT",
-"#Tether",
-"#Stablecoins",
-"#DefiLlama",
-"#OnChainData"
 ]
 }
 ]
