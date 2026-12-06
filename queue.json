@@ -952,5 +952,18 @@
    "mcap_rank": 91
   },
   "found": "2026-12-06T03:04:29Z"
+ },
+ {
+  "id": "price:rain:20261206:up",
+  "kind": "price",
+  "hint": "Rain (RAIN) +54.8% in 1h, +139.1% in 24h, now $0.00315213",
+  "source": "https://www.coingecko.com/en/coins/rain",
+  "data": {
+   "h1": 54.836,
+   "h24": 139.08799,
+   "price": 0.00315213,
+   "mcap_rank": 38
+  },
+  "found": "2026-12-06T14:08:04Z"
  }
 ]
