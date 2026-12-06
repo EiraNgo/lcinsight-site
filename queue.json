@@ -929,5 +929,15 @@
    "ch24": 29.127912752786806
   },
   "found": "2026-12-06T01:24:32Z"
+ },
+ {
+  "id": "trend:nervos-network:20261206",
+  "kind": "trending",
+  "hint": "Nervos Network (CKB) trending #3 on CoinGecko, +92.0% 24h",
+  "source": "https://www.coingecko.com/en/coins/nervos-network",
+  "data": {
+   "ch24": 92.01956587466694
+  },
+  "found": "2026-12-06T01:58:05Z"
  }
 ]
