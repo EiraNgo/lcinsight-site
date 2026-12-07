@@ -878,5 +878,15 @@
    "mcap_rank": 43
   },
   "found": "2026-12-07T00:03:57Z"
+ },
+ {
+  "id": "trend:starknet:20261207",
+  "kind": "trending",
+  "hint": "Starknet (STRK) trending #2 on CoinGecko, -18.1% 24h",
+  "source": "https://www.coingecko.com/en/coins/starknet",
+  "data": {
+   "ch24": -18.14469267139215
+  },
+  "found": "2026-12-07T02:18:32Z"
  }
 ]
