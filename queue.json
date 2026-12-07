@@ -934,5 +934,15 @@
    "mcap_rank": 47
   },
   "found": "2026-12-07T08:16:51Z"
+ },
+ {
+  "id": "reg:https://www.fca.org.uk/news/press-releases/fca-bank-england-transform-uk-wholesale-markets-tokenisation",
+  "kind": "regulator",
+  "hint": "UK FCA: FCA and Bank of England set out path to transform UK wholesale markets through tokenisation \nUK financial markets could take full advantage of tokenisation under a joint roadmap of 18 initiatives set ",
+  "source": "https://www.fca.org.uk/news/press-releases/fca-bank-england-transform-uk-wholesale-markets-tokenisation",
+  "data": {
+   "source": "UK FCA"
+  },
+  "found": "2026-12-07T08:39:30Z"
  }
 ]
