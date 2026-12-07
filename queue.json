@@ -888,5 +888,28 @@
    "ch24": -18.14469267139215
   },
   "found": "2026-12-07T02:18:32Z"
+ },
+ {
+  "id": "price:rain:20261207:up",
+  "kind": "price",
+  "hint": "Rain (RAIN) +0.0% in 1h, +38.4% in 24h, now $0.00198543",
+  "source": "https://www.coingecko.com/en/coins/rain",
+  "data": {
+   "h1": 0.0407,
+   "h24": 38.43874,
+   "price": 0.00198543,
+   "mcap_rank": 51
+  },
+  "found": "2026-12-07T05:39:49Z"
+ },
+ {
+  "id": "trend:quantus:20261207",
+  "kind": "trending",
+  "hint": "Quantus (QTC) trending #3 on CoinGecko, -28.4% 24h",
+  "source": "https://www.coingecko.com/en/coins/quantus",
+  "data": {
+   "ch24": -28.3709373923175
+  },
+  "found": "2026-12-07T05:39:49Z"
  }
 ]
