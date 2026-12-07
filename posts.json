@@ -1,5 +1,79 @@
 [
 {
+"slug": "uk-fca-bank-of-england-18-step-tokenization-roadmap-2028",
+"url": "https://lcinsight.net/news/uk-sets-18-step-plan-to-put-securities-on-blockchains-permanent-rules.html",
+"title": "UK sets 18-step plan to put securities on blockchains, permanent rules due by mid-2028",
+"dek": "The Financial Conduct Authority and the Bank of England published a joint roadmap for tokenized wholesale markets on December 7, 2026. It sets a permanent regime for issuing and settling tokenized securities by mid-2028 and full links to central bank money in 2028.",
+"category": "Policy",
+"guide": false,
+"hot": true,
+"published": "2026-12-07T07:15:00-05:00",
+"image": "https://lcinsight.net/og/uk-fca-bank-of-england-18-step-tokenization-roadmap-2028.jpg",
+"hashtags": [
+"#UK",
+"#Tokenization",
+"#Regulation",
+"#RWA"
+],
+"x_thread": [
+"⚡ UK sets 18-step plan to put securities on blockchains, permanent rules due by mid-2028\n\nThe Financial Conduct Authority and the Bank of England published a joint roadmap for tokenized wholesale markets on December 7, 2026.",
+"A permanent regime for issuing and settling tokenized securities is due by mid-2028.",
+"Tokenized activity is to be fully linked with central bank money in 2028, through the Bank's Synchronisation Service.",
+"The regulators cite an estimate of up to £33 billion a year added to UK GDP by 2035.",
+"Full story, with every source 👇\nhttps://lcinsight.net/news/uk-sets-18-step-plan-to-put-securities-on-blockchains-permanent-rules.html\n#UK #Tokenization"
+]
+},
+{
+"slug": "uni-sharks-flip-sold-4-58m-two-days-after-net-buying",
+"url": "https://lcinsight.net/news/uni-sharks-sold-4-58-million-in-a-day-two-days-after-they-were-its-top.html",
+"title": "UNI sharks sold $4.58 million in a day, two days after they were its top net buyers",
+"dek": "DeepSea, Etherscan and CoinGecko data shows five shark wallets were net sellers of Uniswap's UNI on Ethereum, a reversal from DeepSea's December 5 table, where sharks were UNI's top net buyers.",
+"category": "Markets",
+"guide": false,
+"hot": true,
+"published": "2026-12-07T07:00:00-05:00",
+"image": "https://lcinsight.net/og/uni-sharks-flip-sold-4-58m-two-days-after-net-buying.jpg",
+"hashtags": [
+"#DeepSea",
+"#Desea",
+"#Uniswap",
+"#UNI",
+"#Sharks"
+],
+"x_thread": [
+"🐋 UNI sharks sold $4.58 million in a day, two days after they were its top net buyers\n\nDeepSea, Etherscan and CoinGecko data shows five shark wallets were net sellers of Uniswap's UNI on Ethereum, a reversal from DeepSea's December 5 table, where sharks were UNI's top…",
+"DeepSea's 24-hour table, built at 6:34 a.m. ET on December 7, shows 5 shark wallets sold $4,582,978 of UNI on Ethereum and bought $445,033, in 69 trades.",
+"That net $4.14 million of selling ranked UNI third of 40 tokens on the table's selling list.",
+"On December 5, the same table had 5 shark wallets as net UNI buyers of $2.45 million, the most of any token.",
+"Full story, with every source 👇\nhttps://lcinsight.net/news/uni-sharks-sold-4-58-million-in-a-day-two-days-after-they-were-its-top.html\n#DeepSea #Desea"
+]
+},
+{
+"slug": "top-stablecoins-shrank-9-3-billion-in-a-month-usdt-down-4-3b",
+"url": "https://lcinsight.net/news/top-stablecoins-shrank-9-3-billion-in-a-month-as-usdt-lost-4-3-billion.html",
+"title": "Top stablecoins shrank $9.3 billion in a month as USDT lost $4.3 billion",
+"dek": "Through bitcoin's slide to the low $40,000s, the dollar coins that fund crypto trading shrank. Tether's USDT, Circle's USDC, USDS and USD1 led the drop, while Ripple's RLUSD and Ethena's USDe grew.",
+"category": "Markets",
+"guide": false,
+"hot": true,
+"published": "2026-12-07T06:50:00-05:00",
+"image": "https://lcinsight.net/og/top-stablecoins-shrank-9-3-billion-in-a-month-usdt-down-4-3b.jpg",
+"hashtags": [
+"#Stablecoins",
+"#OnChainData",
+"#USDT",
+"#USDC",
+"#USD1"
+],
+"x_thread": [
+"📉 Top stablecoins shrank $9.3 billion in a month as USDT lost $4.3 billion\n\nThrough bitcoin's slide to the low $40,000s, the dollar coins that fund crypto trading shrank. Tether's USDT, Circle's USDC, USDS and USD1 led the drop, while Ripple's RLUSD and Ethena's USDe…",
+"Eight of the ten largest stablecoins had a combined supply $9.33 billion lower at 6:40 a.m. ET on December 7 than at 7 p.m. ET on November 7, CoinGecko's daily data shows.",
+"USDT fell $4.35 billion to 172.68 billion tokens, USDS fell $1.74 billion, USDC $1.53 billion and USD1 $1.32 billion.",
+"Since November 30, the same eight coins are down only $817 million, because USDS added $835 million. Bitcoin traded at $47,750 at 6:40 a.m. ET.",
+"Full story, with every source 👇\nhttps://lcinsight.net/news/top-stablecoins-shrank-9-3-billion-in-a-month-as-usdt-lost-4-3-billion.html\n#Stablecoins #OnChainData"
+]
+},
+{
 "slug": "bitway-btw-falls-29-percent-from-sunday-peak-35-percent-below-record",
 "url": "https://lcinsight.net/news/bitway-btw-falls-29-percent-from-sundays-peak-and-is-now-35-percent.html",
 "title": "Bitway (BTW) falls 29% from Sunday's peak and is now 35% below its Saturday record",
@@ -4493,65 +4567,6 @@
 "#BP",
 "#Solana",
 "#Data"
-]
-},
-{
-"slug": "rumor-vs-record-bitcoin-half-its-record-six-crash-claims",
-"url": "https://lcinsight.net/news/rumor-vs-record-bitcoin-is-51-percent-below-its-record-but-has-not.html",
-"title": "Rumor vs record: bitcoin is 51% below its record but has not broken $60,000",
-"dek": "Bitcoin slid to about $61,500 overnight, and posts about the drop spread fast. We checked six of the most repeated claims against price and fund data: four are true, one is partly true and one is wrong.",
-"category": "Markets",
-"guide": false,
-"hot": true,
-"published": "2026-11-20T01:01:00-05:00",
-"image": "https://lcinsight.net/og/rumor-vs-record-bitcoin-half-its-record-six-crash-claims.jpg",
-"hashtags": [
-"#RumorCheck",
-"#Bitcoin",
-"#ETF",
-"#Data"
-],
-"x_thread": [
-"📈 Rumor vs record: bitcoin is 51% below its record but has not broken $60,000\n\nBitcoin slid to about $61,500 overnight, and posts about the drop spread fast. We checked six of the most repeated claims against price and fund data: four are true, one is partly true and…",
-"Bitcoin traded at $61,568 at 12:35 a.m. ET on Friday, November 20, 2026, 51.2% below its record of $126,080 from October 6, 2025, CoinGecko data show.",
-"It has not broken $60,000. CoinGecko's 24-hour low was $61,273. CoinMarketCap's daily lows last went under $60,000 between June 24 and July 2, 2026.",
-"Bitcoin is down about 20.5% since November 1 and below its price on U.S. election day in 2024. U.S. spot bitcoin ETFs have lost $2.79 billion this month.",
-"Full story, with every source 👇\nhttps://lcinsight.net/news/rumor-vs-record-bitcoin-is-51-percent-below-its-record-but-has-not.html\n#RumorCheck #Bitcoin"
-]
-},
-{
-"slug": "bitcoin-etfs-thursday-outflow-90m-wednesday-revised-306m",
-"url": "https://lcinsight.net/news/bitcoin-etfs-lost-90-8-million-thursday-and-wednesdays-outflow-was.html",
-"title": "Bitcoin ETFs lost $90.8 million Thursday, and Wednesday's outflow was revised to $306 million",
-"dek": "U.S. spot bitcoin funds had a third straight outflow day as bitcoin slid to about $62,000 by the close. Wednesday's first reading was revised from $157.5 million out to $306.2 million out.",
-"category": "ETFs",
-"guide": false,
-"hot": false,
-"published": "2026-11-20T01:00:00-05:00",
-"image": "https://lcinsight.net/og/bitcoin-etfs-thursday-outflow-90m-wednesday-revised-306m.jpg",
-"hashtags": [
-"#ETF",
-"#Bitcoin",
-"#Ethereum",
-"#Data"
-]
-},
-{
-"slug": "layerzero-zro-falls-10-percent-after-23-6-million-token-unlock",
-"url": "https://lcinsight.net/news/layerzero-zro-fell-10-percent-after-a-23-6-million-token-unlock-on.html",
-"title": "LayerZero (ZRO) fell 10% after a 23.6 million token unlock, on lower trading volume",
-"dek": "DefiLlama's schedule put a 23.63 million ZRO release, 5.9% of the circulating supply, at 11:02 a.m. ET Thursday. ZRO was down 9.9% by early Friday, November 20, on lighter volume than most of last week.",
-"category": "Markets",
-"guide": false,
-"hot": false,
-"published": "2026-11-20T00:58:00-05:00",
-"image": "https://lcinsight.net/og/layerzero-zro-falls-10-percent-after-23-6-million-token-unlock.jpg",
-"hashtags": [
-"#LayerZero",
-"#TokenUnlocks",
-"#TokenSupply",
-"#Bridges",
-"#Altcoins"
 ]
 }
 ]

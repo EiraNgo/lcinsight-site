@@ -39,8 +39,8 @@ window.render=function(t){
 .gone{opacity:.15!important;filter:grayscale(1)}
 #help{opacity:.8;font-weight:500}
 </style>
-<div id="bar"><b>LC Insight Studio</b><span id="slug"></span><span id="help">Kéo để di chuyển · Nhấp đúp vào chữ để sửa · Delete để xoá/hiện lại · Ctrl+Z hoàn tác</span>
-<span style="flex:1"></span><button id="undo">Hoàn tác</button><button id="copy">Copy thay đổi</button></div><pre id="out"></pre>
+<div id="bar"><b>LC Insight Studio</b><span id="slug"></span><span id="help">Kéo để di chuyển · Nhấp đúp vào chữ để sửa · Delete để xoá/hiện lại · Ctrl+Z hoàn tác</span><!-- i18n-ok: owner-facing Studio UI in Vietnamese -->
+<span style="flex:1"></span><button id="undo">Hoàn tác</button><button id="copy">Copy thay đổi</button></div><pre id="out"></pre><!-- i18n-ok: owner-facing Studio UI in Vietnamese -->
 <script>
 (function(){
   const S=document.getElementById('s'), wrap=document.createElement('div'); wrap.id='wrap'; S.parentNode.insertBefore(wrap,S); wrap.appendChild(S);
@@ -67,6 +67,6 @@ window.render=function(t){
   document.getElementById('undo').onclick=undo;
   document.getElementById('copy').onclick=()=>{const o={};for(const k in ch){const c=ch[k];if(c.dx||c.dy||c.del||c.text!==undefined)o[k]=c}
     const t=JSON.stringify({slug:SLUG,changes:o});const out=document.getElementById('out');out.style.display='block';
-    out.textContent='Dán đoạn này vào chat cho Claude:\n'+t;try{navigator.clipboard.writeText(t).then(()=>out.textContent='Đã copy. Dán vào chat cho Claude:\n'+t,()=>{})}catch(e){}};
+    out.textContent='Dán đoạn này vào chat cho Claude:\n'+t;try{navigator.clipboard.writeText(t).then(()=>out.textContent='Đã copy. Dán vào chat cho Claude:\n'+t,()=>{})}catch(e){}};  // i18n-ok: owner-facing Studio UI in Vietnamese
 })();
 </script></body></html>
