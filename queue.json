@@ -1,271 +1,5 @@
 [
  {
-  "id": "trend:evaa-protocol:20261204",
-  "kind": "trending",
-  "hint": "EVAA Protocol (EVAA) trending #3 on CoinGecko, -67.2% 24h",
-  "source": "https://www.coingecko.com/en/coins/evaa-protocol",
-  "data": {
-   "ch24": -67.19218782099826
-  },
-  "found": "2026-12-04T10:16:03Z"
- },
- {
-  "id": "price:zcash:20261204:up",
-  "kind": "price",
-  "hint": "Zcash (ZEC) +1.9% in 1h, +31.5% in 24h, now $949.55",
-  "source": "https://www.coingecko.com/en/coins/zcash",
-  "data": {
-   "h1": 1.9153,
-   "h24": 31.50198,
-   "price": 949.55,
-   "mcap_rank": 10
-  },
-  "found": "2026-12-04T10:27:17Z"
- },
- {
-  "id": "price:zcash:20261204:down",
-  "kind": "price",
-  "hint": "Zcash (ZEC) -0.5% in 1h, +31.5% in 24h, now $917.56",
-  "source": "https://www.coingecko.com/en/coins/zcash",
-  "data": {
-   "h1": -0.5485,
-   "h24": 31.50452,
-   "price": 917.56,
-   "mcap_rank": 10
-  },
-  "found": "2026-12-04T12:07:24Z"
- },
- {
-  "id": "trend:quantus:20261204",
-  "kind": "trending",
-  "hint": "Quantus (QTC) trending #3 on CoinGecko, -33.0% 24h",
-  "source": "https://www.coingecko.com/en/coins/quantus",
-  "data": {
-   "ch24": -33.00908263633634
-  },
-  "found": "2026-12-04T12:18:34Z"
- },
- {
-  "id": "hack:Hydration Lending:1796256000",
-  "kind": "hack",
-  "hint": "Hydration Lending hacked/exploited, ~$2.2M (Access Control)",
-  "source": "https://defillama.com/hacks",
-  "data": {
-   "amount": 2230000,
-   "chain": [
-    "Hydration"
-   ],
-   "technique": "Caller Impersonation"
-  },
-  "found": "2026-12-04T22:16:48Z"
- },
- {
-  "id": "reg:https://www.sec.gov/Archives/edgar/data/2041869/000199937126027072/0001999371-26-027072-index.htm",
-  "kind": "regulator",
-  "hint": "US SEC EDGAR 424B: 424B3 - Canary Marinade Solana ETF (0002041869) (Filer)",
-  "source": "https://www.sec.gov/Archives/edgar/data/2041869/000199937126027072/0001999371-26-027072-index.htm",
-  "data": {
-   "source": "US SEC EDGAR 424B"
-  },
-  "found": "2026-12-04T22:18:00Z"
- },
- {
-  "id": "reg:https://www.sec.gov/Archives/edgar/data/2039461/000199937126027070/0001999371-26-027070-index.htm",
-  "kind": "regulator",
-  "hint": "US SEC EDGAR 424B: 424B3 - Canary Litecoin ETF (0002039461) (Filer)",
-  "source": "https://www.sec.gov/Archives/edgar/data/2039461/000199937126027070/0001999371-26-027070-index.htm",
-  "data": {
-   "source": "US SEC EDGAR 424B"
-  },
-  "found": "2026-12-04T22:18:00Z"
- },
- {
-  "id": "reg:https://www.sec.gov/Archives/edgar/data/2074409/000119312526488553/0001193125-26-488553-index.htm",
-  "kind": "regulator",
-  "hint": "US SEC EDGAR 424B: 424B3 - Invesco Galaxy Solana ETF (0002074409) (Filer)",
-  "source": "https://www.sec.gov/Archives/edgar/data/2074409/000119312526488553/0001193125-26-488553-index.htm",
-  "data": {
-   "source": "US SEC EDGAR 424B"
-  },
-  "found": "2026-12-04T22:40:09Z"
- },
- {
-  "id": "price:bitway:20261204:down",
-  "kind": "price",
-  "hint": "Bitway (BTW) -4.4% in 1h, +35.1% in 24h, now $3.03",
-  "source": "https://www.coingecko.com/en/coins/bitway",
-  "data": {
-   "h1": -4.4093,
-   "h24": 35.10869,
-   "price": 3.03,
-   "mcap_rank": 25
-  },
-  "found": "2026-12-04T22:50:11Z"
- },
- {
-  "id": "price:bitcoin:20261204:down",
-  "kind": "price",
-  "hint": "Bitcoin (BTC) -4.3% in 1h, -14.3% in 24h, now $45,937",
-  "source": "https://www.coingecko.com/en/coins/bitcoin",
-  "data": {
-   "h1": -4.342,
-   "h24": -14.30948,
-   "price": 45937,
-   "mcap_rank": 1
-  },
-  "found": "2026-12-04T23:01:22Z"
- },
- {
-  "id": "price:ethereum:20261204:down",
-  "kind": "price",
-  "hint": "Ethereum (ETH) -6.6% in 1h, -14.0% in 24h, now $1,400.78",
-  "source": "https://www.coingecko.com/en/coins/ethereum",
-  "data": {
-   "h1": -6.5566,
-   "h24": -14.03567,
-   "price": 1400.78,
-   "mcap_rank": 3
-  },
-  "found": "2026-12-04T23:01:22Z"
- },
- {
-  "id": "price:dogecoin:20261204:down",
-  "kind": "price",
-  "hint": "Dogecoin (DOGE) -10.3% in 1h, -17.3% in 24h, now $0.04710507",
-  "source": "https://www.coingecko.com/en/coins/dogecoin",
-  "data": {
-   "h1": -10.3183,
-   "h24": -17.32905,
-   "price": 0.04710507,
-   "mcap_rank": 13
-  },
-  "found": "2026-12-04T23:01:22Z"
- },
- {
-  "id": "price:bitway:20261204:up",
-  "kind": "price",
-  "hint": "Bitway (BTW) +4.4% in 1h, +32.1% in 24h, now $2.99",
-  "source": "https://www.coingecko.com/en/coins/bitway",
-  "data": {
-   "h1": 4.4196,
-   "h24": 32.07912,
-   "price": 2.99,
-   "mcap_rank": 25
-  },
-  "found": "2026-12-04T23:01:22Z"
- },
- {
-  "id": "price:the-open-network:20261204:down",
-  "kind": "price",
-  "hint": "Gram (prev. Toncoin) (GRAM) -12.8% in 1h, -21.3% in 24h, now $0.677963",
-  "source": "https://www.coingecko.com/en/coins/the-open-network",
-  "data": {
-   "h1": -12.7792,
-   "h24": -21.29224,
-   "price": 0.677963,
-   "mcap_rank": 38
-  },
-  "found": "2026-12-04T23:01:22Z"
- },
- {
-  "id": "price:mantle:20261204:down",
-  "kind": "price",
-  "hint": "Mantle (MNT) -21.8% in 1h, -28.6% in 24h, now $0.259714",
-  "source": "https://www.coingecko.com/en/coins/mantle",
-  "data": {
-   "h1": -21.8102,
-   "h24": -28.59294,
-   "price": 0.259714,
-   "mcap_rank": 66
-  },
-  "found": "2026-12-04T23:01:22Z"
- },
- {
-  "id": "price:polkadot:20261204:down",
-  "kind": "price",
-  "hint": "Polkadot (DOT) -10.8% in 1h, -22.5% in 24h, now $0.503994",
-  "source": "https://www.coingecko.com/en/coins/polkadot",
-  "data": {
-   "h1": -10.7501,
-   "h24": -22.52734,
-   "price": 0.503994,
-   "mcap_rank": 67
-  },
-  "found": "2026-12-04T23:01:22Z"
- },
- {
-  "id": "price:internet-computer:20261204:down",
-  "kind": "price",
-  "hint": "Internet Computer (ICP) -10.3% in 1h, -19.7% in 24h, now $1.51",
-  "source": "https://www.coingecko.com/en/coins/internet-computer",
-  "data": {
-   "h1": -10.2706,
-   "h24": -19.69788,
-   "price": 1.51,
-   "mcap_rank": 68
-  },
-  "found": "2026-12-04T23:01:22Z"
- },
- {
-  "id": "price:worldcoin-wld:20261204:down",
-  "kind": "price",
-  "hint": "Worldcoin (WLD) -11.4% in 1h, -20.3% in 24h, now $0.18851",
-  "source": "https://www.coingecko.com/en/coins/worldcoin-wld",
-  "data": {
-   "h1": -11.371,
-   "h24": -20.33869,
-   "price": 0.18851,
-   "mcap_rank": 75
-  },
-  "found": "2026-12-04T23:01:22Z"
- },
- {
-  "id": "price:injective-protocol:20261204:down",
-  "kind": "price",
-  "hint": "Injective (INJ) -10.5% in 1h, -18.0% in 24h, now $5.19",
-  "source": "https://www.coingecko.com/en/coins/injective-protocol",
-  "data": {
-   "h1": -10.5294,
-   "h24": -17.99316,
-   "price": 5.19,
-   "mcap_rank": 89
-  },
-  "found": "2026-12-04T23:01:22Z"
- },
- {
-  "id": "price:lighter:20261204:down",
-  "kind": "price",
-  "hint": "Lighter (LIT) -13.8% in 1h, -19.8% in 24h, now $1.95",
-  "source": "https://www.coingecko.com/en/coins/lighter",
-  "data": {
-   "h1": -13.7846,
-   "h24": -19.83137,
-   "price": 1.95,
-   "mcap_rank": 95
-  },
-  "found": "2026-12-04T23:01:22Z"
- },
- {
-  "id": "trend:solana:20261204",
-  "kind": "trending",
-  "hint": "Solana (SOL) trending #2 on CoinGecko, -18.9% 24h",
-  "source": "https://www.coingecko.com/en/coins/solana",
-  "data": {
-   "ch24": -18.907811164204734
-  },
-  "found": "2026-12-04T23:01:22Z"
- },
- {
-  "id": "trend:bitcoin:20261204",
-  "kind": "trending",
-  "hint": "Bitcoin (BTC) trending #1 on CoinGecko, -17.5% 24h",
-  "source": "https://www.coingecko.com/en/coins/bitcoin",
-  "data": {
-   "ch24": -17.476262196621743
-  },
-  "found": "2026-12-04T23:23:36Z"
- },
- {
   "id": "price:algorand:20261205:up",
   "kind": "price",
   "hint": "Algorand (ALGO) +14.4% in 1h, +9.3% in 24h, now $0.104328",
@@ -937,5 +671,28 @@
    "mcap_rank": 62
   },
   "found": "2026-12-07T10:08:14Z"
+ },
+ {
+  "id": "price:memecore:20261207:down",
+  "kind": "price",
+  "hint": "MemeCore (M) -0.5% in 1h, +26.1% in 24h, now $0.649665",
+  "source": "https://www.coingecko.com/en/coins/memecore",
+  "data": {
+   "h1": -0.4761,
+   "h24": 26.05634,
+   "price": 0.649665,
+   "mcap_rank": 49
+  },
+  "found": "2026-12-07T23:30:23Z"
+ },
+ {
+  "id": "trend:zetachain:20261207",
+  "kind": "trending",
+  "hint": "ZetaChain (ZETA) trending #2 on CoinGecko, +31.9% 24h",
+  "source": "https://www.coingecko.com/en/coins/zetachain",
+  "data": {
+   "ch24": 31.94516316779501
+  },
+  "found": "2026-12-07T23:30:23Z"
  }
 ]

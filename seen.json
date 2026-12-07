@@ -34,9 +34,6 @@
 "_warm:US SEC EDGAR 19b-4": "2026-11-07T03:34:50Z",
 "_warm:US SEC EDGAR 424B": "2026-11-07T03:34:50Z",
 "_warm:US OCC": "2026-11-13T00:51:14Z",
-"reg:https://www.justice.gov/opa/pr/united-states-files-action-recover-more-1-billion-cryptocurrency-assets-stolen-north-korean": "2026-11-23T18:28:24Z",
-"price:pearl-2:20261123:up": "2026-11-23T20:45:56Z",
-"trend:pearl-2:20261123": "2026-11-23T20:45:57Z",
 "trend:orochi-network:20261124": "2026-11-24T04:33:09Z",
 "reg:https://www.cftc.gov/PressRoom/PressReleases/9331-26": "2026-11-24T04:33:10Z",
 "reg:https://www.sec.gov/Archives/edgar/data/2086017/000121390026123156/0001213900-26-123156-index.htm": "2026-11-24T04:34:36Z",
@@ -207,5 +204,7 @@
 "trend:aztec:20261207": "2026-12-07T07:20:41Z",
 "price:bitway:20261207:down": "2026-12-07T08:16:51Z",
 "reg:https://www.fca.org.uk/news/press-releases/fca-bank-england-transform-uk-wholesale-markets-tokenisation": "2026-12-07T08:39:30Z",
-"price:pieverse:20261207:up": "2026-12-07T10:08:14Z"
+"price:pieverse:20261207:up": "2026-12-07T10:08:14Z",
+"price:memecore:20261207:down": "2026-12-07T23:30:23Z",
+"trend:zetachain:20261207": "2026-12-07T23:30:23Z"
 }
