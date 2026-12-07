@@ -865,5 +865,18 @@
    "technique": "Unknown"
   },
   "found": "2026-12-06T22:13:14Z"
+ },
+ {
+  "id": "price:rain:20261207:down",
+  "kind": "price",
+  "hint": "Rain (RAIN) -5.1% in 1h, +70.9% in 24h, now $0.00246142",
+  "source": "https://www.coingecko.com/en/coins/rain",
+  "data": {
+   "h1": -5.1311,
+   "h24": 70.91588,
+   "price": 0.00246142,
+   "mcap_rank": 43
+  },
+  "found": "2026-12-07T00:03:57Z"
  }
 ]
