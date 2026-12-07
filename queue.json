@@ -911,5 +911,15 @@
    "ch24": -28.3709373923175
   },
   "found": "2026-12-07T05:39:49Z"
+ },
+ {
+  "id": "trend:aztec:20261207",
+  "kind": "trending",
+  "hint": "Aztec (AZTEC) trending #3 on CoinGecko, +55.3% 24h",
+  "source": "https://www.coingecko.com/en/coins/aztec",
+  "data": {
+   "ch24": 55.33020467296325
+  },
+  "found": "2026-12-07T07:20:41Z"
  }
 ]
