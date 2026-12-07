@@ -1,25 +1,5 @@
 [
  {
-  "id": "trend:quantum-resistant-ledger:20261204",
-  "kind": "trending",
-  "hint": "Quantum Resistant Ledger (QRL) trending #2 on CoinGecko, +27.8% 24h",
-  "source": "https://www.coingecko.com/en/coins/quantum-resistant-ledger",
-  "data": {
-   "ch24": 27.815448640216893
-  },
-  "found": "2026-12-04T10:04:54Z"
- },
- {
-  "id": "trend:zcash:20261204",
-  "kind": "trending",
-  "hint": "Zcash (ZEC) trending #3 on CoinGecko, +27.3% 24h",
-  "source": "https://www.coingecko.com/en/coins/zcash",
-  "data": {
-   "ch24": 27.335895477056887
-  },
-  "found": "2026-12-04T10:04:54Z"
- },
- {
   "id": "trend:evaa-protocol:20261204",
   "kind": "trending",
   "hint": "EVAA Protocol (EVAA) trending #3 on CoinGecko, -67.2% 24h",
@@ -944,5 +924,18 @@
    "source": "UK FCA"
   },
   "found": "2026-12-07T08:39:30Z"
+ },
+ {
+  "id": "price:pieverse:20261207:up",
+  "kind": "price",
+  "hint": "Pieverse (PIEVERSE) +4.6% in 1h, +25.2% in 24h, now $3.9",
+  "source": "https://www.coingecko.com/en/coins/pieverse",
+  "data": {
+   "h1": 4.6233,
+   "h24": 25.17887,
+   "price": 3.9,
+   "mcap_rank": 62
+  },
+  "found": "2026-12-07T10:08:14Z"
  }
 ]
