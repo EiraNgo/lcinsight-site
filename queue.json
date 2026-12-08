@@ -1,64 +1,5 @@
 [
  {
-  "id": "price:bitway:20261205:down",
-  "kind": "price",
-  "hint": "Bitway (BTW) -2.0% in 1h, +27.2% in 24h, now $2.93",
-  "source": "https://www.coingecko.com/en/coins/bitway",
-  "data": {
-   "h1": -1.9898,
-   "h24": 27.17507,
-   "price": 2.93,
-   "mcap_rank": 25
-  },
-  "found": "2026-12-05T00:30:06Z"
- },
- {
-  "id": "price:rain:20261205:down",
-  "kind": "price",
-  "hint": "Rain (RAIN) -1.6% in 1h, -27.0% in 24h, now $0.00133857",
-  "source": "https://www.coingecko.com/en/coins/rain",
-  "data": {
-   "h1": -1.5529,
-   "h24": -26.99747,
-   "price": 0.00133857,
-   "mcap_rank": 62
-  },
-  "found": "2026-12-05T00:30:06Z"
- },
- {
-  "id": "trend:bitcoin:20261205",
-  "kind": "trending",
-  "hint": "Bitcoin (BTC) trending #1 on CoinGecko, -15.3% 24h",
-  "source": "https://www.coingecko.com/en/coins/bitcoin",
-  "data": {
-   "ch24": -15.30345769761851
-  },
-  "found": "2026-12-05T00:41:23Z"
- },
- {
-  "id": "price:bitway:20261205:up",
-  "kind": "price",
-  "hint": "Bitway (BTW) +1.8% in 1h, +28.7% in 24h, now $3.0",
-  "source": "https://www.coingecko.com/en/coins/bitway",
-  "data": {
-   "h1": 1.7995,
-   "h24": 28.69551,
-   "price": 3.0,
-   "mcap_rank": 25
-  },
-  "found": "2026-12-05T01:03:37Z"
- },
- {
-  "id": "trend:quantus:20261205",
-  "kind": "trending",
-  "hint": "Quantus (QTC) trending #3 on CoinGecko, +32.6% 24h",
-  "source": "https://www.coingecko.com/en/coins/quantus",
-  "data": {
-   "ch24": 32.64043787997475
-  },
-  "found": "2026-12-05T01:03:37Z"
- },
- {
   "id": "trend:starknet:20261205",
   "kind": "trending",
   "hint": "Starknet (STRK) trending #3 on CoinGecko, +23.9% 24h",
@@ -681,5 +622,18 @@
    "ch24": 31.809559166097795
   },
   "found": "2026-12-08T00:25:54Z"
+ },
+ {
+  "id": "price:memecore:20261208:up",
+  "kind": "price",
+  "hint": "MemeCore (M) +0.5% in 1h, +29.2% in 24h, now $0.649514",
+  "source": "https://www.coingecko.com/en/coins/memecore",
+  "data": {
+   "h1": 0.4583,
+   "h24": 29.23691,
+   "price": 0.649514,
+   "mcap_rank": 49
+  },
+  "found": "2026-12-08T01:10:20Z"
  }
 ]
