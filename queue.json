@@ -635,5 +635,31 @@
    "mcap_rank": 49
   },
   "found": "2026-12-08T01:10:20Z"
+ },
+ {
+  "id": "hack:MSTFinance:1796601600",
+  "kind": "hack",
+  "hint": "MSTFinance hacked/exploited, ~$2.6M (Protocol Logic)",
+  "source": "https://defillama.com/hacks",
+  "data": {
+   "amount": 2600000,
+   "chain": null,
+   "technique": "Swap Logic Flaw"
+  },
+  "found": "2026-12-08T02:28:19Z"
+ },
+ {
+  "id": "hack:Hegic:1796515200",
+  "kind": "hack",
+  "hint": "Hegic hacked/exploited, ~$1.9M (Key Compromise)",
+  "source": "https://defillama.com/hacks",
+  "data": {
+   "amount": 1880000,
+   "chain": [
+    "Arbitrum"
+   ],
+   "technique": "Private Key Compromised"
+  },
+  "found": "2026-12-08T02:28:19Z"
  }
 ]
