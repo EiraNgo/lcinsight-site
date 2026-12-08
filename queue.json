@@ -327,5 +327,15 @@
    "source": "US SEC"
   },
   "found": "2026-12-08T21:40:59Z"
+ },
+ {
+  "id": "reg:https://www.cftc.gov/PressRoom/PressReleases/9331-26",
+  "kind": "regulator",
+  "hint": "US CFTC: CFTC Staff Issues Advisory Concerning the Use of Crypto Assets to Satisfy Financial Resources Requirements",
+  "source": "https://www.cftc.gov/PressRoom/PressReleases/9331-26",
+  "data": {
+   "source": "US CFTC"
+  },
+  "found": "2026-12-08T21:52:03Z"
  }
 ]
