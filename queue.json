@@ -661,5 +661,15 @@
    "technique": "Private Key Compromised"
   },
   "found": "2026-12-08T02:28:19Z"
+ },
+ {
+  "id": "trend:starknet:20261208",
+  "kind": "trending",
+  "hint": "Starknet (STRK) trending #3 on CoinGecko, +16.4% 24h",
+  "source": "https://www.coingecko.com/en/coins/starknet",
+  "data": {
+   "ch24": 16.371798808762406
+  },
+  "found": "2026-12-08T03:13:06Z"
  }
 ]
