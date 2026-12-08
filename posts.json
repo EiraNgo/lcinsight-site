@@ -1,5 +1,71 @@
 [
 {
+"slug": "sky-usds-supply-up-1-1b-in-a-week-as-usdt-shrank-1-35b",
+"url": "https://lcinsight.net/news/sky-usds-supply-up-1-1b-in-a-week-as-usdt-shrank-1-35b.html",
+"title": "Sky's USDS supply jumps 35% to $4.21 billion in a week as USDT shrinks $1.35 billion",
+"dek": "DefiLlama's data shows USDS up 35% in seven days, the largest weekly gain among the 12 biggest dollar tokens. It is still $1.39 billion below where it stood a month ago.",
+"category": "DeFi",
+"guide": false,
+"hot": false,
+"published": "2026-12-08T06:50:00-05:00",
+"image": "https://lcinsight.net/og/sky-usds-supply-up-1-1b-in-a-week-as-usdt-shrank-1-35b.jpg",
+"hashtags": [
+"#USDS",
+"#Sky",
+"#Stablecoins",
+"#OnChainData"
+]
+},
+{
+"slug": "bitcoin-etfs-final-monday-tally-254-9m-not-374-5m",
+"url": "https://lcinsight.net/news/bitcoin-etfs-final-monday-count-254-9m-in-not-374-5m-as-ether-funds.html",
+"title": "Bitcoin ETFs' Monday inflow revised to $254.9M from $374.5M, still the most since October 21",
+"dek": "Final figures cut Monday's bitcoin ETF inflow by $119.6 million from the early number. It is still the biggest day since October 21, and ether funds turned a small loss into an $8.2 million gain.",
+"category": "ETFs",
+"guide": false,
+"hot": true,
+"published": "2026-12-08T06:40:00-05:00",
+"image": "https://lcinsight.net/og/bitcoin-etfs-final-monday-tally-254-9m-not-374-5m.jpg",
+"hashtags": [
+"#ETF",
+"#ETFWhaleFlows",
+"#Bitcoin",
+"#Ethereum"
+],
+"x_thread": [
+"🏦 Bitcoin ETFs' Monday inflow revised to $254.9M from $374.5M, still the most since October 21\n\nFinal figures cut Monday's bitcoin ETF inflow by $119.6 million from the early number. It is still the biggest day since October 21, and ether funds turned a small loss into…",
+"U.S. spot bitcoin ETFs took in a net $254.9 million on Monday, December 7, CoinMarketCap's final figure showed at 6:35 a.m. ET on Tuesday, down from a preliminary $374.5 million.",
+"It is still the largest daily inflow since October 21 ($524.8 million). December is now down a net $1.13 billion after five trading days.",
+"Spot ether ETFs took in a net $8.2 million on Monday, not the $19.5 million outflow first shown. Tuesday's flows are not out yet.",
+"Full story, with every source 👇\nhttps://lcinsight.net/news/bitcoin-etfs-final-monday-count-254-9m-in-not-374-5m-as-ether-funds.html\n#ETF #ETFWhaleFlows"
+]
+},
+{
+"slug": "zeta-hits-0-096-then-drops-29-percent-before-solana-switch",
+"url": "https://lcinsight.net/news/zeta-hit-0-096-4-6-times-its-record-low-then-fell-29-percent-as-the.html",
+"title": "ZETA hit $0.096, 4.6 times its record low, then fell 29% as the Solana switch nears",
+"dek": "ZetaChain's token more than doubled overnight on $141 million of trading, more than its whole market value. ZetaChain has not said why, and its chain stops in less than two days.",
+"category": "Markets",
+"guide": false,
+"hot": true,
+"published": "2026-12-08T06:40:00-05:00",
+"image": "https://lcinsight.net/og/zeta-hits-0-096-then-drops-29-percent-before-solana-switch.jpg",
+"hashtags": [
+"#ZetaChain",
+"#ZETA",
+"#Solana",
+"#PriceMoves",
+"#Upbit"
+],
+"x_thread": [
+"📉 ZETA hit $0.096, 4.6 times its record low, then fell 29% as the Solana switch nears\n\nZetaChain's token more than doubled overnight on $141 million of trading, more than its whole market value. ZetaChain has not said why, and its chain stops in less than two days.",
+"ZETA traded at about $0.068 at 6:34 a.m. ET on December 8, 2026, up about 66% in 24 hours and 134% in seven days, per CoinGecko. CoinGecko's trending list showed it up about 110% earlier in the morning.",
+"Its 24-hour range ran from $0.040 to $0.096. The top was about 4.6 times its all-time low of $0.0206 from December 4.",
+"ZetaChain's own pages give no reason for the move. Its chain stops at block 20,755,000, expected midnight to 1 a.m. ET on December 10, and ZETA moves to Solana 1:1.",
+"Full story, with every source 👇\nhttps://lcinsight.net/news/zeta-hit-0-096-4-6-times-its-record-low-then-fell-29-percent-as-the.html\n#ZetaChain #ZETA"
+]
+},
+{
 "slug": "one-trade-sold-37m-of-cbbtc-another-bought-32-8m-weeth",
 "url": "https://lcinsight.net/news/one-trade-sold-37m-of-cbbtc-another-bought-32-8m-weeth.html",
 "title": "One trade sold $37M of Coinbase's wrapped bitcoin as two wallets bought $32.8M of weETH",
@@ -77,8 +143,8 @@
 {
 "slug": "etf-whale-flows-december-8-bitcoin-etfs-take-in-374-5m",
 "url": "https://lcinsight.net/news/etf-and-whale-flows-december-8-bitcoin-etfs-take-in-an-early-374-5m.html",
-"title": "ETF & Whale Flows, December 8: bitcoin ETFs take in an early $374.5M, most since October 21",
-"dek": "U.S. spot bitcoin funds drew a net $374.5 million on Monday, December 7, in early figures, the first trading day after bitcoin's fall to $41,034. Ether funds still lost $19.5 million.",
+"title": "ETF & Whale Flows, December 8: bitcoin ETFs take in $254.9M, most since October 21",
+"dek": "U.S. spot bitcoin funds drew a net $254.9 million on Monday, December 7, in final figures, the first trading day after bitcoin's fall to $41,034. Ether funds took in $8.2 million.",
 "category": "ETFs",
 "guide": false,
 "hot": true,
@@ -92,9 +158,9 @@
 "#Bitcoin"
 ],
 "x_thread": [
-"🐋 ETF & Whale Flows, December 8: bitcoin ETFs take in an early $374.5M, most since October 21\n\nU.S. spot bitcoin funds drew a net $374.5 million on Monday, December 7, in early figures, the first trading day after bitcoin's fall to $41,034.",
-"If it holds, that is the biggest daily inflow since October 21 ($524.8 million), but December is still down $1.01 billion after five trading days.",
-"Spot ether ETFs lost a net $19.5 million on Monday, their fourth outflow in five December sessions.",
+"🐋 ETF & Whale Flows, December 8: bitcoin ETFs take in $254.9M, most since October 21\n\nU.S. spot bitcoin funds drew a net $254.9 million on Monday, December 7, in final figures, the first trading day after bitcoin's fall to $41,034. Ether funds took in $8.2 million.",
+"That is the biggest daily inflow since October 21 ($524.8 million), but December is still down $1.13 billion after five trading days.",
+"Spot ether ETFs took in a net $8.2 million on Monday, their second inflow in five December sessions.",
 "Full story, with every source 👇\nhttps://lcinsight.net/news/etf-and-whale-flows-december-8-bitcoin-etfs-take-in-an-early-374-5m.html\n#DeepSea #Desea"
 ]
 },
@@ -4534,67 +4600,6 @@
 "#Mining",
 "#Earnings",
 "#Data"
-]
-},
-{
-"slug": "thursday-etf-outflow-revised-bitcoin-632m-ether-129m",
-"url": "https://lcinsight.net/news/thursdays-etf-outflow-revised-sevenfold-bitcoin-funds-lost-632-million.html",
-"title": "Thursday's ETF outflow revised sevenfold: bitcoin funds lost $632 million, ether $129 million",
-"dek": "The first readings showed $90.8 million leaving U.S. spot bitcoin ETFs and $5.2 million leaving ether funds on Thursday. Revised data now put it at $631.9 million and $129.4 million, the worst bitcoin fund day of November.",
-"category": "ETFs",
-"guide": false,
-"hot": true,
-"published": "2026-11-20T07:00:00-05:00",
-"image": "https://lcinsight.net/og/thursday-etf-outflow-revised-bitcoin-632m-ether-129m.jpg",
-"hashtags": [
-"#ETF",
-"#BitcoinETF",
-"#Ether",
-"#FundFlows",
-"#Data"
-],
-"x_thread": [
-"🏦 Thursday's ETF outflow revised sevenfold: bitcoin funds lost $632 million, ether $129 million\n\nThe first readings showed $90.8 million leaving U.S. spot bitcoin ETFs and $5.2 million leaving ether funds on Thursday.",
-"U.S. spot bitcoin ETFs lost a net $631.9 million on Thursday, November 19, 2026, CoinMarketCap's revised series shows, up from a first reading of $90.8 million out.",
-"Spot ether ETFs lost $129.4 million that day, against a first reading of $5.2 million. It was their fourth outflow day in a row.",
-"November now stands at minus $3.34 billion for bitcoin funds and minus $830.9 million for ether funds over 14 sessions. Solana funds lost $1.1 million Thursday and XRP funds had no flows.",
-"Full story, with every source 👇\nhttps://lcinsight.net/news/thursdays-etf-outflow-revised-sevenfold-bitcoin-funds-lost-632-million.html\n#ETF #BitcoinETF"
-]
-},
-{
-"slug": "binance-wallets-hold-680k-bitcoin-1-7x-four-rivals-combined",
-"url": "https://lcinsight.net/news/binances-wallets-hold-680-028-bitcoin-1-7-times-okx-bitfinex-bybit-and.html",
-"title": "Binance's wallets hold 680,028 bitcoin, 1.7 times OKX, Bitfinex, Bybit and Bitget combined",
-"dek": "CoinMarketCap's reserve tracker counts $124.65 billion in Binance's listed wallets, including $30.2 billion in USDT and USDC. DeepSea's flow data show $1.55 billion more left Binance than arrived over seven days.",
-"category": "Exchanges",
-"guide": false,
-"hot": false,
-"published": "2026-11-20T06:58:00-05:00",
-"image": "https://lcinsight.net/og/binance-wallets-hold-680k-bitcoin-1-7x-four-rivals-combined.jpg",
-"hashtags": [
-"#DeepSea",
-"#Desea",
-"#Binance",
-"#Exchanges",
-"#Bitcoin"
-]
-},
-{
-"slug": "hyperliquid-crypto-bets-3-25b-bitcoin-held-hype-shrank-64m",
-"url": "https://lcinsight.net/news/bitcoin-fell-3-percent-yet-its-hyperliquid-bets-held-at-1-23-billion.html",
-"title": "Bitcoin fell 3%, yet its Hyperliquid bets held at $1.23 billion. HYPE's shrank $64 million",
-"dek": "Open bets on Hyperliquid's 179 crypto markets slipped to $3.25 billion, CoinGecko data show. Bitcoin's market did not shrink in five days, while HYPE and ether bets fell and Hyperliquid dropped from third to sixth by open interest.",
-"category": "Markets",
-"guide": false,
-"hot": false,
-"published": "2026-11-20T06:57:00-05:00",
-"image": "https://lcinsight.net/og/hyperliquid-crypto-bets-3-25b-bitcoin-held-hype-shrank-64m.jpg",
-"hashtags": [
-"#Hyperliquid",
-"#HYPE",
-"#OpenInterest",
-"#Bitcoin",
-"#OnChainData"
 ]
 }
 ]
