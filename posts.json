@@ -1,5 +1,29 @@
 [
 {
+"slug": "starknet-strk-drops-19-percent-trading-falls-below-market-value",
+"url": "https://lcinsight.net/news/starknets-strk-drops-19-percent-in-a-day-to-0-0446-as-trading-shrinks.html",
+"title": "Starknet's STRK drops 19% in a day to $0.0446 as trading shrinks to a third of Monday's pace",
+"dek": "STRK is now about 37% below Sunday's $0.0713 high, though still up 65% in a week. Its 24-hour trading fell to about $209 million, well below its $352 million market value.",
+"category": "Markets",
+"guide": false,
+"hot": true,
+"published": "2026-12-09T04:20:00-05:00",
+"image": "https://lcinsight.net/og/starknet-strk-drops-19-percent-trading-falls-below-market-value.jpg",
+"hashtags": [
+"#Starknet",
+"#STRK",
+"#Layer2",
+"#Markets"
+],
+"x_thread": [
+"📉 Starknet's STRK drops 19% in a day to $0.0446 as trading shrinks to a third of Monday's pace\n\nSTRK is now about 37% below Sunday's $0.0713 high, though still up 65% in a week. Its 24-hour trading fell to about $209 million, well below its $352 million market value.",
+"Starknet's STRK traded at about $0.0446 at 4:01 a.m. ET on Wednesday, December 9, 2026, down 19.3% in 24 hours, per CoinGecko.",
+"That is about 37% below Sunday's high of $0.0713, but STRK is still up 65.2% over seven days.",
+"About $209 million of STRK traded in 24 hours, down from about $632 million in the 24 hours to 1 a.m. ET on Tuesday, and now below its market value of about $352 million.",
+"Full story, with every source 👇\nhttps://lcinsight.net/news/starknets-strk-drops-19-percent-in-a-day-to-0-0446-as-trading-shrinks.html\n#Starknet #STRK"
+]
+},
+{
 "slug": "etf-whale-flows-december-9-bitcoin-etfs-add-282-3m-second-straight-day",
 "url": "https://lcinsight.net/news/etf-and-whale-flows-december-9-bitcoin-etfs-add-282-3m-a-second.html",
 "title": "ETF & Whale Flows, December 9: bitcoin ETFs add $282.3M, a second straight inflow day",
@@ -4595,31 +4619,6 @@
 "#Bitcoin",
 "#Ethereum",
 "#Data"
-]
-},
-{
-"slug": "bitcoin-55780-lowest-since-2024-crypto-market-loses-216b",
-"url": "https://lcinsight.net/news/bitcoin-hits-55-780-lowest-since-september-2024-as-crypto-loses-216.html",
-"title": "Bitcoin hits $55,780, lowest since September 2024, as crypto loses $216 billion in a day",
-"dek": "Bitcoin dropped another 3.2% in one hour late Friday and ether fell to $1,559. Among CoinGecko's 30 largest assets, every asset fell except stablecoins and one tokenized loan product, and the whole market is back under $2 trillion.",
-"category": "Markets",
-"guide": false,
-"hot": true,
-"published": "2026-11-21T00:50:00-05:00",
-"image": "https://lcinsight.net/og/bitcoin-55780-lowest-since-2024-crypto-market-loses-216b.jpg",
-"hashtags": [
-"#Bitcoin",
-"#BTC",
-"#Ether",
-"#ETH",
-"#PriceMove"
-],
-"x_thread": [
-"⚡ Bitcoin hits $55,780, lowest since September 2024, as crypto loses $216 billion in a day\n\nBitcoin dropped another 3.2% in one hour late Friday and ether fell to $1,559. Among CoinGecko's 30 largest assets, every asset fell except stablecoins and one tokenized loan…",
-"Bitcoin traded at $55,780 at 12:37 a.m. ET on Saturday, November 21, 2026, down 9.4% in 24 hours and 15.7% in seven days, CoinGecko data show. It is 55.8% below its $126,080 record.",
-"No daily bitcoin close on CoinMarketCap since September 8, 2024 ($54,842) was lower. Ether, at $1,559, is at its lowest since April 2025.",
-"The crypto market fell 9.9% in 24 hours to $1.97 trillion, about $216 billion lost, CoinGecko's global data show. Open bets on Hyperliquid's crypto markets shrank to $2.77 billion from $3.25 billion on Friday morning.",
-"Full story, with every source 👇\nhttps://lcinsight.net/news/bitcoin-hits-55-780-lowest-since-september-2024-as-crypto-loses-216.html\n#Bitcoin #BTC"
 ]
 }
 ]
