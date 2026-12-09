@@ -34,10 +34,6 @@
 "_warm:US SEC EDGAR 19b-4": "2026-11-07T03:34:50Z",
 "_warm:US SEC EDGAR 424B": "2026-11-07T03:34:50Z",
 "_warm:US OCC": "2026-11-13T00:51:14Z",
-"trend:monad:20261125": "2026-11-25T03:18:03Z",
-"trend:big-time:20261125": "2026-11-25T05:11:35Z",
-"price:bitway:20261125:up": "2026-11-25T07:52:07Z",
-"reg:https://www.hkma.gov.hk/eng/news-and-media/press-releases/2026/11/20261125-3/": "2026-11-25T08:15:43Z",
 "trend:non-playable-shiba:20261125": "2026-11-25T15:14:15Z",
 "trend:pepe-intelligence:20261125": "2026-11-25T15:14:15Z",
 "reg:https://www.justice.gov/opa/pr/colombian-national-indicted-scheme-defraud-victims-ransomware-attacks": "2026-11-25T15:14:35Z",
@@ -209,5 +205,6 @@
 "trend:ethena:20261208": "2026-12-08T21:40:59Z",
 "reg:https://www.sec.gov/newsroom/press-releases/2026-126-sec-proposes-amendments-broker-dealer-financial-responsibility-requirements-crypto-assets": "2026-12-08T21:40:59Z",
 "reg:https://www.cftc.gov/PressRoom/PressReleases/9331-26": "2026-12-08T21:52:03Z",
-"price:ethena:20261209:down": "2026-12-09T00:17:04Z"
+"price:ethena:20261209:down": "2026-12-09T00:17:04Z",
+"trend:starknet:20261209": "2026-12-09T08:59:22Z"
 }

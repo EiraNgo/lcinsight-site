@@ -1,74 +1,5 @@
 [
  {
-  "id": "price:algorand:20261206:down",
-  "kind": "price",
-  "hint": "Algorand (ALGO) -1.8% in 1h, +30.3% in 24h, now $0.127327",
-  "source": "https://www.coingecko.com/en/coins/algorand",
-  "data": {
-   "h1": -1.8358,
-   "h24": 30.29549,
-   "price": 0.127327,
-   "mcap_rank": 57
-  },
-  "found": "2026-12-06T01:24:32Z"
- },
- {
-  "id": "price:starknet:20261206:up",
-  "kind": "price",
-  "hint": "Starknet (STRK) +1.8% in 1h, +97.8% in 24h, now $0.069031",
-  "source": "https://www.coingecko.com/en/coins/starknet",
-  "data": {
-   "h1": 1.7867,
-   "h24": 97.76465,
-   "price": 0.069031,
-   "mcap_rank": 88
-  },
-  "found": "2026-12-06T01:24:32Z"
- },
- {
-  "id": "trend:starknet:20261206",
-  "kind": "trending",
-  "hint": "Starknet (STRK) trending #1 on CoinGecko, +88.2% 24h",
-  "source": "https://www.coingecko.com/en/coins/starknet",
-  "data": {
-   "ch24": 88.22335367994893
-  },
-  "found": "2026-12-06T01:24:32Z"
- },
- {
-  "id": "trend:algorand:20261206",
-  "kind": "trending",
-  "hint": "Algorand (ALGO) trending #3 on CoinGecko, +29.1% 24h",
-  "source": "https://www.coingecko.com/en/coins/algorand",
-  "data": {
-   "ch24": 29.127912752786806
-  },
-  "found": "2026-12-06T01:24:32Z"
- },
- {
-  "id": "trend:nervos-network:20261206",
-  "kind": "trending",
-  "hint": "Nervos Network (CKB) trending #3 on CoinGecko, +92.0% 24h",
-  "source": "https://www.coingecko.com/en/coins/nervos-network",
-  "data": {
-   "ch24": 92.01956587466694
-  },
-  "found": "2026-12-06T01:58:05Z"
- },
- {
-  "id": "price:starknet:20261206:down",
-  "kind": "price",
-  "hint": "Starknet (STRK) -6.9% in 1h, +82.5% in 24h, now $0.064546",
-  "source": "https://www.coingecko.com/en/coins/starknet",
-  "data": {
-   "h1": -6.9198,
-   "h24": 82.5033,
-   "price": 0.064546,
-   "mcap_rank": 91
-  },
-  "found": "2026-12-06T03:04:29Z"
- },
- {
   "id": "price:rain:20261206:up",
   "kind": "price",
   "hint": "Rain (RAIN) +54.8% in 1h, +139.1% in 24h, now $0.00315213",
@@ -337,5 +268,15 @@
    "mcap_rank": 48
   },
   "found": "2026-12-09T00:17:04Z"
+ },
+ {
+  "id": "trend:starknet:20261209",
+  "kind": "trending",
+  "hint": "Starknet (STRK) trending #2 on CoinGecko, -17.1% 24h",
+  "source": "https://www.coingecko.com/en/coins/starknet",
+  "data": {
+   "ch24": -17.14279956946607
+  },
+  "found": "2026-12-09T08:59:22Z"
  }
 ]
