@@ -1,5 +1,55 @@
 [
 {
+"slug": "ethena-ena-jumps-24-percent-in-a-day-on-696m-of-trades",
+"url": "https://lcinsight.net/news/ethenas-ena-jumps-24-percent-in-a-day-as-trading-swells-to-696-million.html",
+"title": "Ethena's ENA jumps 24% in a day as trading swells to $696 million",
+"dek": "ENA climbed from about $0.090 to about $0.110 in six hours on Tuesday while bitcoin and ether were flat. Trading in the token rose more than fivefold.",
+"category": "Markets",
+"guide": false,
+"hot": true,
+"published": "2026-12-08T19:25:00-05:00",
+"image": "https://lcinsight.net/og/ethena-ena-jumps-24-percent-in-a-day-on-696m-of-trades.jpg",
+"hashtags": [
+"#Ethena",
+"#ENA",
+"#USDe",
+"#PriceMoves",
+"#Altcoins"
+],
+"x_thread": [
+"📈 Ethena's ENA jumps 24% in a day as trading swells to $696 million\n\nENA climbed from about $0.090 to about $0.110 in six hours on Tuesday while bitcoin and ether were flat. Trading in the token rose more than fivefold.",
+"At 7:03 p.m. ET on December 8, 2026, Ethena's ENA traded at about $0.1097 on CoinGecko, up about 24% in 24 hours, with a market value of about $1.49 billion (No. 49).",
+"The move came in one burst: ENA was near $0.090 at 10 a.m. ET, about $0.098 at 1 p.m. and about $0.110 at 4 p.m. ET.",
+"About $696 million of ENA traded in 24 hours, nearly half its market value. Bitcoin was down about 0.1% and ether about 0.8% over the same day.",
+"Full story, with every source 👇\nhttps://lcinsight.net/news/ethenas-ena-jumps-24-percent-in-a-day-as-trading-swells-to-696-million.html\n#Ethena #ENA"
+]
+},
+{
+"slug": "sec-proposes-broker-dealers-hold-crypto-2-percent-stablecoin-haircut",
+"url": "https://lcinsight.net/news/the-sec-wants-broker-dealers-to-hold-your-crypto-with-a-2-percent.html",
+"title": "The SEC wants broker-dealers to hold your crypto, with a 2% haircut for GENIUS Act stablecoins",
+"dek": "A proposal released on December 8, 2026, rewrites the capital and custody rules for broker-dealers so one firm can hold stocks, tokenized securities and crypto such as bitcoin for customers.",
+"category": "Policy",
+"guide": false,
+"hot": true,
+"published": "2026-12-08T19:25:00-05:00",
+"image": "https://lcinsight.net/og/sec-proposes-broker-dealers-hold-crypto-2-percent-stablecoin-haircut.jpg",
+"hashtags": [
+"#SEC",
+"#BrokerDealers",
+"#Custody",
+"#Stablecoins",
+"#GENIUSAct"
+],
+"x_thread": [
+"⚡ The SEC wants broker-dealers to hold your crypto, with a 2% haircut for GENIUS Act stablecoins\n\nA proposal released on December 8, 2026, rewrites the capital and custody rules for broker-dealers so one firm can hold stocks, tokenized securities and crypto such as…",
+"On December 8, 2026, the SEC proposed changes to broker-dealer capital, customer protection and recordkeeping rules, plus a new Rule 15c3-6 for firms that hold customers' non-security crypto assets.",
+"Chairman Paul Atkins said the plan would set a 2% net capital haircut for payment stablecoins that comply with the GENIUS Act, and objective criteria for which crypto assets get the existing 20% haircut.",
+"Customer crypto at a broker-dealer would not be covered by the Securities Investor Protection Act. Comments are due 60 days after the proposal appears in the Federal Register.",
+"Full story, with every source 👇\nhttps://lcinsight.net/news/the-sec-wants-broker-dealers-to-hold-your-crypto-with-a-2-percent.html\n#SEC #BrokerDealers"
+]
+},
+{
 "slug": "sky-usds-supply-up-1-1b-in-a-week-as-usdt-shrank-1-35b",
 "url": "https://lcinsight.net/news/sky-usds-supply-up-1-1b-in-a-week-as-usdt-shrank-1-35b.html",
 "title": "Sky's USDS supply jumps 35% to $4.21 billion in a week as USDT shrinks $1.35 billion",
@@ -4564,42 +4614,6 @@
 "#EigenLayer",
 "#Aptos",
 "#Algorand"
-]
-},
-{
-"slug": "sec-fake-crypto-platforms-37-million-1500-investors-whatsapp",
-"url": "https://lcinsight.net/news/sec-says-fake-crypto-platforms-took-37-million-from-1-500-americans.html",
-"title": "SEC says fake crypto platforms took $37 million from 1,500 Americans, with SEC filings as bait",
-"dek": "The SEC sued eight Colorado-registered entities on Thursday. Its complaint says WhatsApp groups steered victims into fake trading apps, then demanded fees to withdraw, while the money moved on to Tron.",
-"category": "Policy",
-"guide": false,
-"hot": false,
-"published": "2026-11-20T07:02:00-05:00",
-"image": "https://lcinsight.net/og/sec-fake-crypto-platforms-37-million-1500-investors-whatsapp.jpg",
-"hashtags": [
-"#SEC",
-"#Enforcement",
-"#ScamAlerts",
-"#USDT",
-"#TRON"
-]
-},
-{
-"slug": "rumor-vs-record-bitcoin-below-mining-cost-miners-selling",
-"url": "https://lcinsight.net/news/rumor-vs-record-bitcoin-at-61-768-is-still-above-maras-39-674-energy.html",
-"title": "Rumor vs record: bitcoin at $61,768 is still above MARA's $39,674 energy cost per coin",
-"dek": "As bitcoin slid under $62,000, posts claimed it now costs more to mine a coin than it sells for and that miners are dumping. We checked five claims against price data and a large U.S. listed miner's own filings.",
-"category": "Markets",
-"guide": false,
-"hot": false,
-"published": "2026-11-20T07:01:00-05:00",
-"image": "https://lcinsight.net/og/rumor-vs-record-bitcoin-below-mining-cost-miners-selling.jpg",
-"hashtags": [
-"#RumorCheck",
-"#Bitcoin",
-"#Mining",
-"#Earnings",
-"#Data"
 ]
 }
 ]
