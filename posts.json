@@ -1,5 +1,104 @@
 [
 {
+"slug": "etf-whale-flows-december-9-bitcoin-etfs-add-282-3m-second-straight-day",
+"url": "https://lcinsight.net/news/etf-and-whale-flows-december-9-bitcoin-etfs-add-282-3m-a-second.html",
+"title": "ETF & Whale Flows, December 9: bitcoin ETFs add $282.3M, a second straight inflow day",
+"dek": "U.S. spot bitcoin funds drew a preliminary net $282.3 million on Tuesday, December 8, their first back-to-back inflows this month. Ether funds lost $22.6 million.",
+"category": "ETFs",
+"guide": false,
+"hot": true,
+"published": "2026-12-09T01:00:00-05:00",
+"image": "https://lcinsight.net/og/etf-whale-flows-december-9-bitcoin-etfs-add-282-3m-second-straight-day.jpg",
+"hashtags": [
+"#DeepSea",
+"#Desea",
+"#ETFWhaleFlows",
+"#ETF",
+"#Bitcoin"
+],
+"x_thread": [
+"🐋 ETF & Whale Flows, December 9: bitcoin ETFs add $282.3M, a second straight inflow day\n\nU.S. spot bitcoin funds drew a preliminary net $282.3 million on Tuesday, December 8, their first back-to-back inflows this month. Ether funds lost $22.6 million.",
+"December is still down $850.1 million after six trading days for bitcoin funds. Ether funds fell $22.6 million on Tuesday and are down $227.3 million this month.",
+"DeepSea's data shows one wallet sent a net $231.4 million of USDT into Binance on Tuesday and another sold $19.4 million of Ethena's sUSDe in one trade.",
+"Full story, with every source 👇\nhttps://lcinsight.net/news/etf-and-whale-flows-december-9-bitcoin-etfs-add-282-3m-a-second.html\n#DeepSea #Desea"
+]
+},
+{
+"slug": "one-wallet-sold-19-4m-of-ethenas-susde-in-one-trade",
+"url": "https://lcinsight.net/news/one-shark-wallet-sold-19-4-million-of-ethenas-susde-in-one-trade-about.html",
+"title": "One shark wallet sold $19.4 million of Ethena's sUSDe in one trade, about 2.5% of supply",
+"dek": "DeepSea shows no buying of sUSDe in 24 hours, and CoinGecko shows its market cap down $15.6 million.",
+"category": "DeFi",
+"guide": false,
+"hot": true,
+"published": "2026-12-09T01:00:00-05:00",
+"image": "https://lcinsight.net/og/one-wallet-sold-19-4m-of-ethenas-susde-in-one-trade.jpg",
+"hashtags": [
+"#DeepSea",
+"#Desea",
+"#Ethena",
+"#SUSDe",
+"#USDe"
+],
+"x_thread": [
+"🐋 One shark wallet sold $19.4 million of Ethena's sUSDe in one trade, about 2.5% of supply\n\nDeepSea shows no buying of sUSDe in 24 hours, and CoinGecko shows its market cap down $15.6 million.",
+"DeepSea's 24-hour table, built at 12:43 a.m. ET on December 9, shows 1 shark wallet sold $19,448,083 of sUSDe on Ethereum in 1 trade and bought none.",
+"That is about 2.5% of sUSDe's 773 million circulating supply on CoinGecko.",
+"CoinGecko shows sUSDe's market cap down $15.6 million, or 1.6%, in 24 hours to $976 million.",
+"Full story, with every source 👇\nhttps://lcinsight.net/news/one-shark-wallet-sold-19-4-million-of-ethenas-susde-in-one-trade-about.html\n#DeepSea #Desea"
+]
+},
+{
+"slug": "rlusd-one-wallet-bought-14-4m-in-an-hour-but-24h-table-net-sold",
+"url": "https://lcinsight.net/news/one-shark-wallet-bought-14-4-million-of-rlusd-in-one-trade-yet-the-day.html",
+"title": "One shark wallet bought $14.4 million of RLUSD in one trade, yet the day net sold",
+"dek": "DeepSea's one-hour table shows a single large buy and no sells, but its 24-hour table shows net selling. CoinGecko says RLUSD's market cap grew $89 million in a day.",
+"category": "Markets",
+"guide": false,
+"hot": true,
+"published": "2026-12-09T01:00:00-05:00",
+"image": "https://lcinsight.net/og/rlusd-one-wallet-bought-14-4m-in-an-hour-but-24h-table-net-sold.jpg",
+"hashtags": [
+"#DeepSea",
+"#Desea",
+"#RLUSD",
+"#Ripple",
+"#Stablecoins"
+],
+"x_thread": [
+"🐋 One shark wallet bought $14.4 million of RLUSD in one trade, yet the day net sold\n\nDeepSea's one-hour table shows a single large buy and no sells, but its 24-hour table shows net selling. CoinGecko says RLUSD's market cap grew $89 million in a day.",
+"DeepSea's table, built at 12:43 a.m. ET on December 9, shows 1 shark wallet bought $14,369,237 of RLUSD on Ethereum in the last hour, in 1 trade, and sold nothing.",
+"Over 24 hours the same table shows 2 wallets bought $22.95 million and sold $28.23 million of RLUSD in 22 trades, a net $5.28 million of selling.",
+"CoinGecko shows RLUSD's market cap up $89.1 million, or 3.2%, in 24 hours to $2.88 billion, and the price at $1.00.",
+"Full story, with every source 👇\nhttps://lcinsight.net/news/one-shark-wallet-bought-14-4-million-of-rlusd-in-one-trade-yet-the-day.html\n#DeepSea #Desea"
+]
+},
+{
+"slug": "shark-wallet-sent-366m-usdt-to-binance-28-in-14-hours-135m-came-back",
+"url": "https://lcinsight.net/news/a-shark-wallet-sent-366-million-of-usdt-to-binance-in-14-hours-and-135.html",
+"title": "A shark wallet sent $366 million of USDT to Binance in 14 hours, and $135 million came back",
+"dek": "DeepSea's exchange feed shows two large USDT deposits from one unlabeled wallet into the address it labels Binance 28, then two withdrawals back, a net $231 million.",
+"category": "Exchanges",
+"guide": false,
+"hot": true,
+"published": "2026-12-09T01:00:00-05:00",
+"image": "https://lcinsight.net/og/shark-wallet-sent-366m-usdt-to-binance-28-in-14-hours-135m-came-back.jpg",
+"hashtags": [
+"#DeepSea",
+"#Desea",
+"#Binance",
+"#USDT",
+"#Stablecoins"
+],
+"x_thread": [
+"🐋 A shark wallet sent $366 million of USDT to Binance in 14 hours, and $135 million came back\n\nDeepSea's exchange feed shows two large USDT deposits from one unlabeled wallet into the address it labels Binance 28, then two withdrawals back, a net $231 million.",
+"DeepSea's Binance feed shows $132.4 million of USDT sent at 5:55 a.m. ET on December 8 and $234.0 million at 10:55 a.m. ET from one unlabeled wallet to Binance 28.",
+"The same address sent back $35.0 million at 4:23 p.m. ET and $100.0 million at 9:31 p.m. ET.",
+"The net is $231.4 million of USDT left on Binance 28. DeepSea's shark table shows the wallet making 2,354 trades in 24 hours.",
+"Full story, with every source 👇\nhttps://lcinsight.net/news/a-shark-wallet-sent-366-million-of-usdt-to-binance-in-14-hours-and-135.html\n#DeepSea #Desea"
+]
+},
+{
 "slug": "ethena-ena-jumps-24-percent-in-a-day-on-696m-of-trades",
 "url": "https://lcinsight.net/news/ethenas-ena-jumps-24-percent-in-a-day-as-trading-swells-to-696-million.html",
 "title": "Ethena's ENA jumps 24% in a day as trading swells to $696 million",
@@ -4521,99 +4620,6 @@
 "No daily bitcoin close on CoinMarketCap since September 8, 2024 ($54,842) was lower. Ether, at $1,559, is at its lowest since April 2025.",
 "The crypto market fell 9.9% in 24 hours to $1.97 trillion, about $216 billion lost, CoinGecko's global data show. Open bets on Hyperliquid's crypto markets shrank to $2.77 billion from $3.25 billion on Friday morning.",
 "Full story, with every source 👇\nhttps://lcinsight.net/news/bitcoin-hits-55-780-lowest-since-september-2024-as-crypto-loses-216.html\n#Bitcoin #BTC"
-]
-},
-{
-"slug": "lighter-lit-falls-15-percent-to-2-31-lowest-since-august",
-"url": "https://lcinsight.net/news/lighters-lit-fell-15-percent-in-a-day-to-2-31-its-lowest-price-since.html",
-"title": "Lighter's LIT fell 15% in a day to $2.31, its lowest price since August",
-"dek": "LIT lost 5.8% in the same hour bitcoin broke below $60,000 on Friday and kept sliding into the evening. It is down 29% in a week, CoinGecko data show.",
-"category": "Markets",
-"guide": false,
-"hot": true,
-"published": "2026-11-20T20:05:00-05:00",
-"image": "https://lcinsight.net/og/lighter-lit-falls-15-percent-to-2-31-lowest-since-august.jpg",
-"hashtags": [
-"#Lighter",
-"#LIT",
-"#PerpDEX",
-"#PriceMove",
-"#Bitcoin"
-],
-"x_thread": [
-"📉 Lighter's LIT fell 15% in a day to $2.31, its lowest price since August\n\nLIT lost 5.8% in the same hour bitcoin broke below $60,000 on Friday and kept sliding into the evening. It is down 29% in a week, CoinGecko data show.",
-"Lighter's LIT token traded at $2.31 at 8:03 p.m. ET on November 20, 2026, down 14.5% in 24 hours, CoinGecko data show. Its 24-hour range was $2.30 to $2.69.",
-"The sharpest drop came between 10 a.m. and 11 a.m. ET, when LIT fell from about $2.55 to about $2.40, or 5.8%. That is the same hour bitcoin fell below $60,000.",
-"LIT is down 28.9% in seven days and 40.2% in 30 days. CoinGecko's daily prices last showed it this low on August 17, 2026, at about $2.28. It is 70.7% below its $7.86 record from late December 2025.",
-"Full story, with every source 👇\nhttps://lcinsight.net/news/lighters-lit-fell-15-percent-in-a-day-to-2-31-its-lowest-price-since.html\n#Lighter #LIT"
-]
-},
-{
-"slug": "bitcoin-falls-below-60000-to-58300-ether-below-1600",
-"url": "https://lcinsight.net/news/bitcoin-broke-below-60-000-and-hit-its-lowest-in-a-year-ether-fell-5.html",
-"title": "Bitcoin broke below $60,000 and hit its lowest in a year. Ether fell 5% in one hour, under $1,600",
-"dek": "Bitcoin lost $2,277 in one hour on Friday morning and kept sliding to about $58,300 by 4 p.m. ET, a level CoinGecko's daily prices have not shown in 12 months. Ether briefly fell below $1,600 for the first time since early July.",
-"category": "Markets",
-"guide": false,
-"hot": true,
-"published": "2026-11-20T19:20:00-05:00",
-"image": "https://lcinsight.net/og/bitcoin-falls-below-60000-to-58300-ether-below-1600.jpg",
-"hashtags": [
-"#Bitcoin",
-"#BTC",
-"#Ether",
-"#ETH",
-"#PriceMove"
-],
-"x_thread": [
-"📉 Bitcoin broke below $60,000 and hit its lowest in a year. Ether fell 5% in one hour, under $1,600\n\nBitcoin lost $2,277 in one hour on Friday morning and kept sliding to about $58,300 by 4 p.m. ET, a level CoinGecko's daily prices have not shown in 12 months.",
-"Bitcoin fell from about $61,679 at 10 a.m. ET to about $59,402 at 11 a.m. ET on November 20, 2026, a 3.7% drop in one hour, CoinGecko's hourly prices show. It reached about $58,300 at 4 p.m. ET, and CoinGecko's 24-hour low is $57,799.",
-"No daily bitcoin price on CoinGecko in the past 12 months was this low. The previous low was $58,566 on July 1, 2026. At about $58,851 at 7:10 p.m. ET, bitcoin was down 5.0% in 24 hours, 13.8% in seven days and 53% below its $126,080 record.",
-"Ether fell 5.1% in the same hour, from about $1,741 to about $1,653, then to about $1,599 at 4 p.m. ET. Its lowest daily price since then was $1,570 on July 1. The whole crypto market lost 7.4% of its value in 24 hours, to about $2.05 trillion.",
-"Full story, with every source 👇\nhttps://lcinsight.net/news/bitcoin-broke-below-60-000-and-hit-its-lowest-in-a-year-ether-fell-5.html\n#Bitcoin #BTC"
-]
-},
-{
-"slug": "pearl-fell-21-percent-from-2-35-high-then-bounced-to-1-98",
-"url": "https://lcinsight.net/news/pearl-fell-21-percent-from-its-2-35-high-in-22-hours-then-bounced-to-1.html",
-"title": "Pearl fell 21% from its $2.35 high in 22 hours, then bounced to $1.98 as bitcoin slid",
-"dek": "The AI mining coin hit $2.35 on Thursday morning, then dropped to about $1.85 by 8 a.m. ET Friday, with a 10.5% fall in a single hour. It is still up about 38% on the week.",
-"category": "Markets",
-"guide": false,
-"hot": true,
-"published": "2026-11-20T09:15:00-05:00",
-"image": "https://lcinsight.net/og/pearl-fell-21-percent-from-2-35-high-then-bounced-to-1-98.jpg",
-"hashtags": [
-"#Pearl",
-"#PEARL",
-"#AI",
-"#Mining",
-"#PriceMove"
-],
-"x_thread": [
-"📉 Pearl fell 21% from its $2.35 high in 22 hours, then bounced to $1.98 as bitcoin slid\n\nThe AI mining coin hit $2.35 on Thursday morning, then dropped to about $1.85 by 8 a.m. ET Friday, with a 10.5% fall in a single hour. It is still up about 38% on the week.",
-"CoinGecko shows PEARL at about $1.98 at 9:04 a.m. ET on November 20, 2026, down 11.9% in 24 hours. It ranks 77th by market value, at about $761 million.",
-"PEARL peaked near $2.35 at 10 a.m. ET on November 19, then fell 21.4% to about $1.85 at 8 a.m. ET on November 20. The drop from 7 a.m. to 8 a.m. alone was 10.5%. It has since bounced about 7%.",
-"Bitcoin fell 3.3% in 24 hours, to about $61,845, and ether 3.2%, to about $1,752. Over seven days PEARL is still up about 38%, while bitcoin is down 10.6%.",
-"Full story, with every source 👇\nhttps://lcinsight.net/news/pearl-fell-21-percent-from-its-2-35-high-in-22-hours-then-bounced-to-1.html\n#Pearl #PEARL"
-]
-},
-{
-"slug": "pi-aptos-optimism-eigenlayer-record-lows-bitcoin-61k",
-"url": "https://lcinsight.net/news/pi-aptos-optimism-and-four-more-top-250-tokens-hit-record-lows-as.html",
-"title": "Pi, Aptos, Optimism and four more top 250 tokens hit record lows as bitcoin slid to $61,273",
-"dek": "Seven tokens worth $2.57 billion together set all-time lows between Thursday evening and early Friday, CoinGecko data show. Six are down more than 97% from their peaks.",
-"category": "Markets",
-"guide": false,
-"hot": false,
-"published": "2026-11-20T07:03:00-05:00",
-"image": "https://lcinsight.net/og/pi-aptos-optimism-eigenlayer-record-lows-bitcoin-61k.jpg",
-"hashtags": [
-"#PiNetwork",
-"#Optimism",
-"#EigenLayer",
-"#Aptos",
-"#Algorand"
 ]
 }
 ]
