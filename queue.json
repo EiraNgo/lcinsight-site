@@ -298,5 +298,15 @@
    "ch24": -52.21813045059326
   },
   "found": "2026-12-09T11:01:53Z"
+ },
+ {
+  "id": "trend:openeden:20261209",
+  "kind": "trending",
+  "hint": "OpenEden (EDEN) trending #3 on CoinGecko, +105.6% 24h",
+  "source": "https://www.coingecko.com/en/coins/openeden",
+  "data": {
+   "ch24": 105.58610908739215
+  },
+  "found": "2026-12-09T11:24:09Z"
  }
 ]
