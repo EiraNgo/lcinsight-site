@@ -1,18 +1,5 @@
 [
  {
-  "id": "price:hedera-hashgraph:20261205:up",
-  "kind": "price",
-  "hint": "Hedera (HBAR) +5.2% in 1h, +26.1% in 24h, now $0.05146",
-  "source": "https://www.coingecko.com/en/coins/hedera-hashgraph",
-  "data": {
-   "h1": 5.1753,
-   "h24": 26.13688,
-   "price": 0.05146,
-   "mcap_rank": 34
-  },
-  "found": "2026-12-05T23:12:01Z"
- },
- {
   "id": "price:algorand:20261206:down",
   "kind": "price",
   "hint": "Algorand (ALGO) -1.8% in 1h, +30.3% in 24h, now $0.127327",
@@ -337,5 +324,18 @@
    "source": "US CFTC"
   },
   "found": "2026-12-08T21:52:03Z"
+ },
+ {
+  "id": "price:ethena:20261209:down",
+  "kind": "price",
+  "hint": "Ethena (ENA) -1.7% in 1h, +25.6% in 24h, now $0.111054",
+  "source": "https://www.coingecko.com/en/coins/ethena",
+  "data": {
+   "h1": -1.6918,
+   "h24": 25.57863,
+   "price": 0.111054,
+   "mcap_rank": 48
+  },
+  "found": "2026-12-09T00:17:04Z"
  }
 ]
