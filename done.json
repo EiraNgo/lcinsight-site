@@ -364,5 +364,8 @@
  "trend:ethena:20261208",
  "reg:https://www.sec.gov/newsroom/press-releases/2026-126-sec-proposes-amendments-broker-dealer-financial-responsibility-requirements-crypto-assets",
  "price:ethena:20261209:down",
- "trend:starknet:20261209"
+ "trend:starknet:20261209",
+ "trend:ethena:20261209",
+ "trend:zetachain:20261209",
+ "trend:openeden:20261209"
 ]
