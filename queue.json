@@ -308,5 +308,15 @@
    "ch24": 105.58610908739215
   },
   "found": "2026-12-09T11:24:09Z"
+ },
+ {
+  "id": "trend:iotex:20261209",
+  "kind": "trending",
+  "hint": "IoTeX (IOTX) trending #2 on CoinGecko, +139.4% 24h",
+  "source": "https://www.coingecko.com/en/coins/iotex",
+  "data": {
+   "ch24": 139.40258578895865
+  },
+  "found": "2026-12-09T12:08:41Z"
  }
 ]
