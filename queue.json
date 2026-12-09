@@ -288,5 +288,15 @@
    "ch24": 15.264826059169645
   },
   "found": "2026-12-09T10:39:34Z"
+ },
+ {
+  "id": "trend:zetachain:20261209",
+  "kind": "trending",
+  "hint": "ZetaChain (ZETA) trending #2 on CoinGecko, -52.2% 24h",
+  "source": "https://www.coingecko.com/en/coins/zetachain",
+  "data": {
+   "ch24": -52.21813045059326
+  },
+  "found": "2026-12-09T11:01:53Z"
  }
 ]
