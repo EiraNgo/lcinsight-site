@@ -34,14 +34,6 @@
 "_warm:US SEC EDGAR 19b-4": "2026-11-07T03:34:50Z",
 "_warm:US SEC EDGAR 424B": "2026-11-07T03:34:50Z",
 "_warm:US OCC": "2026-11-13T00:51:14Z",
-"trend:non-playable-shiba:20261125": "2026-11-25T15:14:15Z",
-"trend:pepe-intelligence:20261125": "2026-11-25T15:14:15Z",
-"reg:https://www.justice.gov/opa/pr/colombian-national-indicted-scheme-defraud-victims-ransomware-attacks": "2026-11-25T15:14:35Z",
-"reg:https://www.sec.gov/Archives/edgar/data/2033807/000207184426001935/0002071844-26-001935-index.htm": "2026-11-25T15:15:41Z",
-"reg:https://www.sec.gov/newsroom/press-releases/2026-118-sec-investor-advisory-committee-host-dec-3-virtual-meeting": "2026-11-25T15:25:44Z",
-"trend:variational-x:20261125": "2026-11-25T17:43:38Z",
-"reg:https://www.sec.gov/Archives/edgar/data/2166611/000119312526477751/0001193125-26-477751-index.htm": "2026-11-25T18:53:30Z",
-"price:pieverse:20261125:up": "2026-11-25T19:37:56Z",
 "price:pieverse:20261126:up": "2026-11-26T02:35:56Z",
 "trend:venice-token:20261126": "2026-11-26T02:35:56Z",
 "trend:pieverse:20261126": "2026-11-26T02:35:56Z",
@@ -210,5 +202,7 @@
 "trend:ethena:20261209": "2026-12-09T10:39:34Z",
 "trend:zetachain:20261209": "2026-12-09T11:01:53Z",
 "trend:openeden:20261209": "2026-12-09T11:24:09Z",
-"trend:iotex:20261209": "2026-12-09T12:08:41Z"
+"trend:iotex:20261209": "2026-12-09T12:08:41Z",
+"trend:lil-shrub:20261210": "2026-12-10T00:30:57Z",
+"trend:pons:20261210": "2026-12-10T00:30:57Z"
 }

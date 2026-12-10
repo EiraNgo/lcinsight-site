@@ -1,58 +1,5 @@
 [
  {
-  "id": "price:rain:20261206:up",
-  "kind": "price",
-  "hint": "Rain (RAIN) +54.8% in 1h, +139.1% in 24h, now $0.00315213",
-  "source": "https://www.coingecko.com/en/coins/rain",
-  "data": {
-   "h1": 54.836,
-   "h24": 139.08799,
-   "price": 0.00315213,
-   "mcap_rank": 38
-  },
-  "found": "2026-12-06T14:08:04Z"
- },
- {
-  "id": "price:pepe:20261206:up",
-  "kind": "price",
-  "hint": "Pepe (PEPE) +1.4% in 1h, +25.9% in 24h, now $3.54e-06",
-  "source": "https://www.coingecko.com/en/coins/pepe",
-  "data": {
-   "h1": 1.4184,
-   "h24": 25.85716,
-   "price": 3.54e-06,
-   "mcap_rank": 49
-  },
-  "found": "2026-12-06T15:13:53Z"
- },
- {
-  "id": "hack:Dory:1796515200",
-  "kind": "hack",
-  "hint": "Dory hacked/exploited, ~$2.3M (Protocol Logic)",
-  "source": "https://defillama.com/hacks",
-  "data": {
-   "amount": 2314164,
-   "chain": [
-    "Arbitrum"
-   ],
-   "technique": "Unknown"
-  },
-  "found": "2026-12-06T22:13:14Z"
- },
- {
-  "id": "price:rain:20261207:down",
-  "kind": "price",
-  "hint": "Rain (RAIN) -5.1% in 1h, +70.9% in 24h, now $0.00246142",
-  "source": "https://www.coingecko.com/en/coins/rain",
-  "data": {
-   "h1": -5.1311,
-   "h24": 70.91588,
-   "price": 0.00246142,
-   "mcap_rank": 43
-  },
-  "found": "2026-12-07T00:03:57Z"
- },
- {
   "id": "trend:starknet:20261207",
   "kind": "trending",
   "hint": "Starknet (STRK) trending #2 on CoinGecko, -18.1% 24h",
@@ -318,5 +265,25 @@
    "ch24": 139.40258578895865
   },
   "found": "2026-12-09T12:08:41Z"
+ },
+ {
+  "id": "trend:lil-shrub:20261210",
+  "kind": "trending",
+  "hint": "Lil' Shrub (SHRUB) trending #1 on CoinGecko, +37.6% 24h",
+  "source": "https://www.coingecko.com/en/coins/lil-shrub",
+  "data": {
+   "ch24": 37.63783648399933
+  },
+  "found": "2026-12-10T00:30:57Z"
+ },
+ {
+  "id": "trend:pons:20261210",
+  "kind": "trending",
+  "hint": "Pons (PONS) trending #3 on CoinGecko, +33.0% 24h",
+  "source": "https://www.coingecko.com/en/coins/pons",
+  "data": {
+   "ch24": 33.01827164849031
+  },
+  "found": "2026-12-10T00:30:57Z"
  }
 ]
