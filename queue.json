@@ -259,5 +259,18 @@
    "source": "US FDIC"
   },
   "found": "2026-12-10T20:33:02Z"
+ },
+ {
+  "id": "price:bitway:20261210:up",
+  "kind": "price",
+  "hint": "Bitway (BTW) +0.1% in 1h, +30.5% in 24h, now $2.67",
+  "source": "https://www.coingecko.com/en/coins/bitway",
+  "data": {
+   "h1": 0.0824,
+   "h24": 30.53801,
+   "price": 2.67,
+   "mcap_rank": 41
+  },
+  "found": "2026-12-10T22:34:45Z"
  }
 ]
