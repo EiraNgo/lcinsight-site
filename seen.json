@@ -34,10 +34,6 @@
 "_warm:US SEC EDGAR 19b-4": "2026-11-07T03:34:50Z",
 "_warm:US SEC EDGAR 424B": "2026-11-07T03:34:50Z",
 "_warm:US OCC": "2026-11-13T00:51:14Z",
-"price:pieverse:20261126:up": "2026-11-26T02:35:56Z",
-"trend:venice-token:20261126": "2026-11-26T02:35:56Z",
-"trend:pieverse:20261126": "2026-11-26T02:35:56Z",
-"price:bitway:20261126:up": "2026-11-26T05:05:07Z",
 "trend:pepe-wojak:20261126": "2026-11-26T14:38:54Z",
 "trend:zylo-ecosystem:20261126": "2026-11-26T14:38:54Z",
 "trend:non-playable-shiba:20261126": "2026-11-26T15:36:28Z",
@@ -205,5 +201,6 @@
 "trend:iotex:20261209": "2026-12-09T12:08:41Z",
 "trend:lil-shrub:20261210": "2026-12-10T00:30:57Z",
 "trend:pons:20261210": "2026-12-10T00:30:57Z",
-"reg:https://www.sec.gov/newsroom/press-releases/2026-118-sec-investor-advisory-committee-host-dec-3-virtual-meeting": "2026-12-10T00:42:09Z"
+"reg:https://www.sec.gov/newsroom/press-releases/2026-118-sec-investor-advisory-committee-host-dec-3-virtual-meeting": "2026-12-10T00:42:09Z",
+"trend:iotex:20261210": "2026-12-10T05:55:01Z"
 }
