@@ -1,51 +1,5 @@
 [
  {
-  "id": "trend:aztec:20261207",
-  "kind": "trending",
-  "hint": "Aztec (AZTEC) trending #3 on CoinGecko, +55.3% 24h",
-  "source": "https://www.coingecko.com/en/coins/aztec",
-  "data": {
-   "ch24": 55.33020467296325
-  },
-  "found": "2026-12-07T07:20:41Z"
- },
- {
-  "id": "price:bitway:20261207:down",
-  "kind": "price",
-  "hint": "Bitway (BTW) -1.9% in 1h, -25.3% in 24h, now $2.23",
-  "source": "https://www.coingecko.com/en/coins/bitway",
-  "data": {
-   "h1": -1.9342,
-   "h24": -25.26403,
-   "price": 2.23,
-   "mcap_rank": 47
-  },
-  "found": "2026-12-07T08:16:51Z"
- },
- {
-  "id": "reg:https://www.fca.org.uk/news/press-releases/fca-bank-england-transform-uk-wholesale-markets-tokenisation",
-  "kind": "regulator",
-  "hint": "UK FCA: FCA and Bank of England set out path to transform UK wholesale markets through tokenisation \nUK financial markets could take full advantage of tokenisation under a joint roadmap of 18 initiatives set ",
-  "source": "https://www.fca.org.uk/news/press-releases/fca-bank-england-transform-uk-wholesale-markets-tokenisation",
-  "data": {
-   "source": "UK FCA"
-  },
-  "found": "2026-12-07T08:39:30Z"
- },
- {
-  "id": "price:pieverse:20261207:up",
-  "kind": "price",
-  "hint": "Pieverse (PIEVERSE) +4.6% in 1h, +25.2% in 24h, now $3.9",
-  "source": "https://www.coingecko.com/en/coins/pieverse",
-  "data": {
-   "h1": 4.6233,
-   "h24": 25.17887,
-   "price": 3.9,
-   "mcap_rank": 62
-  },
-  "found": "2026-12-07T10:08:14Z"
- },
- {
   "id": "price:memecore:20261207:down",
   "kind": "price",
   "hint": "MemeCore (M) -0.5% in 1h, +26.1% in 24h, now $0.649665",
@@ -272,5 +226,38 @@
    "ch24": 135.96054237649616
   },
   "found": "2026-12-10T05:55:01Z"
+ },
+ {
+  "id": "price:rain:20261210:down",
+  "kind": "price",
+  "hint": "Rain (RAIN) -1.0% in 1h, +27.1% in 24h, now $0.00205859",
+  "source": "https://www.coingecko.com/en/coins/rain",
+  "data": {
+   "h1": -0.988,
+   "h24": 27.09742,
+   "price": 0.00205859,
+   "mcap_rank": 51
+  },
+  "found": "2026-12-10T20:32:50Z"
+ },
+ {
+  "id": "trend:cat-wif-sword-3:20261210",
+  "kind": "trending",
+  "hint": "cat wif sword (SWORDCAT) trending #2 on CoinGecko, +204.6% 24h",
+  "source": "https://www.coingecko.com/en/coins/cat-wif-sword-3",
+  "data": {
+   "ch24": 204.5912151110209
+  },
+  "found": "2026-12-10T20:32:50Z"
+ },
+ {
+  "id": "reg:https://www.fdic.gov/news/press-releases/2026/fdic-board-approves-final-rule-implementing-genius-act",
+  "kind": "regulator",
+  "hint": "US FDIC: Final Rule: Approval Requirements for Issuance of Payment Stablecoins by S\u2026",
+  "source": "https://www.fdic.gov/news/press-releases/2026/fdic-board-approves-final-rule-implementing-genius-act",
+  "data": {
+   "source": "US FDIC"
+  },
+  "found": "2026-12-10T20:33:02Z"
  }
 ]
