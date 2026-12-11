@@ -1,41 +1,5 @@
 [
  {
-  "id": "hack:MSTFinance:1796601600",
-  "kind": "hack",
-  "hint": "MSTFinance hacked/exploited, ~$2.6M (Protocol Logic)",
-  "source": "https://defillama.com/hacks",
-  "data": {
-   "amount": 2600000,
-   "chain": null,
-   "technique": "Swap Logic Flaw"
-  },
-  "found": "2026-12-08T02:28:19Z"
- },
- {
-  "id": "hack:Hegic:1796515200",
-  "kind": "hack",
-  "hint": "Hegic hacked/exploited, ~$1.9M (Key Compromise)",
-  "source": "https://defillama.com/hacks",
-  "data": {
-   "amount": 1880000,
-   "chain": [
-    "Arbitrum"
-   ],
-   "technique": "Private Key Compromised"
-  },
-  "found": "2026-12-08T02:28:19Z"
- },
- {
-  "id": "trend:starknet:20261208",
-  "kind": "trending",
-  "hint": "Starknet (STRK) trending #3 on CoinGecko, +16.4% 24h",
-  "source": "https://www.coingecko.com/en/coins/starknet",
-  "data": {
-   "ch24": 16.371798808762406
-  },
-  "found": "2026-12-08T03:13:06Z"
- },
- {
   "id": "trend:ethena:20261208",
   "kind": "trending",
   "hint": "Ethena (ENA) trending #3 on CoinGecko, +23.1% 24h",
@@ -246,5 +210,15 @@
    "ch24": -24.381053782210856
   },
   "found": "2026-12-11T01:10:25Z"
+ },
+ {
+  "id": "trend:apro:20261211",
+  "kind": "trending",
+  "hint": "Apro (AT) trending #3 on CoinGecko, +225.7% 24h",
+  "source": "https://www.coingecko.com/en/coins/apro",
+  "data": {
+   "ch24": 225.6848076450503
+  },
+  "found": "2026-12-11T13:08:27Z"
  }
 ]

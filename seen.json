@@ -34,9 +34,6 @@
 "_warm:US SEC EDGAR 19b-4": "2026-11-07T03:34:50Z",
 "_warm:US SEC EDGAR 424B": "2026-11-07T03:34:50Z",
 "_warm:US OCC": "2026-11-13T00:51:14Z",
-"trend:kinetiq:20261127": "2026-11-27T06:20:31Z",
-"trend:akedo:20261127": "2026-11-27T07:06:16Z",
-"trend:pons:20261127": "2026-11-27T08:15:30Z",
 "trend:portal-2:20261127": "2026-11-27T19:18:35Z",
 "trend:portal-2:20261128": "2026-11-28T02:26:36Z",
 "reg:https://www.occ.gov/topics/charters-and-licensing/digital-assets-licensing-applications/index-digital-assets-licensing-applications.html": "2026-11-28T03:01:32Z",
@@ -204,5 +201,6 @@
 "price:bitway:20261210:up": "2026-12-10T22:34:45Z",
 "price:bitway:20261211:up": "2026-12-11T00:03:47Z",
 "trend:saturn:20261211": "2026-12-11T00:47:56Z",
-"trend:pons:20261211": "2026-12-11T01:10:25Z"
+"trend:pons:20261211": "2026-12-11T01:10:25Z",
+"trend:apro:20261211": "2026-12-11T13:08:27Z"
 }
