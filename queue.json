@@ -246,5 +246,15 @@
    "mcap_rank": 53
   },
   "found": "2026-12-11T14:26:49Z"
+ },
+ {
+  "id": "trend:bitway:20261211",
+  "kind": "trending",
+  "hint": "Bitway (BTW) trending #3 on CoinGecko, +65.0% 24h",
+  "source": "https://www.coingecko.com/en/coins/bitway",
+  "data": {
+   "ch24": 65.01751183255799
+  },
+  "found": "2026-12-11T15:57:20Z"
  }
 ]
