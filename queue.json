@@ -233,5 +233,18 @@
    "mcap_rank": 27
   },
   "found": "2026-12-11T14:04:33Z"
+ },
+ {
+  "id": "price:rain:20261211:down",
+  "kind": "price",
+  "hint": "Rain (RAIN) -0.4% in 1h, -31.7% in 24h, now $0.00190633",
+  "source": "https://www.coingecko.com/en/coins/rain",
+  "data": {
+   "h1": -0.4276,
+   "h24": -31.65949,
+   "price": 0.00190633,
+   "mcap_rank": 53
+  },
+  "found": "2026-12-11T14:26:49Z"
  }
 ]
