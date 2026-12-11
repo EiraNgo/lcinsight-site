@@ -1,18 +1,5 @@
 [
  {
-  "id": "price:memecore:20261208:up",
-  "kind": "price",
-  "hint": "MemeCore (M) +0.5% in 1h, +29.2% in 24h, now $0.649514",
-  "source": "https://www.coingecko.com/en/coins/memecore",
-  "data": {
-   "h1": 0.4583,
-   "h24": 29.23691,
-   "price": 0.649514,
-   "mcap_rank": 49
-  },
-  "found": "2026-12-08T01:10:20Z"
- },
- {
   "id": "hack:MSTFinance:1796601600",
   "kind": "hack",
   "hint": "MSTFinance hacked/exploited, ~$2.6M (Protocol Logic)",
@@ -249,5 +236,15 @@
    "ch24": -24.1271305290747
   },
   "found": "2026-12-11T00:47:56Z"
+ },
+ {
+  "id": "trend:pons:20261211",
+  "kind": "trending",
+  "hint": "Pons (PONS) trending #2 on CoinGecko, -24.4% 24h",
+  "source": "https://www.coingecko.com/en/coins/pons",
+  "data": {
+   "ch24": -24.381053782210856
+  },
+  "found": "2026-12-11T01:10:25Z"
  }
 ]
