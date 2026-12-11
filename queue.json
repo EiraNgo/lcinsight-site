@@ -1,41 +1,5 @@
 [
  {
-  "id": "price:memecore:20261207:down",
-  "kind": "price",
-  "hint": "MemeCore (M) -0.5% in 1h, +26.1% in 24h, now $0.649665",
-  "source": "https://www.coingecko.com/en/coins/memecore",
-  "data": {
-   "h1": -0.4761,
-   "h24": 26.05634,
-   "price": 0.649665,
-   "mcap_rank": 49
-  },
-  "found": "2026-12-07T23:30:23Z"
- },
- {
-  "id": "trend:zetachain:20261207",
-  "kind": "trending",
-  "hint": "ZetaChain (ZETA) trending #2 on CoinGecko, +31.9% 24h",
-  "source": "https://www.coingecko.com/en/coins/zetachain",
-  "data": {
-   "ch24": 31.94516316779501
-  },
-  "found": "2026-12-07T23:30:23Z"
- },
- {
-  "id": "price:memecore:20261208:down",
-  "kind": "price",
-  "hint": "MemeCore (M) -0.4% in 1h, +26.6% in 24h, now $0.645285",
-  "source": "https://www.coingecko.com/en/coins/memecore",
-  "data": {
-   "h1": -0.4052,
-   "h24": 26.55627,
-   "price": 0.645285,
-   "mcap_rank": 49
-  },
-  "found": "2026-12-08T00:03:48Z"
- },
- {
   "id": "trend:zetachain:20261208",
   "kind": "trending",
   "hint": "ZetaChain (ZETA) trending #3 on CoinGecko, +31.8% 24h",
@@ -272,5 +236,18 @@
    "mcap_rank": 41
   },
   "found": "2026-12-10T22:34:45Z"
+ },
+ {
+  "id": "price:bitway:20261211:up",
+  "kind": "price",
+  "hint": "Bitway (BTW) +3.4% in 1h, +36.7% in 24h, now $2.78",
+  "source": "https://www.coingecko.com/en/coins/bitway",
+  "data": {
+   "h1": 3.3527,
+   "h24": 36.68754,
+   "price": 2.78,
+   "mcap_rank": 40
+  },
+  "found": "2026-12-11T00:03:47Z"
  }
 ]
