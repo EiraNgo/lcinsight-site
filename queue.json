@@ -1,15 +1,5 @@
 [
  {
-  "id": "trend:zetachain:20261208",
-  "kind": "trending",
-  "hint": "ZetaChain (ZETA) trending #3 on CoinGecko, +31.8% 24h",
-  "source": "https://www.coingecko.com/en/coins/zetachain",
-  "data": {
-   "ch24": 31.809559166097795
-  },
-  "found": "2026-12-08T00:25:54Z"
- },
- {
   "id": "price:memecore:20261208:up",
   "kind": "price",
   "hint": "MemeCore (M) +0.5% in 1h, +29.2% in 24h, now $0.649514",
@@ -249,5 +239,15 @@
    "mcap_rank": 40
   },
   "found": "2026-12-11T00:03:47Z"
+ },
+ {
+  "id": "trend:saturn:20261211",
+  "kind": "trending",
+  "hint": "Saturn (STRN) trending #3 on CoinGecko, -24.1% 24h",
+  "source": "https://www.coingecko.com/en/coins/saturn",
+  "data": {
+   "ch24": -24.1271305290747
+  },
+  "found": "2026-12-11T00:47:56Z"
  }
 ]
