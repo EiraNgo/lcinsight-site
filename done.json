@@ -379,5 +379,7 @@
  "price:bitway:20261211:up",
  "trend:saturn:20261211",
  "trend:pons:20261211",
- "trend:apro:20261211"
+ "trend:apro:20261211",
+ "price:bitway:20261211:down",
+ "price:rain:20261211:down"
 ]
