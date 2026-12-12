@@ -1,15 +1,5 @@
 [
  {
-  "id": "trend:starknet:20261209",
-  "kind": "trending",
-  "hint": "Starknet (STRK) trending #2 on CoinGecko, -17.1% 24h",
-  "source": "https://www.coingecko.com/en/coins/starknet",
-  "data": {
-   "ch24": -17.14279956946607
-  },
-  "found": "2026-12-09T08:59:22Z"
- },
- {
   "id": "trend:ethena:20261209",
   "kind": "trending",
   "hint": "Ethena (ENA) trending #2 on CoinGecko, +15.3% 24h",
@@ -233,5 +223,15 @@
    "ch24": 25.88539901897327
   },
   "found": "2026-12-12T07:22:48Z"
+ },
+ {
+  "id": "trend:predict-fun:20261212",
+  "kind": "trending",
+  "hint": "Predict.fun (PREDICT) trending #2 on CoinGecko, +25.8% 24h",
+  "source": "https://www.coingecko.com/en/coins/predict-fun",
+  "data": {
+   "ch24": 25.847084750876746
+  },
+  "found": "2026-12-12T09:56:30Z"
  }
 ]
