@@ -1,48 +1,5 @@
 [
  {
-  "id": "trend:ethena:20261208",
-  "kind": "trending",
-  "hint": "Ethena (ENA) trending #3 on CoinGecko, +23.1% 24h",
-  "source": "https://www.coingecko.com/en/coins/ethena",
-  "data": {
-   "ch24": 23.09783692684433
-  },
-  "found": "2026-12-08T21:40:59Z"
- },
- {
-  "id": "reg:https://www.sec.gov/newsroom/press-releases/2026-126-sec-proposes-amendments-broker-dealer-financial-responsibility-requirements-crypto-assets",
-  "kind": "regulator",
-  "hint": "US SEC: SEC Proposes Amendments to Broker-Dealer Financial Responsibility Requirements for Crypto Assets\n The Securities and Exchange Commission today proposed amendments to existing rules, as well as a new r",
-  "source": "https://www.sec.gov/newsroom/press-releases/2026-126-sec-proposes-amendments-broker-dealer-financial-responsibility-requirements-crypto-assets",
-  "data": {
-   "source": "US SEC"
-  },
-  "found": "2026-12-08T21:40:59Z"
- },
- {
-  "id": "reg:https://www.cftc.gov/PressRoom/PressReleases/9331-26",
-  "kind": "regulator",
-  "hint": "US CFTC: CFTC Staff Issues Advisory Concerning the Use of Crypto Assets to Satisfy Financial Resources Requirements",
-  "source": "https://www.cftc.gov/PressRoom/PressReleases/9331-26",
-  "data": {
-   "source": "US CFTC"
-  },
-  "found": "2026-12-08T21:52:03Z"
- },
- {
-  "id": "price:ethena:20261209:down",
-  "kind": "price",
-  "hint": "Ethena (ENA) -1.7% in 1h, +25.6% in 24h, now $0.111054",
-  "source": "https://www.coingecko.com/en/coins/ethena",
-  "data": {
-   "h1": -1.6918,
-   "h24": 25.57863,
-   "price": 0.111054,
-   "mcap_rank": 48
-  },
-  "found": "2026-12-09T00:17:04Z"
- },
- {
   "id": "trend:starknet:20261209",
   "kind": "trending",
   "hint": "Starknet (STRK) trending #2 on CoinGecko, -17.1% 24h",
@@ -266,5 +223,15 @@
    "ch24": 75.6199331978306
   },
   "found": "2026-12-11T16:08:29Z"
+ },
+ {
+  "id": "trend:evaa-protocol:20261212",
+  "kind": "trending",
+  "hint": "EVAA Protocol (EVAA) trending #3 on CoinGecko, +25.9% 24h",
+  "source": "https://www.coingecko.com/en/coins/evaa-protocol",
+  "data": {
+   "ch24": 25.88539901897327
+  },
+  "found": "2026-12-12T07:22:48Z"
  }
 ]
