@@ -1,38 +1,5 @@
 [
  {
-  "id": "price:rain:20261210:down",
-  "kind": "price",
-  "hint": "Rain (RAIN) -1.0% in 1h, +27.1% in 24h, now $0.00205859",
-  "source": "https://www.coingecko.com/en/coins/rain",
-  "data": {
-   "h1": -0.988,
-   "h24": 27.09742,
-   "price": 0.00205859,
-   "mcap_rank": 51
-  },
-  "found": "2026-12-10T20:32:50Z"
- },
- {
-  "id": "trend:cat-wif-sword-3:20261210",
-  "kind": "trending",
-  "hint": "cat wif sword (SWORDCAT) trending #2 on CoinGecko, +204.6% 24h",
-  "source": "https://www.coingecko.com/en/coins/cat-wif-sword-3",
-  "data": {
-   "ch24": 204.5912151110209
-  },
-  "found": "2026-12-10T20:32:50Z"
- },
- {
-  "id": "reg:https://www.fdic.gov/news/press-releases/2026/fdic-board-approves-final-rule-implementing-genius-act",
-  "kind": "regulator",
-  "hint": "US FDIC: Final Rule: Approval Requirements for Issuance of Payment Stablecoins by S\u2026",
-  "source": "https://www.fdic.gov/news/press-releases/2026/fdic-board-approves-final-rule-implementing-genius-act",
-  "data": {
-   "source": "US FDIC"
-  },
-  "found": "2026-12-10T20:33:02Z"
- },
- {
   "id": "price:bitway:20261210:up",
   "kind": "price",
   "hint": "Bitway (BTW) +0.1% in 1h, +30.5% in 24h, now $2.67",
@@ -210,5 +177,15 @@
    "ch24": -16.16456121985336
   },
   "found": "2026-12-13T19:41:15Z"
+ },
+ {
+  "id": "trend:pi-network:20261213",
+  "kind": "trending",
+  "hint": "Pi Network (PI) trending #3 on CoinGecko, +17.7% 24h",
+  "source": "https://www.coingecko.com/en/coins/pi-network",
+  "data": {
+   "ch24": 17.660787083698978
+  },
+  "found": "2026-12-13T20:36:53Z"
  }
 ]
