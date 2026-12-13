@@ -200,5 +200,15 @@
    "ch24": 18.510478732722245
   },
   "found": "2026-12-13T01:55:52Z"
+ },
+ {
+  "id": "trend:bitway:20261213",
+  "kind": "trending",
+  "hint": "Bitway (BTW) trending #2 on CoinGecko, +18.4% 24h",
+  "source": "https://www.coingecko.com/en/coins/bitway",
+  "data": {
+   "ch24": 18.423202790679085
+  },
+  "found": "2026-12-13T04:53:09Z"
  }
 ]
