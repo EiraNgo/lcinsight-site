@@ -1,5 +1,66 @@
 [
 {
+"slug": "hylo-exploit-on-solana-5-19m-hyusd-fell-to-65-cents",
+"url": "https://lcinsight.net/news/hylo-exploit-on-solana-takes-about-5-19-million-and-hyusd-falls-as-low.html",
+"title": "Hylo exploit on Solana takes about $5.19 million, and hyUSD falls as low as 65 cents",
+"dek": "An attacker pushed up a staking token's exchange rate, then sold into Hylo at the inflated price in about 12 seconds, DefiLlama's hack database says. CoinGecko shows hyUSD's supply shrank by about 9 million tokens the same evening.",
+"category": "Security",
+"guide": false,
+"hot": true,
+"published": "2026-12-13T07:05:00-05:00",
+"image": "https://lcinsight.net/og/hylo-exploit-on-solana-5-19m-hyusd-fell-to-65-cents.jpg",
+"hashtags": [
+"#Hacks",
+"#Solana",
+"#DeFi",
+"#Stablecoins",
+"#OracleManipulation"
+],
+"x_thread": [
+"🚨 Hylo exploit on Solana takes about $5.19 million, and hyUSD falls as low as 65 cents\n\nAn attacker pushed up a staking token's exchange rate, then sold into Hylo at the inflated price in about 12 seconds, DefiLlama's hack database says.",
+"DefiLlama's hack database lists a December 11, 2026, exploit of Hylo on Solana with about $5.19 million taken, classed as oracle manipulation (spot price manipulation).",
+"hyUSD, Hylo's dollar stablecoin, fell from $0.999 at 6 p.m. ET on December 11 to $0.8415 an hour later and hit a low of $0.6488 on December 12, CoinGecko shows. It was $0.8916 at 6:42 a.m. ET on December 13.",
+"hyUSD's supply on CoinGecko fell from about 15.47 million to 6.41 million that evening, and Hylo's locked value on DefiLlama fell from $35.2 million on December 10 to $22.2 million.",
+"Full story, with every source 👇\nhttps://lcinsight.net/news/hylo-exploit-on-solana-takes-about-5-19-million-and-hyusd-falls-as-low.html\n#Hacks #Solana"
+]
+},
+{
+"slug": "btcb-sharks-bought-7-98m-one-trade-was-7-21m",
+"url": "https://lcinsight.net/news/2-shark-wallets-bought-7-98-million-of-btcb-in-a-day-one-trade-was-7.html",
+"title": "2 shark wallets bought $7.98 million of BTCB in a day. One trade was $7.21 million",
+"dek": "DeepSea's 24-hour table through 6:34 a.m. ET on December 13 shows heavy buying of Binance-Peg bitcoin on BNB Chain. Its wallet list points to a single $7.21 million trade behind most of it. Whether that was a swap or a transfer could not be checked.",
+"category": "Markets",
+"guide": false,
+"hot": false,
+"published": "2026-12-13T07:00:00-05:00",
+"image": "https://lcinsight.net/og/btcb-sharks-bought-7-98m-one-trade-was-7-21m.jpg",
+"hashtags": [
+"#DeepSea",
+"#Desea",
+"#BTCB",
+"#Bitcoin",
+"#BNBChain"
+]
+},
+{
+"slug": "goldman-sachs-withdraws-bitcoin-premium-income-etf-filing",
+"url": "https://lcinsight.net/news/goldman-sachs-drops-bitcoin-income-etf-plan-after-7-delays-8-days.html",
+"title": "Goldman Sachs drops bitcoin income ETF plan after 7 delays, 8 days after buying NEOS",
+"dek": "Goldman Sachs asked the SEC to withdraw its Bitcoin Premium Income ETF filing on December 10. It came eight days after Goldman closed its purchase of NEOS Investments, which already runs a Bitcoin income fund.",
+"category": "ETFs",
+"guide": false,
+"hot": false,
+"published": "2026-12-13T06:43:00-05:00",
+"image": "https://lcinsight.net/og/goldman-sachs-withdraws-bitcoin-premium-income-etf-filing.jpg",
+"hashtags": [
+"#ETF",
+"#Bitcoin",
+"#GoldmanSachs",
+"#SEC",
+"#BitcoinETFs"
+]
+},
+{
 "slug": "fdic-genius-act-final-rule-1-to-1-reserves-2-day-redemption",
 "url": "https://lcinsight.net/news/fdic-finalizes-genius-act-rule-1-1-reserves-2-day-redemption-starts.html",
 "title": "FDIC finalizes GENIUS Act rule: 1:1 reserves, 2-day redemption, starts January 18, 2027",
@@ -4599,79 +4660,6 @@
 "Staff would not object to a minimum 20% haircut on bitcoin and ether and a 2% haircut on payment stablecoins, so $100 of bitcoin counts as $80 at most.",
 "Crypto cannot count toward the liquid part of the cushion: three months of costs for swap platforms and six months for exchanges and clearinghouses must still sit in cash or highly liquid assets.",
 "Full story, with every source 👇\nhttps://lcinsight.net/news/cftc-staff-exchanges-and-clearinghouses-can-count-bitcoin-at-80.html\n#CFTC #Bitcoin"
-]
-},
-{
-"slug": "bitwise-avalanche-etf-bava-prospectus-0-34-percent-fee-staking",
-"url": "https://lcinsight.net/news/bitwises-avalanche-etf-bava-files-its-prospectus-0-34-percent-fee-12.html",
-"title": "Bitwise's Avalanche ETF (BAVA) files its prospectus: 0.34% fee, 12% staking cut",
-"dek": "The SEC filing for the Bitwise Avalanche ETF names NYSE Arca, Coinbase as AVAX custodian and a plan to stake some or all of the fund's AVAX.",
-"category": "Markets",
-"guide": false,
-"hot": true,
-"published": "2026-11-24T01:20:00-05:00",
-"image": "https://lcinsight.net/og/bitwise-avalanche-etf-bava-prospectus-0-34-percent-fee-staking.jpg",
-"hashtags": [
-"#ETF",
-"#Avalanche",
-"#AVAX",
-"#Bitwise",
-"#Staking"
-],
-"x_thread": [
-"🏦 Bitwise's Avalanche ETF (BAVA) files its prospectus: 0.34% fee, 12% staking cut\n\nThe SEC filing for the Bitwise Avalanche ETF names NYSE Arca, Coinbase as AVAX custodian and a plan to stake some or all of the fund's AVAX.",
-"Bitwise filed a 424B3 prospectus for the Bitwise Avalanche ETF on November 23, 2026. Ticker: BAVA, listed on NYSE Arca.",
-"The sponsor fee is a unitary 0.34% a year of the fund's AVAX holdings.",
-"The fund plans to stake some or all of its AVAX. Staking expenses are 12% of rewards, so the trust keeps about 88%.",
-"Full story, with every source 👇\nhttps://lcinsight.net/news/bitwises-avalanche-etf-bava-files-its-prospectus-0-34-percent-fee-12.html\n#ETF #Avalanche"
-]
-},
-{
-"slug": "rumor-vs-record-3-47-billion-etf-outflow-55100-bitcoin-claims",
-"url": "https://lcinsight.net/news/rumor-vs-record-4-of-6-crash-claims-hold-up-led-by-bitcoin-etfs-3-46.html",
-"title": "Rumor vs record: 4 of 6 crash claims hold up, led by bitcoin ETFs' $3.46 billion November outflow",
-"dek": "A list of crash-week numbers spread widely over the weekend. We checked six lines against CoinMarketCap and CoinGecko: four are true, while the IBIT record and the 60-day Coinbase premium could not be checked.",
-"category": "Markets",
-"guide": false,
-"hot": true,
-"published": "2026-11-24T01:01:00-05:00",
-"image": "https://lcinsight.net/og/rumor-vs-record-3-47-billion-etf-outflow-55100-bitcoin-claims.jpg",
-"hashtags": [
-"#RumorCheck",
-"#Bitcoin",
-"#ETF",
-"#Ethereum",
-"#Data"
-],
-"x_thread": [
-"🎁 Rumor vs record: 4 of 6 crash claims hold up, led by bitcoin ETFs' $3.46 billion November outflow\n\nA list of crash-week numbers spread widely over the weekend. We checked six lines against CoinMarketCap and CoinGecko: four are true, while the IBIT record and the…",
-"U.S. spot bitcoin ETFs lost $3.46 billion from November 2 to 20 in CoinMarketCap's data, matching the viral $3.47 billion. With Monday's $569.7 million in CoinMarketCap's final data, the month is at minus $4.03 billion.",
-"Bitcoin's weekend low was $55,149.57 on Saturday, November 21, 56.3% below its $126,080 record. Ether dipped to $1,538.60 the same day.",
-"Two claims cannot be checked on our sources: a record $541 million IBIT outflow and 60 straight days of a negative Coinbase premium.",
-"Full story, with every source 👇\nhttps://lcinsight.net/news/rumor-vs-record-4-of-6-crash-claims-hold-up-led-by-bitcoin-etfs-3-46.html\n#RumorCheck #Bitcoin"
-]
-},
-{
-"slug": "etf-whale-flows-november-24-bitcoin-etfs-lost-1-37-billion",
-"url": "https://lcinsight.net/news/etf-and-whale-flows-november-24-1-88-billion-left-bitcoin-etfs-in-five.html",
-"title": "ETF & Whale Flows, November 24: $1.88 billion left bitcoin ETFs in five straight days",
-"dek": "U.S. spot bitcoin funds lost $569.7 million on Monday, November 23, their fifth straight outflow day, in final CoinMarketCap data. Ether funds lost $84.9 million. Corrected: an earlier version used a preliminary Monday figure.",
-"category": "ETFs",
-"guide": false,
-"hot": true,
-"published": "2026-11-24T01:00:00-05:00",
-"image": "https://lcinsight.net/og/etf-whale-flows-november-24-bitcoin-etfs-lost-1-37-billion.jpg",
-"hashtags": [
-"#ETFWhaleFlows",
-"#ETF",
-"#Bitcoin",
-"#Ethereum",
-"#Solana"
-],
-"x_thread": [
-"🐋 ETF & Whale Flows, November 24: $1.88 billion left bitcoin ETFs in five straight days\n\nU.S. spot bitcoin funds lost $569.7 million on Monday, November 23, their fifth straight outflow day, in final CoinMarketCap data. Ether funds lost $84.9 million.",
-"Bitcoin traded at $59,795 on CoinGecko at 6:35 a.m. ET on November 24, down 2.6% in 24 hours.",
-"Full story, with every source 👇\nhttps://lcinsight.net/news/etf-and-whale-flows-november-24-1-88-billion-left-bitcoin-etfs-in-five.html\n#ETFWhaleFlows #ETF"
 ]
 }
 ]
