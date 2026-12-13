@@ -190,5 +190,15 @@
    "technique": "Spot Price Manipulation"
   },
   "found": "2026-12-13T01:44:51Z"
+ },
+ {
+  "id": "trend:pons:20261213",
+  "kind": "trending",
+  "hint": "Pons (PONS) trending #2 on CoinGecko, +18.5% 24h",
+  "source": "https://www.coingecko.com/en/coins/pons",
+  "data": {
+   "ch24": 18.510478732722245
+  },
+  "found": "2026-12-13T01:55:52Z"
  }
 ]
