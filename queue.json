@@ -1,15 +1,5 @@
 [
  {
-  "id": "trend:iotex:20261210",
-  "kind": "trending",
-  "hint": "IoTeX (IOTX) trending #3 on CoinGecko, +136.0% 24h",
-  "source": "https://www.coingecko.com/en/coins/iotex",
-  "data": {
-   "ch24": 135.96054237649616
-  },
-  "found": "2026-12-10T05:55:01Z"
- },
- {
   "id": "price:rain:20261210:down",
   "kind": "price",
   "hint": "Rain (RAIN) -1.0% in 1h, +27.1% in 24h, now $0.00205859",
@@ -210,5 +200,15 @@
    "ch24": 18.423202790679085
   },
   "found": "2026-12-13T04:53:09Z"
+ },
+ {
+  "id": "trend:evaa-protocol:20261213",
+  "kind": "trending",
+  "hint": "EVAA Protocol (EVAA) trending #3 on CoinGecko, -16.2% 24h",
+  "source": "https://www.coingecko.com/en/coins/evaa-protocol",
+  "data": {
+   "ch24": -16.16456121985336
+  },
+  "found": "2026-12-13T19:41:15Z"
  }
 ]
