@@ -34,10 +34,6 @@
 "_warm:US SEC EDGAR 19b-4": "2026-11-07T03:34:50Z",
 "_warm:US SEC EDGAR 424B": "2026-11-07T03:34:50Z",
 "_warm:US OCC": "2026-11-13T00:51:14Z",
-"price:bitway:20261128:down": "2026-11-28T14:11:48Z",
-"trend:pumpchan:20261128": "2026-11-28T14:11:48Z",
-"trend:variational-x:20261128": "2026-11-28T14:58:22Z",
-"price:world-liberty-financial:20261128:up": "2026-11-28T19:02:19Z",
 "price:world-liberty-financial:20261129:down": "2026-11-29T04:58:18Z",
 "trend:world-liberty-financial:20261129": "2026-11-29T04:58:18Z",
 "trend:pumpchan:20261129": "2026-11-29T13:56:18Z",
@@ -201,5 +197,7 @@
 "trend:bitway:20261211": "2026-12-11T15:57:20Z",
 "trend:evaa-protocol:20261211": "2026-12-11T16:08:29Z",
 "trend:evaa-protocol:20261212": "2026-12-12T07:22:48Z",
-"trend:predict-fun:20261212": "2026-12-12T09:56:30Z"
+"trend:predict-fun:20261212": "2026-12-12T09:56:30Z",
+"price:pieverse:20261213:up": "2026-12-13T01:44:51Z",
+"hack:Hylo Protocol:1796947200": "2026-12-13T01:44:51Z"
 }
