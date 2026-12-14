@@ -1,5 +1,116 @@
 [
 {
+"slug": "eden-up-268-percent-in-a-week-shark-row-is-binance-shuffling",
+"url": "https://lcinsight.net/news/eden-jumped-265-percent-in-a-week-its-8-5-million-shark-row-is-mostly.html",
+"title": "EDEN jumped 265% in a week. Its $8.5 million 'shark' row is mostly Binance moving coins",
+"dek": "OpenEden's token went from 3.5 cents to 14 cents in seven days. DeepSea's shark table shows $8.5 million of EDEN flows, but the trades we checked on Etherscan were mostly Binance shifting tokens between its own wallets.",
+"category": "Markets",
+"guide": false,
+"hot": true,
+"published": "2026-12-14T07:00:00-05:00",
+"image": "https://lcinsight.net/og/eden-up-268-percent-in-a-week-shark-row-is-binance-shuffling.jpg",
+"hashtags": [
+"#DeepSea",
+"#Desea",
+"#OpenEden",
+"#EDEN",
+"#Binance"
+],
+"x_thread": [
+"🐋 EDEN jumped 265% in a week. Its $8.5 million 'shark' row is mostly Binance moving coins\n\nOpenEden's token went from 3.5 cents to 14 cents in seven days. DeepSea's shark table shows $8.5 million of EDEN flows, but the trades we checked on Etherscan were mostly Binance…",
+"EDEN, OpenEden's token, was $0.1421 on CoinGecko at 6:46 a.m. ET on December 14, 2026: up 40.7% in 24 hours and 265% in 7 days.",
+"DeepSea's 24-hour table lists EDEN on the buying side: 2 shark wallets, $4,865,818 bought and $3,663,150 sold, in 224 trades.",
+"Of five EDEN trades in DeepSea's live feed that we checked on Etherscan, three were Binance 151 sending EDEN to other Binance wallets, one went to a KuCoin deposit address and one came in from an unlabeled address.",
+"Full story, with every source 👇\nhttps://lcinsight.net/news/eden-jumped-265-percent-in-a-week-its-8-5-million-shark-row-is-mostly.html\n#DeepSea #Desea"
+]
+},
+{
+"slug": "reusd-shrank-half-in-a-week-pendle-lost-182m-of-it",
+"url": "https://lcinsight.net/news/182-million-of-res-reusd-left-pendle-in-a-week-as-its-supply-fell-by.html",
+"title": "$182 million of Re's reUSD left Pendle in a week as its supply fell by half",
+"dek": "DefiLlama shows reUSD held in Pendle falling from $247 million to $65 million in seven days, while CoinGecko shows reUSD's price steady. Coins are being taken out, not marked down.",
+"category": "DeFi",
+"guide": false,
+"hot": false,
+"published": "2026-12-14T07:00:00-05:00",
+"image": "https://lcinsight.net/og/reusd-shrank-half-in-a-week-pendle-lost-182m-of-it.jpg",
+"hashtags": [
+"#OnChain",
+"#DeFi",
+"#Pendle",
+"#RWA",
+"#DefiLlama"
+]
+},
+{
+"slug": "sofiusd-supply-jumped-305m-in-an-hour-now-714m",
+"url": "https://lcinsight.net/news/sofiusd-added-305-million-in-one-hour-on-solana-a-76-percent-jump-for.html",
+"title": "SoFiUSD added $305 million in one hour on Solana, a 76% jump for SoFi's bank stablecoin",
+"dek": "CoinGecko and DefiLlama show SoFiUSD jumping from $404 million to $710 million late on December 7, almost all of it on Solana. A week later, the new coins are still there.",
+"category": "Markets",
+"guide": false,
+"hot": false,
+"published": "2026-12-14T07:00:00-05:00",
+"image": "https://lcinsight.net/og/sofiusd-supply-jumped-305m-in-an-hour-now-714m.jpg",
+"hashtags": [
+"#OnChain",
+"#Stablecoins",
+"#SoFi",
+"#Solana",
+"#DefiLlama"
+]
+},
+{
+"slug": "u-stablecoin-8-05m-shark-buy-was-2m-moved-inside-binance",
+"url": "https://lcinsight.net/news/8-05-million-shark-buy-of-stablecoin-u-was-really-2-million-moving.html",
+"title": "$8.05 million 'shark buy' of stablecoin U was really $2 million moving inside Binance",
+"dek": "DeepSea's live feed logged a shark buying, then selling, $8.05 million of the U stablecoin. Etherscan shows 2 million U, worth $2 million, moving from a Binance deposit address to a Binance cold wallet.",
+"category": "Markets",
+"guide": false,
+"hot": true,
+"published": "2026-12-14T07:00:00-05:00",
+"image": "https://lcinsight.net/og/u-stablecoin-8-05m-shark-buy-was-2m-moved-inside-binance.jpg",
+"hashtags": [
+"#DeepSea",
+"#Desea",
+"#UnitedStables",
+"#Stablecoins",
+"#Binance"
+],
+"x_thread": [
+"🐋 $8.05 million 'shark buy' of stablecoin U was really $2 million moving inside Binance\n\nDeepSea's live feed logged a shark buying, then selling, $8.05 million of the U stablecoin. Etherscan shows 2 million U, worth $2 million, moving from a Binance deposit address to…",
+"DeepSea's live feed logged wallet 0x690c...91cc buying 2,000,000 U at 6:30 a.m. ET on December 14, 2026, and selling 2,000,000 U at 6:33 a.m. ET, each valued at $8.05 million.",
+"Etherscan names that wallet Binance 151 and values each transfer at $2 million. The coins came from a Binance deposit address and went to Binance: Cold Wallet 28.",
+"U is a dollar stablecoin from United Stables. CoinGecko had it at $0.9999, with a 24-hour range of $0.9997 to $1.00.",
+"Full story, with every source 👇\nhttps://lcinsight.net/news/8-05-million-shark-buy-of-stablecoin-u-was-really-2-million-moving.html\n#DeepSea #Desea"
+]
+},
+{
+"slug": "wbtc-48m-shark-flow-was-one-binance-hot-wallet",
+"url": "https://lcinsight.net/news/48-million-of-wbtc-shark-trades-in-a-day-came-from-one-binance-wallet.html",
+"title": "$48 million of WBTC 'shark' trades in a day came from one Binance wallet",
+"dek": "DeepSea's 24-hour table shows one shark wallet buying $24.94 million and selling $23.07 million of wrapped bitcoin. Etherscan labels it Binance 151, and the trades we checked were deposits and transfers passing through it.",
+"category": "Markets",
+"guide": false,
+"hot": true,
+"published": "2026-12-14T07:00:00-05:00",
+"image": "https://lcinsight.net/og/wbtc-48m-shark-flow-was-one-binance-hot-wallet.jpg",
+"hashtags": [
+"#DeepSea",
+"#Desea",
+"#WBTC",
+"#Bitcoin",
+"#Binance"
+],
+"x_thread": [
+"🐋 $48 million of WBTC 'shark' trades in a day came from one Binance wallet\n\nDeepSea's 24-hour table shows one shark wallet buying $24.94 million and selling $23.07 million of wrapped bitcoin.",
+"DeepSea's 24-hour table, built at 6:42 a.m. ET on December 14, 2026, lists WBTC on Ethereum: 1 shark wallet, $24,943,038 bought and $23,072,650 sold, in 66 trades.",
+"DeepSea's live feed ties those WBTC trades to wallet 0x690c...91cc. Etherscan labels it Binance 151; it held 187.49 WBTC.",
+"One 'buy' was a 6.0021 WBTC customer deposit; 24 seconds later almost the same amount left for an unlabeled address. WBTC was $46,793 on CoinGecko, down 1.8% in 24 hours.",
+"Full story, with every source 👇\nhttps://lcinsight.net/news/48-million-of-wbtc-shark-trades-in-a-day-came-from-one-binance-wallet.html\n#DeepSea #Desea"
+]
+},
+{
 "slug": "uni-shark-wallets-sold-1-8m",
 "url": "https://lcinsight.net/news/3-shark-wallets-sold-1-8-million-of-uni-in-24-hours-and-bought-back.html",
 "title": "3 shark wallets sold $1.8 million of UNI in 24 hours and bought back only $270,000",
@@ -4521,130 +4632,6 @@
 "The U.S. Attorney's Office in Washington, D.C., said its Scam Center Strike Force has traced and restrained $1.08 billion in crypto stolen from U.S. victims, and took down 700 fake crypto investment websites in six months.",
 "State Department-backed work helped freeze over $1 billion in stolen crypto to date. Prosecutors restrained $52 million of laundered crypto in a single day.",
 "Full story, with every source 👇\nhttps://lcinsight.net/news/doj-charges-over-800-in-its-biggest-scam-sweep-one-task-force.html\n#Enforcement #ScamAlerts"
-]
-},
-{
-"slug": "wlfi-record-low-sharks-sold-12-1m-bought-9-8m",
-"url": "https://lcinsight.net/news/wlfi-hit-a-record-low-as-4-sharks-sold-12-1-million-and-bought-9-8.html",
-"title": "WLFI hit a record low as 4 sharks sold $12.1 million and bought $9.8 million in a day",
-"dek": "DeepSea's 24-hour table shows heavy two-way shark trading in World Liberty Financial's token, equal to about two-thirds of its CoinGecko volume. The token is down 87.8% from its high.",
-"category": "Markets",
-"guide": false,
-"hot": true,
-"published": "2026-11-25T01:10:00-05:00",
-"image": "https://lcinsight.net/og/wlfi-record-low-sharks-sold-12-1m-bought-9-8m.jpg",
-"hashtags": [
-"#DeepSea",
-"#Desea",
-"#WorldLibertyFinancial",
-"#WLFI",
-"#Sharks"
-],
-"x_thread": [
-"🐋 WLFI hit a record low as 4 sharks sold $12.1 million and bought $9.8 million in a day\n\nDeepSea's 24-hour table shows heavy two-way shark trading in World Liberty Financial's token, equal to about two-thirds of its CoinGecko volume.",
-"Four shark wallets sold $12,128,738 of WLFI and bought $9,757,412 on Ethereum in 10 trades, in DeepSea's 24-hour table built at 12:35 a.m. ET on November 25.",
-"CoinGecko shows WLFI hit an all-time low of $0.03991 at 9:05 p.m. ET on November 24. It traded at $0.0402 at 12:46 a.m. ET, down 12.4% in 7 days.",
-"The sharks' $21.9 million of trading compares with $33.4 million of 24-hour WLFI volume on CoinGecko. One shark also sold $4.0 million of USD1, World Liberty's dollar stablecoin, on Solana.",
-"Full story, with every source 👇\nhttps://lcinsight.net/news/wlfi-hit-a-record-low-as-4-sharks-sold-12-1-million-and-bought-9-8.html\n#DeepSea #Desea"
-]
-},
-{
-"slug": "hype-falls-8-6-percent-bets-539m-bigger-than-ether-on-hyperliquid",
-"url": "https://lcinsight.net/news/hype-fell-8-6-percent-in-a-day-but-its-539-million-in-hyperliquid-bets.html",
-"title": "HYPE fell 8.6% in a day, but its $539 million in Hyperliquid bets tops ether's",
-"dek": "Hyperliquid's own token slid all Tuesday to $58.79, three times bitcoin's drop. The money in open HYPE futures on its home exchange barely moved, and longs were still paying shorts.",
-"category": "Markets",
-"guide": false,
-"hot": true,
-"published": "2026-11-25T01:05:00-05:00",
-"image": "https://lcinsight.net/og/hype-falls-8-6-percent-bets-539m-bigger-than-ether-on-hyperliquid.jpg",
-"hashtags": [
-"#Hyperliquid",
-"#HYPE",
-"#OpenInterest",
-"#PerpetualFutures",
-"#PriceMoves"
-],
-"x_thread": [
-"📉 HYPE fell 8.6% in a day, but its $539 million in Hyperliquid bets tops ether's\n\nHyperliquid's own token slid all Tuesday to $58.79, three times bitcoin's drop. The money in open HYPE futures on its home exchange barely moved, and longs were still paying shorts.",
-"HYPE was at $58.79 at 12:40 a.m. ET on Wednesday, November 25, down 8.6% in 24 hours and 40% below its September 23 record of $97.96, CoinGecko shows. Bitcoin fell 2.8% and ether 3.2%.",
-"Open bets on Hyperliquid's HYPE-USD contract stood at $539.3 million, second only to bitcoin's $1.05 billion and ahead of ether's $515.1 million, in CoinGecko's derivatives data.",
-"Counted in tokens, those bets are about 9.2 million HYPE, roughly 1% fewer than on Saturday. Funding stayed positive on Hyperliquid and Binance.",
-"Full story, with every source 👇\nhttps://lcinsight.net/news/hype-fell-8-6-percent-in-a-day-but-its-539-million-in-hyperliquid-bets.html\n#Hyperliquid #HYPE"
-]
-},
-{
-"slug": "sharks-lost-23-5m-week-one-avalanche-trade-2-29m",
-"url": "https://lcinsight.net/news/105-sharks-lost-23-5-million-in-a-week-one-avalanche-trade-alone-cost.html",
-"title": "105 sharks lost $23.5 million in a week. One Avalanche trade alone cost $2.29 million",
-"dek": "The weekly loss in DeepSea's live feed is 50% bigger than on November 15. Only 24 of 105 big wallets closed the week in profit, making $415,000 together.",
-"category": "Markets",
-"guide": false,
-"hot": true,
-"published": "2026-11-25T01:05:00-05:00",
-"image": "https://lcinsight.net/og/sharks-lost-23-5m-week-one-avalanche-trade-2-29m.jpg",
-"hashtags": [
-"#DeepSea",
-"#Desea",
-"#Sharks",
-"#OnChainData",
-"#Wallets"
-],
-"x_thread": [
-"🐋 105 sharks lost $23.5 million in a week. One Avalanche trade alone cost $2.29 million\n\nThe weekly loss in DeepSea's live feed is 50% bigger than on November 15. Only 24 of 105 big wallets closed the week in profit, making $415,000 together.",
-"105 shark wallets in DeepSea's realized profit table lost $23,506,423 on closed trades in the 7 days to 12:31 a.m. ET on November 25. On November 15 the same count was $15.69 million.",
-"Only 24 were in profit, making $415,145 together. BNB Chain's 15 sharks lost $9.19 million and Ethereum's 13 lost $7.76 million.",
-"One Avalanche wallet lost $2,293,617 on a single closed trade, its only one in 30 days. Bitcoin fell 8.1% in the week, CoinGecko shows.",
-"Full story, with every source 👇\nhttps://lcinsight.net/news/105-sharks-lost-23-5-million-in-a-week-one-avalanche-trade-alone-cost.html\n#DeepSea #Desea"
-]
-},
-{
-"slug": "big-time-jumps-67-percent-47-percent-in-15-minutes-upbit-60",
-"url": "https://lcinsight.net/news/big-time-jumped-67-percent-a-day-after-its-record-low-with-upbit.html",
-"title": "Big Time jumped 67% a day after its record low, with Upbit taking 60% of the trading",
-"dek": "The gaming token rose from $0.0041 to about $0.0068 late Tuesday, most of it in a 47% jump in one quarter hour after 11 p.m. ET. Volume hit roughly ten times a normal day, and one Korean exchange, Upbit, carried 60% of it.",
-"category": "Markets",
-"guide": false,
-"hot": true,
-"published": "2026-11-25T01:00:00-05:00",
-"image": "https://lcinsight.net/og/big-time-jumps-67-percent-47-percent-in-15-minutes-upbit-60.jpg",
-"hashtags": [
-"#PriceMoves",
-"#Trending",
-"#Upbit",
-"#Altcoins",
-"#Gaming"
-],
-"x_thread": [
-"📈 Big Time jumped 67% a day after its record low, with Upbit taking 60% of the trading\n\nThe gaming token rose from $0.0041 to about $0.0068 late Tuesday, most of it in a 47% jump in one quarter hour after 11 p.m. ET.",
-"BIGTIME was at $0.0068 at 12:39 a.m. ET on Wednesday, November 25, up 67.2% in 24 hours, CoinGecko shows. It set a record low of $0.003827 at 5:52 p.m. ET on Monday.",
-"The big step came at 11:15 p.m. ET Tuesday: $0.00449 to $0.00659 in 15 minutes, a 47% jump in CoinGecko's five-minute prices.",
-"Upbit's BIGTIME/KRW pair traded $45.9 million of the $76.3 million on CoinGecko's ticker list, about 60%. The token is still 99.3% below its 2023 record.",
-"Full story, with every source 👇\nhttps://lcinsight.net/news/big-time-jumped-67-percent-a-day-after-its-record-low-with-upbit.html\n#PriceMoves #Trending"
-]
-},
-{
-"slug": "etf-whale-flows-november-25-bitcoin-etfs-sixth-outflow-day",
-"url": "https://lcinsight.net/news/etf-and-whale-flows-november-25-bitcoin-etfs-outflow-run-hits-six-days.html",
-"title": "ETF & Whale Flows, November 25: bitcoin ETFs' outflow run hits six days and $2.11 billion",
-"dek": "U.S. spot bitcoin funds lost $234.5 million on Tuesday, November 24, a sixth straight outflow day, in CoinMarketCap's updated data. The first read at 12:35 a.m. ET showed only $59.2 million.",
-"category": "ETFs",
-"guide": false,
-"hot": true,
-"published": "2026-11-25T01:00:00-05:00",
-"image": "https://lcinsight.net/og/etf-whale-flows-november-25-bitcoin-etfs-sixth-outflow-day.jpg",
-"hashtags": [
-"#DeepSea",
-"#Desea",
-"#ETFWhaleFlows",
-"#ETF",
-"#Bitcoin"
-],
-"x_thread": [
-"🐋 ETF & Whale Flows, November 25: bitcoin ETFs' outflow run hits six days and $2.11 billion\n\nU.S. spot bitcoin funds lost $234.5 million on Tuesday, November 24, a sixth straight outflow day, in CoinMarketCap's updated data. The first read at 12:35 a.m.",
-"Six straight outflow days since November 17 now add up to $2.11 billion. Ether ETFs lost $38.3 million on Tuesday, a seventh straight outflow day.",
-"In DeepSea's 24-hour shark table, one Polygon wallet sold $5.92 million of WETH in 3 trades, and 4 wallets sold $12.13 million of WLFI as it hit a record low on CoinGecko.",
-"Full story, with every source 👇\nhttps://lcinsight.net/news/etf-and-whale-flows-november-25-bitcoin-etfs-outflow-run-hits-six-days.html\n#DeepSea #Desea"
 ]
 }
 ]
