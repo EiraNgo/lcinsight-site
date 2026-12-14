@@ -1,25 +1,5 @@
 [
  {
-  "id": "trend:saturn:20261211",
-  "kind": "trending",
-  "hint": "Saturn (STRN) trending #3 on CoinGecko, -24.1% 24h",
-  "source": "https://www.coingecko.com/en/coins/saturn",
-  "data": {
-   "ch24": -24.1271305290747
-  },
-  "found": "2026-12-11T00:47:56Z"
- },
- {
-  "id": "trend:pons:20261211",
-  "kind": "trending",
-  "hint": "Pons (PONS) trending #2 on CoinGecko, -24.4% 24h",
-  "source": "https://www.coingecko.com/en/coins/pons",
-  "data": {
-   "ch24": -24.381053782210856
-  },
-  "found": "2026-12-11T01:10:25Z"
- },
- {
   "id": "trend:apro:20261211",
   "kind": "trending",
   "hint": "Apro (AT) trending #3 on CoinGecko, +225.7% 24h",
@@ -171,5 +151,18 @@
    "ch24": 127.50867497053571
   },
   "found": "2026-12-14T00:30:21Z"
+ },
+ {
+  "id": "price:rain:20261214:up",
+  "kind": "price",
+  "hint": "Rain (RAIN) +12.8% in 1h, +7.3% in 24h, now $0.00189077",
+  "source": "https://www.coingecko.com/en/coins/rain",
+  "data": {
+   "h1": 12.832,
+   "h24": 7.322,
+   "price": 0.00189077,
+   "mcap_rank": 54
+  },
+  "found": "2026-12-14T11:06:32Z"
  }
 ]
