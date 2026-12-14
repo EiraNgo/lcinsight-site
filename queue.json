@@ -1,31 +1,5 @@
 [
  {
-  "id": "price:bitway:20261210:up",
-  "kind": "price",
-  "hint": "Bitway (BTW) +0.1% in 1h, +30.5% in 24h, now $2.67",
-  "source": "https://www.coingecko.com/en/coins/bitway",
-  "data": {
-   "h1": 0.0824,
-   "h24": 30.53801,
-   "price": 2.67,
-   "mcap_rank": 41
-  },
-  "found": "2026-12-10T22:34:45Z"
- },
- {
-  "id": "price:bitway:20261211:up",
-  "kind": "price",
-  "hint": "Bitway (BTW) +3.4% in 1h, +36.7% in 24h, now $2.78",
-  "source": "https://www.coingecko.com/en/coins/bitway",
-  "data": {
-   "h1": 3.3527,
-   "h24": 36.68754,
-   "price": 2.78,
-   "mcap_rank": 40
-  },
-  "found": "2026-12-11T00:03:47Z"
- },
- {
   "id": "trend:saturn:20261211",
   "kind": "trending",
   "hint": "Saturn (STRN) trending #3 on CoinGecko, -24.1% 24h",
@@ -187,5 +161,15 @@
    "ch24": 17.660787083698978
   },
   "found": "2026-12-13T20:36:53Z"
+ },
+ {
+  "id": "trend:taiko:20261214",
+  "kind": "trending",
+  "hint": "Taiko (TAIKO) trending #2 on CoinGecko, +127.5% 24h",
+  "source": "https://www.coingecko.com/en/coins/taiko",
+  "data": {
+   "ch24": 127.50867497053571
+  },
+  "found": "2026-12-14T00:30:21Z"
  }
 ]
