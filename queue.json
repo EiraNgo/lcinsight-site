@@ -164,5 +164,15 @@
    "mcap_rank": 54
   },
   "found": "2026-12-14T11:06:32Z"
+ },
+ {
+  "id": "reg:https://www.occ.gov/topics/charters-and-licensing/digital-assets-licensing-applications/index-digital-assets-licensing-applications.html",
+  "kind": "regulator",
+  "hint": "US OCC: Digital Assets Licensing Applications",
+  "source": "https://www.occ.gov/topics/charters-and-licensing/digital-assets-licensing-applications/index-digital-assets-licensing-applications.html",
+  "data": {
+   "source": "US OCC"
+  },
+  "found": "2026-12-14T12:25:25Z"
  }
 ]
