@@ -1,5 +1,30 @@
 [
 {
+"slug": "pi-network-up-15-percent-in-a-day-40-percent-off-record-low",
+"url": "https://lcinsight.net/news/pi-network-jumps-15-percent-in-a-day-to-0-061-up-40-percent-from-its.html",
+"title": "Pi Network jumps 15% in a day to $0.061, up 40% from its December 4 record low",
+"dek": "PI climbed from about $0.053 to $0.061 in 24 hours, per CoinGecko, and is up about 24% in a week. Trading stayed thin, and the token is still 98% below its 2025 record.",
+"category": "Markets",
+"guide": false,
+"hot": true,
+"published": "2026-12-13T19:05:00-05:00",
+"image": "https://lcinsight.net/og/pi-network-up-15-percent-in-a-day-40-percent-off-record-low.jpg",
+"hashtags": [
+"#PiNetwork",
+"#PI",
+"#PriceMoves",
+"#Altcoins",
+"#OKX"
+],
+"x_thread": [
+"📈 Pi Network jumps 15% in a day to $0.061, up 40% from its December 4 record low\n\nPI climbed from about $0.053 to $0.061 in 24 hours, per CoinGecko, and is up about 24% in a week. Trading stayed thin, and the token is still 98% below its 2025 record.",
+"PI traded at about $0.061 at 7:02 p.m. ET on Sunday, December 13, 2026, up about 15% in 24 hours and 24% in seven days, per CoinGecko.",
+"It peaked near $0.066 on Sunday afternoon. CoinGecko lists its all-time low at $0.0435, set on December 4, so PI is about 40% above that floor.",
+"About $11.9 million of PI traded in 24 hours, under 2% of its $698 million market value. OKX carried about 42% of the trading CoinGecko lists by venue.",
+"Full story, with every source 👇\nhttps://lcinsight.net/news/pi-network-jumps-15-percent-in-a-day-to-0-061-up-40-percent-from-its.html\n#PiNetwork #PI"
+]
+},
+{
 "slug": "hylo-exploit-on-solana-5-19m-hyusd-fell-to-65-cents",
 "url": "https://lcinsight.net/news/hylo-exploit-on-solana-takes-about-5-19-million-and-hyusd-falls-as-low.html",
 "title": "Hylo exploit on Solana takes about $5.19 million, and hyUSD falls as low as 65 cents",
@@ -4635,31 +4660,6 @@
 "Blockscout shows what happened at 9:36 a.m. ET on November 23: the wallet borrowed 10 million USDC on Aave, swapped it for 10 million USDS through Spark, and repaid a 10 million USDS loan on Spark.",
 "It then withdrew 310 cbBTC from Spark and 100 cbBTC from Aave, 410 coins in all. No cbBTC was bought on a market.",
 "Full story, with every source 👇\nhttps://lcinsight.net/news/a-sharks-45-9-million-buy-was-a-loan-swap-that-freed-410-cbbtc-from.html\n#DeepSea #Desea"
-]
-},
-{
-"slug": "cftc-staff-bitcoin-ether-stablecoins-count-financial-resources",
-"url": "https://lcinsight.net/news/cftc-staff-exchanges-and-clearinghouses-can-count-bitcoin-at-80.html",
-"title": "CFTC staff: exchanges and clearinghouses can count bitcoin at 80% toward their reserves",
-"dek": "A new CFTC staff letter says U.S. futures exchanges, swap platforms and clearinghouses may count bitcoin, ether and payment stablecoins toward the 12 months of operating costs they must hold, after haircuts of 20% and 2%. Crypto still cannot fill the cash part of the cushion.",
-"category": "Policy",
-"guide": false,
-"hot": true,
-"published": "2026-11-24T02:30:00-05:00",
-"image": "https://lcinsight.net/og/cftc-staff-bitcoin-ether-stablecoins-count-financial-resources.jpg",
-"hashtags": [
-"#CFTC",
-"#Bitcoin",
-"#Ethereum",
-"#Stablecoins",
-"#Regulation"
-],
-"x_thread": [
-"⚡ CFTC staff: exchanges and clearinghouses can count bitcoin at 80% toward their reserves\n\nA new CFTC staff letter says U.S. futures exchanges, swap platforms and clearinghouses may count bitcoin, ether and payment stablecoins toward the 12 months of operating costs…",
-"CFTC Staff Letter No. 26-31, dated November 23, 2026, lets designated contract markets, swap execution facilities and clearinghouses count bitcoin, ether and payment stablecoins toward their financial resources.",
-"Staff would not object to a minimum 20% haircut on bitcoin and ether and a 2% haircut on payment stablecoins, so $100 of bitcoin counts as $80 at most.",
-"Crypto cannot count toward the liquid part of the cushion: three months of costs for swap platforms and six months for exchanges and clearinghouses must still sit in cash or highly liquid assets.",
-"Full story, with every source 👇\nhttps://lcinsight.net/news/cftc-staff-exchanges-and-clearinghouses-can-count-bitcoin-at-80.html\n#CFTC #Bitcoin"
 ]
 }
 ]
