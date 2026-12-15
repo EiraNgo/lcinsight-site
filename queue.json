@@ -138,5 +138,15 @@
    "source": "US SEC EDGAR 424B"
   },
   "found": "2026-12-15T11:01:36Z"
+ },
+ {
+  "id": "trend:openeden:20261215",
+  "kind": "trending",
+  "hint": "OpenEden (EDEN) trending #2 on CoinGecko, -39.2% 24h",
+  "source": "https://www.coingecko.com/en/coins/openeden",
+  "data": {
+   "ch24": -39.16439718736747
+  },
+  "found": "2026-12-15T11:11:38Z"
  }
 ]
