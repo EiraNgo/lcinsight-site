@@ -1,5 +1,79 @@
 [
 {
+"slug": "stablecoins-held-281-billion-as-bitcoin-fell-6-percent-defillama",
+"url": "https://lcinsight.net/news/bitcoin-fell-6-percent-in-a-day-yet-stablecoin-supply-barely-moved.html",
+"title": "Bitcoin fell 6% in a day, yet stablecoin supply barely moved from $281 billion",
+"dek": "DefiLlama's stablecoin tracker shows the total supply down just $243 million in 24 hours and up $1.43 billion in a week. The month is the weak spot: down $5.43 billion.",
+"category": "Markets",
+"guide": false,
+"hot": true,
+"published": "2026-12-15T00:43:00-05:00",
+"image": "https://lcinsight.net/og/stablecoins-held-281-billion-as-bitcoin-fell-6-percent-defillama.jpg",
+"hashtags": [
+"#Stablecoins",
+"#DefiLlama",
+"#Bitcoin",
+"#USDT",
+"#USDC"
+],
+"x_thread": [
+"📉 Bitcoin fell 6% in a day, yet stablecoin supply barely moved from $281 billion\n\nDefiLlama's stablecoin tracker shows the total supply down just $243 million in 24 hours and up $1.43 billion in a week. The month is the weak spot: down $5.43 billion.",
+"DefiLlama counted $280.82 billion of stablecoins at 12:36 a.m. ET on December 15, 2026, down $243 million from the day before (preliminary, the day is not over). Over 7 days the total is up $1.43 billion.",
+"Bitcoin was $44,420 on CoinGecko, down 6.0% in 24 hours. Ether fell 6.7%. Stablecoins, which are tokens pegged to the dollar, did not leave in size.",
+"The 30-day view is weaker: the total is down $5.43 billion from November 15, and USDT, the largest coin, is down about $3.05 billion over that month.",
+"Full story, with every source 👇\nhttps://lcinsight.net/news/bitcoin-fell-6-percent-in-a-day-yet-stablecoin-supply-barely-moved.html\n#Stablecoins #DefiLlama"
+]
+},
+{
+"slug": "bitcoin-falls-5-8-percent-to-44488-lowest-since-december-6",
+"url": "https://lcinsight.net/news/bitcoin-falls-5-8-percent-to-44-488-lowest-since-december-6-and-no.html",
+"title": "Bitcoin falls 5.8% to $44,488, lowest since December 6, and no primary source explains why",
+"dek": "Bitcoin lost about $2,700 in 24 hours and ether fell 6.5%. U.S. funds reported outflows on Monday, but no primary source names a cause.",
+"category": "Markets",
+"guide": false,
+"hot": true,
+"published": "2026-12-15T00:41:00-05:00",
+"image": "https://lcinsight.net/og/bitcoin-falls-5-8-percent-to-44488-lowest-since-december-6.jpg",
+"hashtags": [
+"#Bitcoin",
+"#Ethereum",
+"#Markets",
+"#ETF",
+"#Polymarket"
+],
+"x_thread": [
+"⚡ Bitcoin falls 5.8% to $44,488, lowest since December 6, and no primary source explains why\n\nBitcoin lost about $2,700 in 24 hours and ether fell 6.5%. U.S. funds reported outflows on Monday, but no primary source names a cause.",
+"Bitcoin was $44,488 at 12:35 a.m. ET on Tuesday, December 15, down 5.85% in 24 hours. Ether was $1,376.49, down 6.5%, CoinGecko showed.",
+"On CoinGecko's daily series, the last time bitcoin traded lower was the December 6 reading of $43,042. Ether last printed lower the same day, at $1,329.",
+"Preliminary data show U.S. spot bitcoin ETFs lost $129.5 million on Monday and ether ETFs lost $36.4 million. We found no official data or exchange notice that explains the drop.",
+"Full story, with every source 👇\nhttps://lcinsight.net/news/bitcoin-falls-5-8-percent-to-44-488-lowest-since-december-6-and-no.html\n#Bitcoin #Ethereum"
+]
+},
+{
+"slug": "etf-and-whale-flows-december-15",
+"url": "https://lcinsight.net/news/etf-and-whale-flows-december-15-bitcoin-etfs-lose-129-5m-as-a-shark.html",
+"title": "ETF & Whale Flows, December 15: Bitcoin ETFs lose $129.5M as a shark buys $14.5M of stETH",
+"dek": "U.S. spot bitcoin funds ended Monday with a preliminary $129.5 million outflow and ether funds lost $36.4 million. DeepSea's 24-hour table shows one wallet buying $14.46 million of staked ether and five wallets trading $10.4 million of tokenized gold.",
+"category": "ETFs",
+"guide": false,
+"hot": true,
+"published": "2026-12-15T00:40:00-05:00",
+"image": "https://lcinsight.net/og/etf-and-whale-flows-december-15.jpg",
+"hashtags": [
+"#DeepSea",
+"#Desea",
+"#ETFWhaleFlows",
+"#ETF",
+"#Bitcoin"
+],
+"x_thread": [
+"🐋 ETF & Whale Flows, December 15: Bitcoin ETFs lose $129.5M as a shark buys $14.5M of stETH\n\nU.S. spot bitcoin funds ended Monday with a preliminary $129.5 million outflow and ether funds lost $36.4 million.",
+"DeepSea's 24-hour table, built at 12:35 a.m. ET, shows 1 shark wallet buying $14,460,320 of stETH (staked ether) with no sales, and 5 wallets buying $10,357,738 of PAXG (tokenized gold) while selling $7,573,259.",
+"Bitcoin was $44,488, down 5.85% in 24 hours, and ether $1,376.49, down 6.5%, CoinGecko showed at 12:35 a.m. ET.",
+"Full story, with every source 👇\nhttps://lcinsight.net/news/etf-and-whale-flows-december-15-bitcoin-etfs-lose-129-5m-as-a-shark.html\n#DeepSea #Desea"
+]
+},
+{
 "slug": "eden-up-268-percent-in-a-week-shark-row-is-binance-shuffling",
 "url": "https://lcinsight.net/news/eden-jumped-265-percent-in-a-week-its-8-5-million-shark-row-is-mostly.html",
 "title": "EDEN jumped 265% in a week. Its $8.5 million 'shark' row is mostly Binance moving coins",
@@ -4558,80 +4632,6 @@
 "That is a net $1.07 million bought. VVV was $24.86 at 6:37 a.m. ET on CoinGecko, down 2.8% in 24 hours but up 15.6% in seven days.",
 "One shark that bought VVV in the latest hour holds 435,036 VVV, worth about $10.8 million, according to BaseScan.",
 "Full story, with every source 👇\nhttps://lcinsight.net/news/six-sharks-netted-1-07-million-of-venices-vvv-in-a-day-as-the-ai-token.html\n#DeepSea #Desea"
-]
-},
-{
-"slug": "hkma-launches-cmu-digital-asset-platform-24-hour-bond-settlement",
-"url": "https://lcinsight.net/news/hong-kongs-hkma-switches-on-a-blockchain-bond-platform-that-settles-24.html",
-"title": "Hong Kong's HKMA switches on a blockchain bond platform that settles 24 hours a day",
-"dek": "The Hong Kong Monetary Authority launched the CMU Digital Asset Platform on November 25, 2026. It moves bonds from issuance to redemption on a shared ledger, settles in multiple currencies around the clock, and is meant to link up with regulated stablecoins later.",
-"category": "Policy",
-"guide": false,
-"hot": true,
-"published": "2026-11-25T04:05:00-05:00",
-"image": "https://lcinsight.net/og/hkma-launches-cmu-digital-asset-platform-24-hour-bond-settlement.jpg",
-"hashtags": [
-"#HongKong",
-"#HKMA",
-"#Tokenization",
-"#Stablecoins",
-"#RWA"
-],
-"x_thread": [
-"⚡ Hong Kong's HKMA switches on a blockchain bond platform that settles 24 hours a day\n\nThe Hong Kong Monetary Authority launched the CMU Digital Asset Platform on November 25, 2026.",
-"The platform handles bonds paperlessly from first issuance to redemption, settles on-chain with atomic delivery versus payment, and supports 24-hour settlement in multiple currencies using cash tokens.",
-"Next, CMU OmniClear plans to explore funds and other real-world assets and to connect the platform with tokenized deposits and regulated stablecoins.",
-"Full story, with every source 👇\nhttps://lcinsight.net/news/hong-kongs-hkma-switches-on-a-blockchain-bond-platform-that-settles-24.html\n#HongKong #HKMA"
-]
-},
-{
-"slug": "rumor-vs-record-ansem-crash-457-btc-0g-upbit-big-time",
-"url": "https://lcinsight.net/news/rumor-vs-record-ansem-really-fell-53-percent-in-15-minutes-but-the.html",
-"title": "Rumor vs record: ANSEM really fell 53% in 15 minutes, but the hack story is unproven",
-"dek": "We checked seven claims that spread on Tuesday, November 24, against CoinGecko, company releases and the Justice Department. Three hold up, two are close but off, and two cannot be confirmed from the record we could reach.",
-"category": "Markets",
-"guide": false,
-"hot": true,
-"published": "2026-11-25T01:15:00-05:00",
-"image": "https://lcinsight.net/og/rumor-vs-record-ansem-crash-457-btc-0g-upbit-big-time.jpg",
-"hashtags": [
-"#RumorCheck",
-"#Memecoins",
-"#Upbit",
-"#Strategy",
-"#Bitcoin"
-],
-"x_thread": [
-"🚨 Rumor vs record: ANSEM really fell 53% in 15 minutes, but the hack story is unproven\n\nWe checked seven claims that spread on Tuesday, November 24, against CoinGecko, company releases and the Justice Department.",
-"The ANSEM token fell from $0.03669 to $0.01714 between 3:55 a.m. and 4:10 a.m. ET on Tuesday, 53% in 15 minutes in CoinGecko's data. The claim that a hacked wallet caused it is unverified.",
-"Strategy did announce 457 more bitcoin on November 23, and the Justice Department did report over $1 billion in stolen crypto frozen.",
-"0G still trades on Upbit: $58.4 million in 24 hours, at a price 65% above Binance's. We could not open Upbit's notice on deposits.",
-"Full story, with every source 👇\nhttps://lcinsight.net/news/rumor-vs-record-ansem-really-fell-53-percent-in-15-minutes-but-the.html\n#RumorCheck #Memecoins"
-]
-},
-{
-"slug": "doj-anti-scam-surge-800-defendants-1-08-billion-crypto-restrained",
-"url": "https://lcinsight.net/news/doj-charges-over-800-in-its-biggest-scam-sweep-one-task-force.html",
-"title": "DOJ charges over 800 in its biggest scam sweep; one task force restrained $1.08 billion in crypto",
-"dek": "The Justice Department said Tuesday it has charged more than 800 defendants in over 400 scam cases since March. One task force alone has traced and restrained $1,082,260,156.82 in crypto taken from U.S. victims and pulled down 700 fake crypto investment sites.",
-"category": "Policy",
-"guide": false,
-"hot": true,
-"published": "2026-11-25T01:10:00-05:00",
-"image": "https://lcinsight.net/og/doj-anti-scam-surge-800-defendants-1-08-billion-crypto-restrained.jpg",
-"hashtags": [
-"#Enforcement",
-"#ScamAlerts",
-"#Regulation",
-"#SEC",
-"#OnChainData"
-],
-"x_thread": [
-"⚡ DOJ charges over 800 in its biggest scam sweep; one task force restrained $1.08 billion in crypto\n\nThe Justice Department said Tuesday it has charged more than 800 defendants in over 400 scam cases since March.",
-"The Justice Department announced its \"largest-ever crackdown\" on scammers on Tuesday, November 24: over 800 defendants, over 400 cases, 85 federal districts, since March 6, 2026.",
-"The U.S. Attorney's Office in Washington, D.C., said its Scam Center Strike Force has traced and restrained $1.08 billion in crypto stolen from U.S. victims, and took down 700 fake crypto investment websites in six months.",
-"State Department-backed work helped freeze over $1 billion in stolen crypto to date. Prosecutors restrained $52 million of laundered crypto in a single day.",
-"Full story, with every source 👇\nhttps://lcinsight.net/news/doj-charges-over-800-in-its-biggest-scam-sweep-one-task-force.html\n#Enforcement #ScamAlerts"
 ]
 }
 ]
