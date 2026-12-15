@@ -398,5 +398,6 @@
  "reg:https://www.sec.gov/Archives/edgar/data/2031069/000121390026129188/0001213900-26-129188-index.htm",
  "trend:pi-network:20261215",
  "reg:https://www.sec.gov/Archives/edgar/data/1869699/000121390026129389/0001213900-26-129389-index.htm",
- "trend:openeden:20261215"
+ "trend:openeden:20261215",
+ "trend:starknet:20261215"
 ]
