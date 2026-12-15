@@ -1,15 +1,5 @@
 [
  {
-  "id": "trend:evaa-protocol:20261212",
-  "kind": "trending",
-  "hint": "EVAA Protocol (EVAA) trending #3 on CoinGecko, +25.9% 24h",
-  "source": "https://www.coingecko.com/en/coins/evaa-protocol",
-  "data": {
-   "ch24": 25.88539901897327
-  },
-  "found": "2026-12-12T07:22:48Z"
- },
- {
   "id": "trend:predict-fun:20261212",
   "kind": "trending",
   "hint": "Predict.fun (PREDICT) trending #2 on CoinGecko, +25.8% 24h",
@@ -138,5 +128,15 @@
    "source": "US SEC EDGAR 424B"
   },
   "found": "2026-12-15T07:17:03Z"
+ },
+ {
+  "id": "trend:pi-network:20261215",
+  "kind": "trending",
+  "hint": "Pi Network (PI) trending #2 on CoinGecko, -15.2% 24h",
+  "source": "https://www.coingecko.com/en/coins/pi-network",
+  "data": {
+   "ch24": -15.209404326868302
+  },
+  "found": "2026-12-15T07:38:16Z"
  }
 ]
