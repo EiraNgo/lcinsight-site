@@ -1,61 +1,5 @@
 [
  {
-  "id": "trend:apro:20261211",
-  "kind": "trending",
-  "hint": "Apro (AT) trending #3 on CoinGecko, +225.7% 24h",
-  "source": "https://www.coingecko.com/en/coins/apro",
-  "data": {
-   "ch24": 225.6848076450503
-  },
-  "found": "2026-12-11T13:08:27Z"
- },
- {
-  "id": "price:bitway:20261211:down",
-  "kind": "price",
-  "hint": "Bitway (BTW) -3.0% in 1h, +61.3% in 24h, now $4.03",
-  "source": "https://www.coingecko.com/en/coins/bitway",
-  "data": {
-   "h1": -3.0233,
-   "h24": 61.27442,
-   "price": 4.03,
-   "mcap_rank": 27
-  },
-  "found": "2026-12-11T14:04:33Z"
- },
- {
-  "id": "price:rain:20261211:down",
-  "kind": "price",
-  "hint": "Rain (RAIN) -0.4% in 1h, -31.7% in 24h, now $0.00190633",
-  "source": "https://www.coingecko.com/en/coins/rain",
-  "data": {
-   "h1": -0.4276,
-   "h24": -31.65949,
-   "price": 0.00190633,
-   "mcap_rank": 53
-  },
-  "found": "2026-12-11T14:26:49Z"
- },
- {
-  "id": "trend:bitway:20261211",
-  "kind": "trending",
-  "hint": "Bitway (BTW) trending #3 on CoinGecko, +65.0% 24h",
-  "source": "https://www.coingecko.com/en/coins/bitway",
-  "data": {
-   "ch24": 65.01751183255799
-  },
-  "found": "2026-12-11T15:57:20Z"
- },
- {
-  "id": "trend:evaa-protocol:20261211",
-  "kind": "trending",
-  "hint": "EVAA Protocol (EVAA) trending #3 on CoinGecko, +75.6% 24h",
-  "source": "https://www.coingecko.com/en/coins/evaa-protocol",
-  "data": {
-   "ch24": 75.6199331978306
-  },
-  "found": "2026-12-11T16:08:29Z"
- },
- {
   "id": "trend:evaa-protocol:20261212",
   "kind": "trending",
   "hint": "EVAA Protocol (EVAA) trending #3 on CoinGecko, +25.9% 24h",
@@ -174,5 +118,25 @@
    "source": "US OCC"
   },
   "found": "2026-12-14T12:25:25Z"
+ },
+ {
+  "id": "reg:https://www.justice.gov/opa/pr/us-and-foreign-partners-disrupt-one-worlds-largest-ransomware-networks",
+  "kind": "regulator",
+  "hint": "US DOJ: U.S. and Foreign Partners Disrupt One of the World\u2019s Largest Ransomware Networks The Justice Department announced today a coordinated disruption conducted in concert with 12 other international law en",
+  "source": "https://www.justice.gov/opa/pr/us-and-foreign-partners-disrupt-one-worlds-largest-ransomware-networks",
+  "data": {
+   "source": "US DOJ"
+  },
+  "found": "2026-12-15T07:16:07Z"
+ },
+ {
+  "id": "reg:https://www.sec.gov/Archives/edgar/data/2031069/000121390026129188/0001213900-26-129188-index.htm",
+  "kind": "regulator",
+  "hint": "US SEC EDGAR 424B: 424B3 - Hashdex Nasdaq CME Crypto Index ETF (0002031069) (Filer)",
+  "source": "https://www.sec.gov/Archives/edgar/data/2031069/000121390026129188/0001213900-26-129188-index.htm",
+  "data": {
+   "source": "US SEC EDGAR 424B"
+  },
+  "found": "2026-12-15T07:17:03Z"
  }
 ]
