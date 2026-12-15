@@ -1,15 +1,5 @@
 [
  {
-  "id": "trend:predict-fun:20261212",
-  "kind": "trending",
-  "hint": "Predict.fun (PREDICT) trending #2 on CoinGecko, +25.8% 24h",
-  "source": "https://www.coingecko.com/en/coins/predict-fun",
-  "data": {
-   "ch24": 25.847084750876746
-  },
-  "found": "2026-12-12T09:56:30Z"
- },
- {
   "id": "price:pieverse:20261213:up",
   "kind": "price",
   "hint": "Pieverse (PIEVERSE) +15.3% in 1h, -0.7% in 24h, now $4.6",
@@ -138,5 +128,15 @@
    "ch24": -15.209404326868302
   },
   "found": "2026-12-15T07:38:16Z"
+ },
+ {
+  "id": "reg:https://www.sec.gov/Archives/edgar/data/1869699/000121390026129389/0001213900-26-129389-index.htm",
+  "kind": "regulator",
+  "hint": "US SEC EDGAR 424B: 424B3 - 21Shares Bitcoin ETF (0001869699) (Filer)",
+  "source": "https://www.sec.gov/Archives/edgar/data/1869699/000121390026129389/0001213900-26-129389-index.htm",
+  "data": {
+   "source": "US SEC EDGAR 424B"
+  },
+  "found": "2026-12-15T11:01:36Z"
  }
 ]
