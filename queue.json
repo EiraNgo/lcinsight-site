@@ -1,52 +1,5 @@
 [
  {
-  "id": "price:pieverse:20261213:up",
-  "kind": "price",
-  "hint": "Pieverse (PIEVERSE) +15.3% in 1h, -0.7% in 24h, now $4.6",
-  "source": "https://www.coingecko.com/en/coins/pieverse",
-  "data": {
-   "h1": 15.292,
-   "h24": -0.68171,
-   "price": 4.6,
-   "mcap_rank": 57
-  },
-  "found": "2026-12-13T01:44:51Z"
- },
- {
-  "id": "hack:Hylo Protocol:1796947200",
-  "kind": "hack",
-  "hint": "Hylo Protocol hacked/exploited, ~$5.2M (Oracle Manipulation)",
-  "source": "https://defillama.com/hacks",
-  "data": {
-   "amount": 5190000,
-   "chain": [
-    "Solana"
-   ],
-   "technique": "Spot Price Manipulation"
-  },
-  "found": "2026-12-13T01:44:51Z"
- },
- {
-  "id": "trend:pons:20261213",
-  "kind": "trending",
-  "hint": "Pons (PONS) trending #2 on CoinGecko, +18.5% 24h",
-  "source": "https://www.coingecko.com/en/coins/pons",
-  "data": {
-   "ch24": 18.510478732722245
-  },
-  "found": "2026-12-13T01:55:52Z"
- },
- {
-  "id": "trend:bitway:20261213",
-  "kind": "trending",
-  "hint": "Bitway (BTW) trending #2 on CoinGecko, +18.4% 24h",
-  "source": "https://www.coingecko.com/en/coins/bitway",
-  "data": {
-   "ch24": 18.423202790679085
-  },
-  "found": "2026-12-13T04:53:09Z"
- },
- {
   "id": "trend:evaa-protocol:20261213",
   "kind": "trending",
   "hint": "EVAA Protocol (EVAA) trending #3 on CoinGecko, -16.2% 24h",
@@ -158,5 +111,35 @@
    "ch24": 15.440162558481957
   },
   "found": "2026-12-15T12:30:17Z"
+ },
+ {
+  "id": "reg:https://occ.gov/GENIUS",
+  "kind": "regulator",
+  "hint": "US OCC: OCC Accepting Applications and Waiver Requests for Payment Stablecoin Issuers",
+  "source": "https://occ.gov/GENIUS",
+  "data": {
+   "source": "US OCC"
+  },
+  "found": "2026-12-16T06:06:49Z"
+ },
+ {
+  "id": "reg:https://www.occ.gov/news-issuances/news-releases/2026/nr-occ-2026-115.html",
+  "kind": "regulator",
+  "hint": "US OCC: OCC Accepting Applications and Waiver Requests for Payment Stablecoin Issuers",
+  "source": "https://www.occ.gov/news-issuances/news-releases/2026/nr-occ-2026-115.html",
+  "data": {
+   "source": "US OCC"
+  },
+  "found": "2026-12-16T06:06:49Z"
+ },
+ {
+  "id": "reg:https://www.occ.gov/news-issuances/bulletins/2026/bulletin-2026-64.html",
+  "kind": "regulator",
+  "hint": "US OCC: GENIUS Act: Comptroller\u2019s Licensing Manual on Payment Stablecoin Issuers",
+  "source": "https://www.occ.gov/news-issuances/bulletins/2026/bulletin-2026-64.html",
+  "data": {
+   "source": "US OCC"
+  },
+  "found": "2026-12-16T06:06:49Z"
  }
 ]
