@@ -34,7 +34,6 @@
 "_warm:US SEC EDGAR 19b-4": "2026-11-07T03:34:50Z",
 "_warm:US SEC EDGAR 424B": "2026-11-07T03:34:50Z",
 "_warm:US OCC": "2026-11-13T00:51:14Z",
-"trend:super-inu-2:20261202": "2026-12-02T16:44:11Z",
 "price:bitcoin:20261203:up": "2026-12-03T16:59:25Z",
 "trend:algorand:20261203": "2026-12-03T16:59:26Z",
 "hack:ApeChain Bridge:1796169600": "2026-12-03T16:59:26Z",
@@ -184,5 +183,6 @@
 "reg:https://www.occ.gov/news-issuances/news-releases/2026/nr-occ-2026-115.html": "2026-12-16T06:06:49Z",
 "reg:https://www.occ.gov/news-issuances/bulletins/2026/bulletin-2026-64.html": "2026-12-16T06:06:49Z",
 "trend:pons:20261216": "2026-12-16T06:17:43Z",
-"reg:https://ofac.treasury.gov/recent-actions/20261216": "2026-12-16T15:45:07Z"
+"reg:https://ofac.treasury.gov/recent-actions/20261216": "2026-12-16T15:45:07Z",
+"hack:Initia:1797379200": "2026-12-16T19:02:57Z"
 }
