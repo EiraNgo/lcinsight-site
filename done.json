@@ -399,5 +399,9 @@
  "trend:pi-network:20261215",
  "reg:https://www.sec.gov/Archives/edgar/data/1869699/000121390026129389/0001213900-26-129389-index.htm",
  "trend:openeden:20261215",
- "trend:starknet:20261215"
+ "trend:starknet:20261215",
+ "reg:https://occ.gov/GENIUS",
+ "reg:https://www.occ.gov/news-issuances/news-releases/2026/nr-occ-2026-115.html",
+ "reg:https://www.occ.gov/news-issuances/bulletins/2026/bulletin-2026-64.html",
+ "trend:pons:20261216"
 ]
