@@ -1,5 +1,41 @@
 [
 {
+"slug": "six-defi-hacks-in-three-days-1-01-million-december-16",
+"url": "https://lcinsight.net/news/six-defi-hacks-in-three-days-took-1-01-million-and-three-hit-old.html",
+"title": "Six DeFi hacks in three days took $1.01 million, and three hit old contracts",
+"dek": "DefiLlama logged six exploits worth about $1.01 million from December 13 to 15, 2026, on Solana, Ethereum, Injective and Dymension. None was large, but three hit legacy contracts, two of them through token approvals users gave long ago.",
+"category": "Security",
+"guide": false,
+"hot": false,
+"published": "2026-12-16T07:20:00-05:00",
+"image": "https://lcinsight.net/og/six-defi-hacks-in-three-days-1-01-million-december-16.jpg",
+"hashtags": [
+"#Hacks",
+"#DefiLlama",
+"#Solana",
+"#Ethereum",
+"#Injective"
+]
+},
+{
+"slug": "tron-wallet-parks-20m-justlend-sends-30m-december-16",
+"url": "https://lcinsight.net/news/tron-wallet-got-50-million-in-usdt-parked-20-million-in-justlend-sent.html",
+"title": "Tron wallet got $50 million in USDT, parked $20 million in JustLend, sent $30 million on",
+"dek": "Tronscan shows the $20 million jUSDT \"buy\" in DeepSea's table was a deposit into the JustLend lending market. The other $30 million went out through a middle address, while two lookalike addresses sent the wallet 1 USDT each.",
+"category": "DeFi",
+"guide": false,
+"hot": false,
+"published": "2026-12-16T07:15:00-05:00",
+"image": "https://lcinsight.net/og/tron-wallet-parks-20m-justlend-sends-30m-december-16.jpg",
+"hashtags": [
+"#DeepSea",
+"#Desea",
+"#Whales",
+"#Tron",
+"#JustLend"
+]
+},
+{
 "slug": "hyperliquid-fund-holds-50-3m-hype-worth-3-2b",
 "url": "https://lcinsight.net/news/hyperliquids-fee-fund-holds-50-3m-hype-worth-3-2b-and-bought-1-9m-more.html",
 "title": "Hyperliquid's fee fund holds 50.3M HYPE worth $3.2B and bought $1.9M more as HYPE rose 5.7%",
@@ -69,9 +105,9 @@
 },
 {
 "slug": "etf-and-whale-flows-december-16",
-"url": "https://lcinsight.net/news/etf-and-whale-flows-december-16-bitcoin-etfs-lose-110-1m-for-a-fourth.html",
-"title": "ETF & Whale Flows, December 16: Bitcoin ETFs lose $110.1M for a fourth straight outflow day",
-"dek": "U.S. spot bitcoin funds lost $110.1 million on Tuesday in CoinMarketCap's preliminary count, their fourth straight day of outflows. In DeepSea's 24-hour table the biggest whale moves were in stablecoins, and the largest \"sale\" was really a transfer.",
+"url": "https://lcinsight.net/news/etf-and-whale-flows-december-16-bitcoin-etfs-lose-250-8m-a-fourth.html",
+"title": "ETF & Whale Flows, December 16: Bitcoin ETFs lose $250.8M, a fourth straight day of outflows",
+"dek": "U.S. spot bitcoin funds lost a net $250.8 million on Tuesday, December 15, in CoinMarketCap's updated count, their fourth straight day of outflows. In DeepSea's 24-hour table the biggest whale moves were in stablecoins, and the largest \"sale\" was really a transfer.",
 "category": "ETFs",
 "guide": false,
 "hot": true,
@@ -85,11 +121,10 @@
 "#Bitcoin"
 ],
 "x_thread": [
-"🐋 ETF & Whale Flows, December 16: Bitcoin ETFs lose $110.1M for a fourth straight outflow day\n\nU.S. spot bitcoin funds lost $110.1 million on Tuesday in CoinMarketCap's preliminary count, their fourth straight day of outflows.",
-"U.S. spot bitcoin ETFs lost a net $110.1 million on Tuesday, December 15 (preliminary), after $283.4 million on Monday, CoinMarketCap's daily series shows. Ether ETF data for Tuesday is not yet reported.",
+"🐋 ETF & Whale Flows, December 16: Bitcoin ETFs lose $250.8M, a fourth straight day of outflows\n\nU.S. spot bitcoin funds lost a net $250.8 million on Tuesday, December 15, in CoinMarketCap's updated count, their fourth straight day of outflows.",
 "DeepSea's table logs one wallet selling $66.32 million of Falcon Finance's USDf in one trade. Etherscan shows it was a plain transfer of 66.5 million USDf to another wallet, not a sale.",
 "Bitcoin was $44,939, up 1.08% in 24 hours, and ether $1,408.06, up 2.4%, CoinGecko showed at 12:34 a.m. ET.",
-"Full story, with every source 👇\nhttps://lcinsight.net/news/etf-and-whale-flows-december-16-bitcoin-etfs-lose-110-1m-for-a-fourth.html\n#DeepSea #Desea"
+"Full story, with every source 👇\nhttps://lcinsight.net/news/etf-and-whale-flows-december-16-bitcoin-etfs-lose-250-8m-a-fourth.html\n#DeepSea #Desea"
 ]
 },
 {
@@ -4570,56 +4605,6 @@
 "#WorldLibertyFinancial",
 "#Solana",
 "#OnChainData"
-]
-},
-{
-"slug": "usdd-sharks-sold-20m-bought-14-6m-on-tron-peg-held",
-"url": "https://lcinsight.net/news/10-sharks-sold-20-million-of-usdd-in-a-day-and-bought-back-14-6.html",
-"title": "10 sharks sold $20 million of USDD in a day and bought back $14.6 million, but the peg held",
-"dek": "Ten large wallets tracked by DeepSea ended $5.45 million net sellers of the Tron dollar token. Tronscan shows USDD being redeemed and burned the same morning, while the price stayed near $0.999.",
-"category": "Markets",
-"guide": false,
-"hot": true,
-"published": "2026-11-26T06:49:00-05:00",
-"image": "https://lcinsight.net/og/usdd-sharks-sold-20m-bought-14-6m-on-tron-peg-held.jpg",
-"hashtags": [
-"#DeepSea",
-"#Desea",
-"#USDD",
-"#Tron",
-"#Stablecoins"
-],
-"x_thread": [
-"🐋 10 sharks sold $20 million of USDD in a day and bought back $14.6 million, but the peg held\n\nTen large wallets tracked by DeepSea ended $5.45 million net sellers of the Tron dollar token.",
-"Ten shark wallets sold $20,046,440 of USDD on Tron and bought $14,593,708 in 51 trades, in DeepSea's 24-hour table built at 6:36 a.m. ET on November 26, 2026.",
-"That leaves the sharks about $5.45 million net sellers, the biggest net sale of any dollar stablecoin line in the table (the gold tokens PAXG and XAUt are not counted).",
-"USDD traded at $0.9987 on CoinGecko at 6:39 a.m. ET, inside a 24-hour range of $0.9958 to $0.9992.",
-"Full story, with every source 👇\nhttps://lcinsight.net/news/10-sharks-sold-20-million-of-usdd-in-a-day-and-bought-back-14-6.html\n#DeepSea #Desea"
-]
-},
-{
-"slug": "venice-vvv-sharks-traded-23-5m-in-a-day-net-bought-1-68m",
-"url": "https://lcinsight.net/news/sharks-traded-23-5-million-of-venices-vvv-in-a-day-five-times-the-day.html",
-"title": "Sharks traded $23.5 million of Venice's VVV in a day, five times the day before, as it jumped 11%",
-"dek": "Eight large wallets tracked by DeepSea bought $12.58 million of the AI token on Base and sold $10.9 million. One shark we checked on BaseScan added 110,143 VVV since Wednesday.",
-"category": "Markets",
-"guide": false,
-"hot": true,
-"published": "2026-11-26T06:49:00-05:00",
-"image": "https://lcinsight.net/og/venice-vvv-sharks-traded-23-5m-in-a-day-net-bought-1-68m.jpg",
-"hashtags": [
-"#DeepSea",
-"#Desea",
-"#Venice",
-"#VVV",
-"#Sharks"
-],
-"x_thread": [
-"🐋 Sharks traded $23.5 million of Venice's VVV in a day, five times the day before, as it jumped 11%\n\nEight large wallets tracked by DeepSea bought $12.58 million of the AI token on Base and sold $10.9 million.",
-"Eight shark wallets bought $12,575,862 of VVV on Base and sold $10,900,225 in 326 trades, in DeepSea's 24-hour table built at 6:36 a.m. ET on November 26, 2026.",
-"A day earlier, six sharks bought $2.73 million and sold $1.66 million. Buying is up about 4.6 times.",
-"VVV was $27.66 on CoinGecko at 6:39 a.m. ET, up 11.3% in 24 hours, and on CoinGecko's trending list.",
-"Full story, with every source 👇\nhttps://lcinsight.net/news/sharks-traded-23-5-million-of-venices-vvv-in-a-day-five-times-the-day.html\n#DeepSea #Desea"
 ]
 }
 ]
