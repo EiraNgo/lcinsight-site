@@ -151,5 +151,15 @@
    "ch24": 16.673445209900674
   },
   "found": "2026-12-16T06:17:43Z"
+ },
+ {
+  "id": "reg:https://ofac.treasury.gov/recent-actions/20261216",
+  "kind": "regulator",
+  "hint": "US OFAC: Counter Narcotics Designations; Counter Narcotics and North Korea Designations Removals",
+  "source": "https://ofac.treasury.gov/recent-actions/20261216",
+  "data": {
+   "source": "US OFAC"
+  },
+  "found": "2026-12-16T15:45:07Z"
  }
 ]
