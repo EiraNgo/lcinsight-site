@@ -1,5 +1,116 @@
 [
 {
+"slug": "hyperliquid-fund-holds-50-3m-hype-worth-3-2b",
+"url": "https://lcinsight.net/news/hyperliquids-fee-fund-holds-50-3m-hype-worth-3-2b-and-bought-1-9m-more.html",
+"title": "Hyperliquid's fee fund holds 50.3M HYPE worth $3.2B and bought $1.9M more as HYPE rose 5.7%",
+"dek": "Hyperliquid's Assistance Fund automatically turns trading fees into HYPE. It bought 30,573 HYPE in the past day, while open bets on HYPE futures on Hyperliquid reached $1.17 billion, more than ether's.",
+"category": "Markets",
+"guide": false,
+"hot": true,
+"published": "2026-12-16T00:50:00-05:00",
+"image": "https://lcinsight.net/og/hyperliquid-fund-holds-50-3m-hype-worth-3-2b.jpg",
+"hashtags": [
+"#Hyperliquid",
+"#HYPE",
+"#OnChainData",
+"#OpenInterest",
+"#PriceMoves"
+],
+"x_thread": [
+"📈 Hyperliquid's fee fund holds 50.3M HYPE worth $3.2B and bought $1.9M more as HYPE rose 5.7%\n\nHyperliquid's Assistance Fund automatically turns trading fees into HYPE. It bought 30,573 HYPE in the past day, while open bets on HYPE futures on Hyperliquid reached $1.17…",
+"Hyperliquid's Assistance Fund held 50,317,241 HYPE at 12:36 a.m. ET on December 16, worth about $3.2 billion at $63.52, Hyperliquid's API shows.",
+"In the past 24 hours the fund bought 30,573 HYPE for about $1.89 million, an average of $61.76. Over seven days it bought 176,634 HYPE for $10.84 million.",
+"HYPE rose 5.7% in 24 hours to $63.60 on $1.05 billion of trading, CoinGecko shows. Open bets on Hyperliquid's HYPE contract stood at $1.17 billion, ahead of ether's $1.09 billion.",
+"Full story, with every source 👇\nhttps://lcinsight.net/news/hyperliquids-fee-fund-holds-50-3m-hype-worth-3-2b-and-bought-1-9m-more.html\n#Hyperliquid #HYPE"
+]
+},
+{
+"slug": "ledger-signing-bug-bitpanda-1-586-billion-kas-37-million",
+"url": "https://lcinsight.net/news/bitpanda-ledger-bug-let-a-third-party-move-1-586b-kas-about-37-million.html",
+"title": "Bitpanda: Ledger bug let a third party move 1.586B KAS, about $37 million, out of its wallet",
+"dek": "Ledger says a flaw in its device software could expose private keys through old signatures on Bitcoin Taproot, Kaspa and six other apps. Bitpanda says a third party used the flaw to move KAS out of its wallet, and customer balances stay fully credited.",
+"category": "Security",
+"guide": false,
+"hot": true,
+"published": "2026-12-16T00:50:00-05:00",
+"image": "https://lcinsight.net/og/ledger-signing-bug-bitpanda-1-586-billion-kas-37-million.jpg",
+"hashtags": [
+"#Hacks",
+"#Ledger",
+"#Wallets",
+"#Exchanges",
+"#Bitcoin"
+],
+"x_thread": [
+"🚨 Bitpanda: Ledger bug let a third party move 1.586B KAS, about $37 million, out of its wallet\n\nLedger says a flaw in its device software could expose private keys through old signatures on Bitcoin Taproot, Kaspa and six other apps.",
+"Ledger's December 15 report says a random-number flaw in Ledger OS leaked key data on apps using Schnorr signatures, including Bitcoin Taproot and Kaspa. It was reported December 10 and fixed December 11.",
+"On December 12, about 1.586 billion KAS left a Bitpanda wallet in four transactions, about $37 million, DefiLlama's hacks list shows. That is about 5.7% of all KAS in circulation.",
+"Bitpanda says customers' KAS balances stay fully credited. It says the party that moved the coins has stated it acted to protect them and will return them once ownership is verified.",
+"Full story, with every source 👇\nhttps://lcinsight.net/news/bitpanda-ledger-bug-let-a-third-party-move-1-586b-kas-about-37-million.html\n#Hacks #Ledger"
+]
+},
+{
+"slug": "strk-supply-count-up-170-million-after-unlock-price-up-10",
+"url": "https://lcinsight.net/news/coingeckos-strk-supply-count-jumped-170m-after-tuesdays-unlock-43m.html",
+"title": "CoinGecko's STRK supply count jumped 170M after Tuesday's unlock, 43M above the monthly cap",
+"dek": "CoinGecko's count of STRK in circulation rose 2.1% after the December 15 unlock, about 43 million more than Starknet's monthly unlock schedule explains. The price is up 10% in a day, but almost all of that is a rebound from an overnight dip.",
+"category": "Markets",
+"guide": false,
+"hot": false,
+"published": "2026-12-16T00:50:00-05:00",
+"image": "https://lcinsight.net/og/strk-supply-count-up-170-million-after-unlock-price-up-10.jpg",
+"hashtags": [
+"#Starknet",
+"#STRK",
+"#TokenUnlocks",
+"#Layer2",
+"#PriceMoves"
+]
+},
+{
+"slug": "etf-and-whale-flows-december-16",
+"url": "https://lcinsight.net/news/etf-and-whale-flows-december-16-bitcoin-etfs-lose-110-1m-for-a-fourth.html",
+"title": "ETF & Whale Flows, December 16: Bitcoin ETFs lose $110.1M for a fourth straight outflow day",
+"dek": "U.S. spot bitcoin funds lost $110.1 million on Tuesday in CoinMarketCap's preliminary count, their fourth straight day of outflows. In DeepSea's 24-hour table the biggest whale moves were in stablecoins, and the largest \"sale\" was really a transfer.",
+"category": "ETFs",
+"guide": false,
+"hot": true,
+"published": "2026-12-16T00:45:00-05:00",
+"image": "https://lcinsight.net/og/etf-and-whale-flows-december-16.jpg",
+"hashtags": [
+"#DeepSea",
+"#Desea",
+"#ETFWhaleFlows",
+"#ETF",
+"#Bitcoin"
+],
+"x_thread": [
+"🐋 ETF & Whale Flows, December 16: Bitcoin ETFs lose $110.1M for a fourth straight outflow day\n\nU.S. spot bitcoin funds lost $110.1 million on Tuesday in CoinMarketCap's preliminary count, their fourth straight day of outflows.",
+"U.S. spot bitcoin ETFs lost a net $110.1 million on Tuesday, December 15 (preliminary), after $283.4 million on Monday, CoinMarketCap's daily series shows. Ether ETF data for Tuesday is not yet reported.",
+"DeepSea's table logs one wallet selling $66.32 million of Falcon Finance's USDf in one trade. Etherscan shows it was a plain transfer of 66.5 million USDf to another wallet, not a sale.",
+"Bitcoin was $44,939, up 1.08% in 24 hours, and ether $1,408.06, up 2.4%, CoinGecko showed at 12:34 a.m. ET.",
+"Full story, with every source 👇\nhttps://lcinsight.net/news/etf-and-whale-flows-december-16-bitcoin-etfs-lose-110-1m-for-a-fourth.html\n#DeepSea #Desea"
+]
+},
+{
+"slug": "usdf-66-5-million-moved-not-sold-december-16",
+"url": "https://lcinsight.net/news/a-66-3m-usdf-sale-was-a-transfer-with-66-5m-tokens-moved-twice-in.html",
+"title": "A $66.3M USDf \"sale\" was a transfer, with 66.5M tokens moved twice in under 3 minutes",
+"dek": "Etherscan shows the biggest stablecoin \"sale\" in DeepSea's table was a plain transfer of Falcon Finance's USDf, routed through a brand-new wallet to a third one. Nothing came back, and the sender still holds 35.6 million USDf.",
+"category": "Markets",
+"guide": false,
+"hot": false,
+"published": "2026-12-16T00:45:00-05:00",
+"image": "https://lcinsight.net/og/usdf-66-5-million-moved-not-sold-december-16.jpg",
+"hashtags": [
+"#DeepSea",
+"#Desea",
+"#USDf",
+"#FalconFinance",
+"#Stablecoins"
+]
+},
+{
 "slug": "exchanges-took-in-502m-as-bitcoin-fell-deribit-178m",
 "url": "https://lcinsight.net/news/exchanges-took-in-a-net-502-million-as-bitcoin-fell-and-deribit-alone.html",
 "title": "Exchanges took in a net $502 million as bitcoin fell, and Deribit alone got $178 million",
@@ -4509,129 +4620,6 @@
 "A day earlier, six sharks bought $2.73 million and sold $1.66 million. Buying is up about 4.6 times.",
 "VVV was $27.66 on CoinGecko at 6:39 a.m. ET, up 11.3% in 24 hours, and on CoinGecko's trending list.",
 "Full story, with every source 👇\nhttps://lcinsight.net/news/sharks-traded-23-5-million-of-venices-vvv-in-a-day-five-times-the-day.html\n#DeepSea #Desea"
-]
-},
-{
-"slug": "worldcoin-wld-sharks-netted-1-06m-on-optimism-near-record-low",
-"url": "https://lcinsight.net/news/13-sharks-bought-1-34-million-of-worldcoins-wld-in-a-day-five-days.html",
-"title": "13 sharks bought $1.34 million of Worldcoin's WLD in a day, five days after its record low",
-"dek": "Large wallets tracked by DeepSea bought nearly five times as much WLD on Optimism as they sold. The token rose 6.8% but is still down 43% in a month.",
-"category": "Markets",
-"guide": false,
-"hot": true,
-"published": "2026-11-26T06:49:00-05:00",
-"image": "https://lcinsight.net/og/worldcoin-wld-sharks-netted-1-06m-on-optimism-near-record-low.jpg",
-"hashtags": [
-"#DeepSea",
-"#Desea",
-"#Worldcoin",
-"#WLD",
-"#Optimism"
-],
-"x_thread": [
-"🐋 13 sharks bought $1.34 million of Worldcoin's WLD in a day, five days after its record low\n\nLarge wallets tracked by DeepSea bought nearly five times as much WLD on Optimism as they sold. The token rose 6.8% but is still down 43% in a month.",
-"Thirteen shark wallets bought $1,339,787 of WLD on Optimism and sold $278,755 in 77 trades, in DeepSea's 24-hour table built at 6:36 a.m. ET on November 26, 2026.",
-"That is about $1.06 million net bought. WLD was $0.2439 on CoinGecko at 6:39 a.m. ET, up 6.8% in 24 hours.",
-"WLD set a record low of $0.2107 on November 21, CoinGecko data show, and is down 43.4% over 30 days.",
-"Full story, with every source 👇\nhttps://lcinsight.net/news/13-sharks-bought-1-34-million-of-worldcoins-wld-in-a-day-five-days.html\n#DeepSea #Desea"
-]
-},
-{
-"slug": "binance-hack-wallet-6-6m-sale-logged-no-tx-since-oct-31",
-"url": "https://lcinsight.net/news/binance-hack-wallet-logged-a-6-6-million-sale-but-has-signed-nothing.html",
-"title": "Binance hack wallet logged a $6.6 million 'sale' but has signed nothing since October 31",
-"dek": "DeepSea logged one $6.61 million sale by the wallet Etherscan labels \"Binance Hot Wallet Exploiter 2\". Etherscan shows it still holds $2.08 billion of tokens and has signed no transaction in 25 days.",
-"category": "Security",
-"guide": false,
-"hot": true,
-"published": "2026-11-26T01:10:00-05:00",
-"image": "https://lcinsight.net/og/binance-hack-wallet-6-6m-sale-logged-no-tx-since-oct-31.jpg",
-"hashtags": [
-"#DeepSea",
-"#Desea",
-"#Binance",
-"#Hacks",
-"#NorthKorea"
-],
-"x_thread": [
-"🚨 Binance hack wallet logged a $6.6 million 'sale' but has signed nothing since October 31\n\nDeepSea logged one $6.61 million sale by the wallet Etherscan labels \"Binance Hot Wallet Exploiter 2\".",
-"Etherscan shows the wallet's last outgoing transaction was about 25 days ago, around October 31. Everything since is incoming dust.",
-"The wallet still holds $2.08 billion of tokens on Ethereum, including 1.18 billion USDT, 823 million USDC and $45.2 million of tokenized gold.",
-"Full story, with every source 👇\nhttps://lcinsight.net/news/binance-hack-wallet-logged-a-6-6-million-sale-but-has-signed-nothing.html\n#DeepSea #Desea"
-]
-},
-{
-"slug": "paxg-sharks-sold-7-14m-day-after-buying-gold-bounced",
-"url": "https://lcinsight.net/news/shark-wallets-sold-7-14-million-of-gold-token-paxg-as-it-bounced-1-8.html",
-"title": "Shark wallets sold $7.14 million of gold token PAXG as it bounced 1.8%, a day after buying",
-"dek": "On Tuesday, two shark wallets bought PAXG as it fell. In the latest 24 hours, four sold $7.14 million of the gold token and bought back only $0.53 million.",
-"category": "AI & RWA",
-"guide": false,
-"hot": true,
-"published": "2026-11-26T01:05:00-05:00",
-"image": "https://lcinsight.net/og/paxg-sharks-sold-7-14m-day-after-buying-gold-bounced.jpg",
-"hashtags": [
-"#DeepSea",
-"#Desea",
-"#PAXGold",
-"#Gold",
-"#Sharks"
-],
-"x_thread": [
-"🐋 Shark wallets sold $7.14 million of gold token PAXG as it bounced 1.8%, a day after buying\n\nOn Tuesday, two shark wallets bought PAXG as it fell. In the latest 24 hours, four sold $7.14 million of the gold token and bought back only $0.53 million.",
-"Four shark wallets sold $7.14 million of PAXG, the gold-backed token, and bought $0.53 million in DeepSea's 24-hour table at 12:35 a.m. ET on November 26.",
-"That is a flip from one day earlier, when two sharks bought $1.41 million as PAXG fell 3.2%.",
-"PAXG traded at $3,586.58 on CoinGecko, up 1.8% in 24 hours but still 36% below its January 28 record of $5,619.09.",
-"Full story, with every source 👇\nhttps://lcinsight.net/news/shark-wallets-sold-7-14-million-of-gold-token-paxg-as-it-bounced-1-8.html\n#DeepSea #Desea"
-]
-},
-{
-"slug": "etf-whale-flows-november-26-bitcoin-etf-outflows-2-23-billion",
-"url": "https://lcinsight.net/news/etf-and-whale-flows-november-26-bitcoin-etf-outflows-hit-seven.html",
-"title": "ETF & Whale Flows, November 26: bitcoin ETF outflows hit seven straight days, $2.56 billion",
-"dek": "A net $451.6 million left U.S. spot bitcoin funds on Wednesday, November 25, in CoinMarketCap's final figures, the seventh outflow day in a row. On chain, a $41.1 million wstETH \"buy\" in DeepSea's table was a plain transfer on Etherscan.",
-"category": "ETFs",
-"guide": false,
-"hot": true,
-"published": "2026-11-26T01:00:00-05:00",
-"image": "https://lcinsight.net/og/etf-whale-flows-november-26-bitcoin-etf-outflows-2-23-billion.jpg",
-"hashtags": [
-"#DeepSea",
-"#Desea",
-"#ETFWhaleFlows",
-"#ETF",
-"#Bitcoin"
-],
-"x_thread": [
-"🐋 ETF & Whale Flows, November 26: bitcoin ETF outflows hit seven straight days, $2.56 billion\n\nA net $451.6 million left U.S. spot bitcoin funds on Wednesday, November 25, in CoinMarketCap's final figures, the seventh outflow day in a row.",
-"Seven straight outflow days since November 17 add up to $2.56 billion. Ether ETFs lost $68.5 million on Wednesday, their eighth outflow day in a row.",
-"DeepSea logged a $41.1 million wstETH buy by one shark wallet. Etherscan shows a single transfer of 20,000 wstETH out of that wallet, with no swap.",
-"Full story, with every source 👇\nhttps://lcinsight.net/news/etf-and-whale-flows-november-26-bitcoin-etf-outflows-hit-seven.html\n#DeepSea #Desea"
-]
-},
-{
-"slug": "rumor-vs-record-bitcoin-61000-rebound-etf-outflows-day-seven",
-"url": "https://lcinsight.net/news/rumor-vs-record-bitcoin-bounced-6-6-percent-to-61-097-but-etf-outflows.html",
-"title": "Rumor vs record: bitcoin bounced 6.6% to $61,097, but ETF outflows hit a seventh day",
-"dek": "Bitcoin touched $61,097 on Wednesday evening and ether briefly passed $1,700. U.S. spot bitcoin ETFs still logged a seventh straight day of outflows. We checked five viral claims.",
-"category": "Markets",
-"guide": false,
-"hot": true,
-"published": "2026-11-26T01:00:00-05:00",
-"image": "https://lcinsight.net/og/rumor-vs-record-bitcoin-61000-rebound-etf-outflows-day-seven.jpg",
-"hashtags": [
-"#RumorCheck",
-"#Bitcoin",
-"#Ethereum",
-"#ETF",
-"#Hacks"
-],
-"x_thread": [
-"🏦 Rumor vs record: bitcoin bounced 6.6% to $61,097, but ETF outflows hit a seventh day\n\nBitcoin touched $61,097 on Wednesday evening and ether briefly passed $1,700. U.S. spot bitcoin ETFs still logged a seventh straight day of outflows. We checked five viral claims.",
-"CoinGecko's five-minute data show bitcoin rose from $57,316 at 9:45 a.m. ET on November 25 to $61,097 at 7:20 p.m. ET, a 6.6% swing. It was at $60,837 at 12:45 a.m. ET Thursday, up 3.2% in 24 hours.",
-"CoinMarketCap shows a preliminary $121.9 million outflow from U.S. spot bitcoin ETFs on November 25, the seventh straight outflow day since November 17, for about $2.23 billion in total.",
-"Ether first topped $1,700 at 7:15 p.m. ET and peaked at $1,710 at 7:20 p.m. It hovered just above and below that line until midnight and was at $1,696 at 12:45 a.m. ET.",
-"Full story, with every source 👇\nhttps://lcinsight.net/news/rumor-vs-record-bitcoin-bounced-6-6-percent-to-61-097-but-etf-outflows.html\n#RumorCheck #Bitcoin"
 ]
 }
 ]
