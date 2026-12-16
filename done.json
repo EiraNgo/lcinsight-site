@@ -403,5 +403,6 @@
  "reg:https://occ.gov/GENIUS",
  "reg:https://www.occ.gov/news-issuances/news-releases/2026/nr-occ-2026-115.html",
  "reg:https://www.occ.gov/news-issuances/bulletins/2026/bulletin-2026-64.html",
- "trend:pons:20261216"
+ "trend:pons:20261216",
+ "reg:https://ofac.treasury.gov/recent-actions/20261216"
 ]
