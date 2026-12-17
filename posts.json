@@ -1,5 +1,29 @@
 [
 {
+"slug": "initia-3-5-million-exploit-third-incident-since-october",
+"url": "https://lcinsight.net/news/initia-hit-by-3-5-million-exploit-its-third-security-incident-since.html",
+"title": "Initia hit by $3.5 million exploit, its third security incident since October",
+"dek": "DefiLlama logged a $3.5 million exploit on Initia on December 16, 2026, through a MoveVM flaw that let transactions pose as any on-chain address. It is the chain's third security incident in less than two months.",
+"category": "Security",
+"guide": false,
+"hot": true,
+"published": "2026-12-16T19:45:00-05:00",
+"image": "https://lcinsight.net/og/initia-3-5-million-exploit-third-incident-since-october.jpg",
+"hashtags": [
+"#Initia",
+"#Hacks",
+"#DefiLlama",
+"#Exploits"
+],
+"x_thread": [
+"🚨 Initia hit by $3.5 million exploit, its third security incident since October\n\nDefiLlama logged a $3.5 million exploit on Initia on December 16, 2026, through a MoveVM flaw that let transactions pose as any on-chain address.",
+"DefiLlama's hacks list shows Initia lost about $3.5 million on December 16, 2026, classed as Access Control with the technique Caller Impersonation.",
+"DefiLlama's summary says a MoveVM vulnerability let unauthorized transactions impersonate arbitrary on-chain addresses.",
+"Initia's own posts show two earlier incidents: a MoveVM script caching bug on October 23 and unauthorized escrow transfers that led to a chain halt on November 10.",
+"Full story, with every source 👇\nhttps://lcinsight.net/news/initia-hit-by-3-5-million-exploit-its-third-security-incident-since.html\n#Initia #Hacks"
+]
+},
+{
 "slug": "six-defi-hacks-in-three-days-1-01-million-december-16",
 "url": "https://lcinsight.net/news/six-defi-hacks-in-three-days-took-1-01-million-and-three-hit-old.html",
 "title": "Six DeFi hacks in three days took $1.01 million, and three hit old contracts",
@@ -4587,24 +4611,6 @@
 "That is the seventh outflow day in a row. Since November 17, $2.56 billion has left the funds.",
 "Ether funds shed $68.5 million on Wednesday. That makes eight outflow days in a row, worth $403.4 million.",
 "Full story, with every source 👇\nhttps://lcinsight.net/news/bitcoin-etfs-lost-451-6-million-wednesday-the-seventh-straight-outflow.html\n#ETF #Bitcoin"
-]
-},
-{
-"slug": "usd1-shrank-1-04b-in-23-days-solana-ethereum-defillama",
-"url": "https://lcinsight.net/news/world-libertys-usd1-shrank-1-04-billion-in-23-days-most-of-it-on.html",
-"title": "World Liberty's USD1 shrank $1.04 billion in 23 days, most of it on Solana and Ethereum",
-"dek": "DefiLlama data show the dollar stablecoin fell from $3.89 billion on November 3 to $2.85 billion, a 26.7% drop, while its price stayed at $1. The shrinking stopped on November 23.",
-"category": "Markets",
-"guide": false,
-"hot": false,
-"published": "2026-11-26T06:49:00-05:00",
-"image": "https://lcinsight.net/og/usd1-shrank-1-04b-in-23-days-solana-ethereum-defillama.jpg",
-"hashtags": [
-"#Stablecoins",
-"#USD1",
-"#WorldLibertyFinancial",
-"#Solana",
-"#OnChainData"
 ]
 }
 ]
