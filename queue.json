@@ -155,5 +155,15 @@
    "ch24": 107.20363479545748
   },
   "found": "2026-12-17T02:44:17Z"
+ },
+ {
+  "id": "trend:genlayer:20261217",
+  "kind": "trending",
+  "hint": "GenLayer (GEN) trending #2 on CoinGecko, +15.7% 24h",
+  "source": "https://www.coingecko.com/en/coins/genlayer",
+  "data": {
+   "ch24": 15.692030140957721
+  },
+  "found": "2026-12-17T04:13:42Z"
  }
 ]
