@@ -1,5 +1,30 @@
 [
 {
+"slug": "ethena-ena-up-21-percent-worldcoin-wld-18-percent-ether-rally",
+"url": "https://lcinsight.net/news/ethenas-ena-jumps-21-percent-and-worldcoins-wld-18-percent-as-ether.html",
+"title": "Ethena's ENA jumps 21% and Worldcoin's WLD 18% as ether climbs 14%",
+"dek": "Both tokens rose with a broad crypto rally on Thursday. ENA beat ether's gain and is on CoinGecko's trending list. WLD is now about 31% above the record low it hit on December 4.",
+"category": "Markets",
+"guide": false,
+"hot": true,
+"published": "2026-12-17T12:40:00-05:00",
+"image": "https://lcinsight.net/og/ethena-ena-up-21-percent-worldcoin-wld-18-percent-ether-rally.jpg",
+"hashtags": [
+"#Ethena",
+"#ENA",
+"#Worldcoin",
+"#WLD",
+"#PriceMoves"
+],
+"x_thread": [
+"📈 Ethena's ENA jumps 21% and Worldcoin's WLD 18% as ether climbs 14%\n\nBoth tokens rose with a broad crypto rally on Thursday. ENA beat ether's gain and is on CoinGecko's trending list. WLD is now about 31% above the record low it hit on December 4.",
+"ENA traded at about $0.1178 at 12:18 p.m. ET on December 17, 2026, up about 21.3% in 24 hours, per CoinGecko.",
+"WLD traded at about $0.2296, up about 18.0% in 24 hours, with most of the day's jump between 7 a.m. and 10 a.m. ET.",
+"Ether rose about 13.7% to $1,494.36 and bitcoin about 7.4% to $46,091 over the same 24 hours.",
+"Full story, with every source 👇\nhttps://lcinsight.net/news/ethenas-ena-jumps-21-percent-and-worldcoins-wld-18-percent-as-ether.html\n#Ethena #ENA"
+]
+},
+{
 "slug": "bitcoin-fear-index-below-10-for-14-days-funding-positive",
 "url": "https://lcinsight.net/news/bitcoin-fear-index-stuck-below-10-for-14-days-yet-futures-traders-pay.html",
 "title": "Bitcoin fear index stuck below 10 for 14 days, yet futures traders pay to stay long",
@@ -4572,30 +4597,6 @@
 "It then sat at 174,016,325,503 USDT through 6:46 a.m. ET Friday. CoinMarketCap shows the same figure.",
 "Shark wallets bought $73,975,468 of Ripple's RLUSD and sold $48,758,106 in 24 hours, DeepSea's table built at 6:35 a.m. ET Friday shows, while RLUSD's supply slipped 0.47%.",
 "Full story, with every source 👇\nhttps://lcinsight.net/news/usdts-supply-fell-822-million-in-one-hour-wednesday-then-sat-still-for.html\n#DeepSea #Desea"
-]
-},
-{
-"slug": "chainflip-hack-12-6m-stolen-validator-key-shares-flip-down-60",
-"url": "https://lcinsight.net/news/chainflip-attacker-stole-validator-key-shares-and-drained-12-6-million.html",
-"title": "Chainflip attacker stole validator key shares and drained $12.6 million. FLIP is down 64%",
-"dek": "Chainflip's own incident report says an attacker registered a validator the day before the theft, used a bug in third-party networking code to pull key shares off validator machines, and drained \"effectively the entire vault balance\": 133.3 BTC, 520.2 ETH and $4 million in stablecoins. Swaps are still paused.",
-"category": "Security",
-"guide": false,
-"hot": true,
-"published": "2026-11-27T06:45:00-05:00",
-"image": "https://lcinsight.net/og/chainflip-hack-12-6m-stolen-validator-key-shares-flip-down-60.jpg",
-"hashtags": [
-"#Hacks",
-"#Chainflip",
-"#Bridges",
-"#Bitcoin",
-"#Ethereum"
-],
-"x_thread": [
-"🚨 Chainflip attacker stole validator key shares and drained $12.6 million. FLIP is down 64%\n\nChainflip's own incident report says an attacker registered a validator the day before the theft, used a bug in third-party networking code to pull key shares off validator…",
-"About $12.6 million left Chainflip's Bitcoin and Ethereum vaults on November 21, 2026: 133.34 BTC, 520.22 ETH, 3,249,631 USDC and 758,141 USDT, Chainflip's incident report says.",
-"FLIP fell from $0.483 on November 21 to $0.175 at 12:49 a.m. ET on November 28, a 64% drop, in CoinGecko's hourly data.",
-"Full story, with every source 👇\nhttps://lcinsight.net/news/chainflip-attacker-stole-validator-key-shares-and-drained-12-6-million.html\n#Hacks #Chainflip"
 ]
 }
 ]
