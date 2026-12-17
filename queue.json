@@ -1,35 +1,5 @@
 [
  {
-  "id": "trend:evaa-protocol:20261213",
-  "kind": "trending",
-  "hint": "EVAA Protocol (EVAA) trending #3 on CoinGecko, -16.2% 24h",
-  "source": "https://www.coingecko.com/en/coins/evaa-protocol",
-  "data": {
-   "ch24": -16.16456121985336
-  },
-  "found": "2026-12-13T19:41:15Z"
- },
- {
-  "id": "trend:pi-network:20261213",
-  "kind": "trending",
-  "hint": "Pi Network (PI) trending #3 on CoinGecko, +17.7% 24h",
-  "source": "https://www.coingecko.com/en/coins/pi-network",
-  "data": {
-   "ch24": 17.660787083698978
-  },
-  "found": "2026-12-13T20:36:53Z"
- },
- {
-  "id": "trend:taiko:20261214",
-  "kind": "trending",
-  "hint": "Taiko (TAIKO) trending #2 on CoinGecko, +127.5% 24h",
-  "source": "https://www.coingecko.com/en/coins/taiko",
-  "data": {
-   "ch24": 127.50867497053571
-  },
-  "found": "2026-12-14T00:30:21Z"
- },
- {
   "id": "price:rain:20261214:up",
   "kind": "price",
   "hint": "Rain (RAIN) +12.8% in 1h, +7.3% in 24h, now $0.00189077",
@@ -175,5 +145,15 @@
    "technique": "Caller Impersonation"
   },
   "found": "2026-12-16T19:02:57Z"
+ },
+ {
+  "id": "trend:notcoin:20261217",
+  "kind": "trending",
+  "hint": "Notcoin (NOT) trending #2 on CoinGecko, +107.2% 24h",
+  "source": "https://www.coingecko.com/en/coins/notcoin",
+  "data": {
+   "ch24": 107.20363479545748
+  },
+  "found": "2026-12-17T02:44:17Z"
  }
 ]
