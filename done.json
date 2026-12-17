@@ -405,5 +405,6 @@
  "reg:https://www.occ.gov/news-issuances/bulletins/2026/bulletin-2026-64.html",
  "trend:pons:20261216",
  "reg:https://ofac.treasury.gov/recent-actions/20261216",
- "hack:Initia:1797379200"
+ "hack:Initia:1797379200",
+ "trend:notcoin:20261217"
 ]
