@@ -175,5 +175,15 @@
    "ch24": 18.979943965746262
   },
   "found": "2026-12-17T16:13:35Z"
+ },
+ {
+  "id": "trend:velo:20261217",
+  "kind": "trending",
+  "hint": "Velo (VELO) trending #3 on CoinGecko, -31.3% 24h",
+  "source": "https://www.coingecko.com/en/coins/velo",
+  "data": {
+   "ch24": -31.261672184310243
+  },
+  "found": "2026-12-17T23:42:09Z"
  }
 ]
