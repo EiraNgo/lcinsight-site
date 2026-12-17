@@ -165,5 +165,15 @@
    "mcap_rank": 68
   },
   "found": "2026-12-17T16:02:15Z"
+ },
+ {
+  "id": "trend:ethena:20261217",
+  "kind": "trending",
+  "hint": "Ethena (ENA) trending #3 on CoinGecko, +19.0% 24h",
+  "source": "https://www.coingecko.com/en/coins/ethena",
+  "data": {
+   "ch24": 18.979943965746262
+  },
+  "found": "2026-12-17T16:13:35Z"
  }
 ]
