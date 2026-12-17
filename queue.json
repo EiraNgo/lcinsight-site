@@ -1,15 +1,5 @@
 [
  {
-  "id": "reg:https://www.occ.gov/topics/charters-and-licensing/digital-assets-licensing-applications/index-digital-assets-licensing-applications.html",
-  "kind": "regulator",
-  "hint": "US OCC: Digital Assets Licensing Applications",
-  "source": "https://www.occ.gov/topics/charters-and-licensing/digital-assets-licensing-applications/index-digital-assets-licensing-applications.html",
-  "data": {
-   "source": "US OCC"
-  },
-  "found": "2026-12-14T12:25:25Z"
- },
- {
   "id": "reg:https://www.justice.gov/opa/pr/us-and-foreign-partners-disrupt-one-worlds-largest-ransomware-networks",
   "kind": "regulator",
   "hint": "US DOJ: U.S. and Foreign Partners Disrupt One of the World\u2019s Largest Ransomware Networks The Justice Department announced today a coordinated disruption conducted in concert with 12 other international law en",
@@ -162,5 +152,18 @@
    "source": "US Federal Register"
   },
   "found": "2026-12-17T11:24:31Z"
+ },
+ {
+  "id": "price:worldcoin-wld:20261217:down",
+  "kind": "price",
+  "hint": "Worldcoin (WLD) -0.8% in 1h, +27.7% in 24h, now $0.236263",
+  "source": "https://www.coingecko.com/en/coins/worldcoin-wld",
+  "data": {
+   "h1": -0.7669,
+   "h24": 27.67706,
+   "price": 0.236263,
+   "mcap_rank": 68
+  },
+  "found": "2026-12-17T16:02:15Z"
  }
 ]
