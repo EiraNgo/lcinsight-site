@@ -1,18 +1,5 @@
 [
  {
-  "id": "price:rain:20261214:up",
-  "kind": "price",
-  "hint": "Rain (RAIN) +12.8% in 1h, +7.3% in 24h, now $0.00189077",
-  "source": "https://www.coingecko.com/en/coins/rain",
-  "data": {
-   "h1": 12.832,
-   "h24": 7.322,
-   "price": 0.00189077,
-   "mcap_rank": 54
-  },
-  "found": "2026-12-14T11:06:32Z"
- },
- {
   "id": "reg:https://www.occ.gov/topics/charters-and-licensing/digital-assets-licensing-applications/index-digital-assets-licensing-applications.html",
   "kind": "regulator",
   "hint": "US OCC: Digital Assets Licensing Applications",
@@ -165,5 +152,15 @@
    "ch24": 15.692030140957721
   },
   "found": "2026-12-17T04:13:42Z"
+ },
+ {
+  "id": "reg:https://www.federalregister.gov/documents/2026/12/17/2026-25711/broker-dealer-financial-responsibility-rules-as-applied-to-tokenized-securities-and-non-security",
+  "kind": "regulator",
+  "hint": "US Federal Register: Broker-Dealer Financial Responsibility Rules as Applied to Tokenized Securities and Non-Security Crypto Assets",
+  "source": "https://www.federalregister.gov/documents/2026/12/17/2026-25711/broker-dealer-financial-responsibility-rules-as-applied-to-tokenized-securities-and-non-security",
+  "data": {
+   "source": "US Federal Register"
+  },
+  "found": "2026-12-17T11:24:31Z"
  }
 ]
