@@ -1,5 +1,72 @@
 [
 {
+"slug": "bitcoin-fear-index-below-10-for-14-days-funding-positive",
+"url": "https://lcinsight.net/news/bitcoin-fear-index-stuck-below-10-for-14-days-yet-futures-traders-pay.html",
+"title": "Bitcoin fear index stuck below 10 for 14 days, yet futures traders pay to stay long",
+"dek": "The Crypto Fear & Greed Index read 8 on Thursday, its 14th straight day in single digits. Yet bitcoin funding on Hyperliquid and OKX is positive again, and OKX's open bets on bitcoin contracts are 27% smaller than on December 3.",
+"category": "Markets",
+"guide": false,
+"hot": false,
+"published": "2026-12-17T07:00:00-05:00",
+"image": "https://lcinsight.net/og/bitcoin-fear-index-below-10-for-14-days-funding-positive.jpg",
+"hashtags": [
+"#Bitcoin",
+"#FearAndGreed",
+"#PerpetualFutures",
+"#OpenInterest",
+"#Hyperliquid"
+]
+},
+{
+"slug": "etf-and-whale-flows-december-17",
+"url": "https://lcinsight.net/news/etf-and-whale-flows-december-17-bitcoin-etfs-shed-1-05b-in-five-days.html",
+"title": "ETF & Whale Flows, December 17: Bitcoin ETFs shed $1.05B in five days as price bounces 4%",
+"dek": "Investors pulled a net $281.6 million from U.S. spot bitcoin ETFs on Wednesday, December 16, the fifth straight day of outflows and $1.05 billion in all, CoinMarketCap data shows. Bitcoin still rose 4.0% in 24 hours. In DeepSea's whale table, sharks were net buyers of Ripple's RLUSD and net sellers of USDD.",
+"category": "ETFs",
+"guide": false,
+"hot": true,
+"published": "2026-12-17T06:55:00-05:00",
+"image": "https://lcinsight.net/og/etf-and-whale-flows-december-17.jpg",
+"hashtags": [
+"#DeepSea",
+"#Desea",
+"#ETFWhaleFlows",
+"#ETF",
+"#Bitcoin"
+],
+"x_thread": [
+"🐋 ETF & Whale Flows, December 17: Bitcoin ETFs shed $1.05B in five days as price bounces 4%\n\nInvestors pulled a net $281.6 million from U.S. spot bitcoin ETFs on Wednesday, December 16, the fifth straight day of outflows and $1.05 billion in all, CoinMarketCap data…",
+"Spot ether ETFs lost a net $12.0 million on Wednesday after a $14.0 million inflow on Tuesday. CoinGecko had bitcoin at $45,660 and ether at $1,428.97 at 6:35 a.m. ET, both up 4.0% in 24 hours.",
+"DeepSea's 24-hour table shows three shark wallets net buying about $7.2 million of Ripple's RLUSD and five net selling about $20.7 million of USDD on Tron.",
+"Full story, with every source 👇\nhttps://lcinsight.net/news/etf-and-whale-flows-december-17-bitcoin-etfs-shed-1-05b-in-five-days.html\n#DeepSea #Desea"
+]
+},
+{
+"slug": "pepe-sharks-sold-6-44m-bought-5-49m-price-up-5-7-percent",
+"url": "https://lcinsight.net/news/pepe-rose-5-7-percent-as-three-shark-wallets-sold-6-44-million-952-000.html",
+"title": "PEPE rose 5.7% as three shark wallets sold $6.44 million, $952,000 more than they bought",
+"dek": "DeepSea's 24-hour table shows three large wallets selling $6.44 million of PEPE and buying $5.49 million, a turn from net buying on Monday. In the last hour, one wallet was buying again.",
+"category": "Markets",
+"guide": false,
+"hot": true,
+"published": "2026-12-17T06:55:00-05:00",
+"image": "https://lcinsight.net/og/pepe-sharks-sold-6-44m-bought-5-49m-price-up-5-7-percent.jpg",
+"hashtags": [
+"#DeepSea",
+"#Desea",
+"#PEPE",
+"#MemeCoins",
+"#Sharks"
+],
+"x_thread": [
+"🐋 PEPE rose 5.7% as three shark wallets sold $6.44 million, $952,000 more than they bought\n\nDeepSea's 24-hour table shows three large wallets selling $6.44 million of PEPE and buying $5.49 million, a turn from net buying on Monday.",
+"Three shark wallets sold $6.44 million of PEPE on Ethereum and bought $5.49 million in the 24 hours to 6:40 a.m. ET on December 17, DeepSea data shows.",
+"The price went the other way. CoinGecko put PEPE at $0.00000377 at 6:36 a.m. ET, up 5.7% in 24 hours.",
+"In the last hour of the window, one shark wallet bought $184,271 of PEPE and sold $19,476. On Monday, two shark wallets had bought $3.9 million in a day.",
+"Full story, with every source 👇\nhttps://lcinsight.net/news/pepe-rose-5-7-percent-as-three-shark-wallets-sold-6-44-million-952-000.html\n#DeepSea #Desea"
+]
+},
+{
 "slug": "genlayer-gen-up-43-percent-from-low-two-days-after-launch",
 "url": "https://lcinsight.net/news/genlayers-gen-climbs-43-percent-off-wednesdays-low-two-days-after-its.html",
 "title": "GenLayer's GEN climbs 43% off Wednesday's low, two days after its first trade",
@@ -4529,81 +4596,6 @@
 "About $12.6 million left Chainflip's Bitcoin and Ethereum vaults on November 21, 2026: 133.34 BTC, 520.22 ETH, 3,249,631 USDC and 758,141 USDT, Chainflip's incident report says.",
 "FLIP fell from $0.483 on November 21 to $0.175 at 12:49 a.m. ET on November 28, a 64% drop, in CoinGecko's hourly data.",
 "Full story, with every source 👇\nhttps://lcinsight.net/news/chainflip-attacker-stole-validator-key-shares-and-drained-12-6-million.html\n#Hacks #Chainflip"
-]
-},
-{
-"slug": "quant-qnt-shark-logged-8-7m-sale-in-one-trade-price-held",
-"url": "https://lcinsight.net/news/one-shark-logged-an-8-73-million-qnt-sale-in-one-trade-and-quants.html",
-"title": "One shark logged an $8.73 million QNT sale in one trade, and Quant's price held at $150.78",
-"dek": "DeepSea's tables show sharks sold $9.13 million of QNT in a day, almost all of it in one $8.73 million trade early Friday. Quant still rose 1.8% to $150.78.",
-"category": "Markets",
-"guide": false,
-"hot": true,
-"published": "2026-11-27T06:45:00-05:00",
-"image": "https://lcinsight.net/og/quant-qnt-shark-logged-8-7m-sale-in-one-trade-price-held.jpg",
-"hashtags": [
-"#DeepSea",
-"#Desea",
-"#Quant",
-"#QNT",
-"#Sharks"
-],
-"x_thread": [
-"🐋 One shark logged an $8.73 million QNT sale in one trade, and Quant's price held at $150.78\n\nDeepSea's tables show sharks sold $9.13 million of QNT in a day, almost all of it in one $8.73 million trade early Friday. Quant still rose 1.8% to $150.78.",
-"Shark wallets sold $9,131,040 of Quant's QNT on Ethereum and bought $205,304 in 24 hours, DeepSea's flow table built at 6:35 a.m. ET on November 27, 2026 shows.",
-"One wallet accounts for almost all of it: DeepSea's hourly table logged a single $8,734,506 sell shortly before 6:30 a.m. ET. The wallet's DeepSea page shows it as 58.2K QNT, worth $8.78 million at a slightly different moment.",
-"QNT was $150.78 at 6:35 a.m. ET on CoinGecko, up 1.8% in 24 hours. It was also $150.78 at 6 a.m. ET, before the sale, so the price did not drop on the trade.",
-"Full story, with every source 👇\nhttps://lcinsight.net/news/one-shark-logged-an-8-73-million-qnt-sale-in-one-trade-and-quants.html\n#DeepSea #Desea"
-]
-},
-{
-"slug": "pons-up-22-percent-in-a-day-still-89-percent-below-september-record",
-"url": "https://lcinsight.net/news/pons-jumps-22-percent-overnight-to-no-2-on-coingecko-trending-still-89.html",
-"title": "Pons jumps 22% overnight to No. 2 on CoinGecko trending, still 89% below its September record",
-"dek": "PONS, a token on Robinhood Chain, climbed from about $0.087 on Thursday evening to about $0.108 early Friday. South Korea's Upbit was its busiest market. The rally barely dents a slide of more than 60% over the past month.",
-"category": "Markets",
-"guide": false,
-"hot": true,
-"published": "2026-11-27T04:20:00-05:00",
-"image": "https://lcinsight.net/og/pons-up-22-percent-in-a-day-still-89-percent-below-september-record.jpg",
-"hashtags": [
-"#Pons",
-"#PONS",
-"#RobinhoodChain",
-"#Upbit",
-"#PriceMoves"
-],
-"x_thread": [
-"📈 Pons jumps 22% overnight to No. 2 on CoinGecko trending, still 89% below its September record\n\nPONS, a token on Robinhood Chain, climbed from about $0.087 on Thursday evening to about $0.108 early Friday. South Korea's Upbit was its busiest market.",
-"CoinGecko shows Pons (PONS) at about $0.108 at 4:01 a.m. ET on November 27, 2026, up 22.1% in 24 hours. It is No. 2 on CoinGecko's trending list.",
-"Most of the move came overnight: PONS traded near $0.087 at 7 p.m. ET on Thursday and passed $0.105 by 2 a.m. ET on Friday. Bitcoin rose 1.4% and ether 1.8% over the same 24 hours.",
-"PONS is still 88.9% below its record of about $0.971 from September 5 and down 62.3% over 30 days. Upbit's Korean won market handled about $7.4 million of the $27.9 million traded in a day.",
-"Full story, with every source 👇\nhttps://lcinsight.net/news/pons-jumps-22-percent-overnight-to-no-2-on-coingecko-trending-still-89.html\n#Pons #PONS"
-]
-},
-{
-"slug": "hype-bets-hit-648m-on-hyperliquid-up-109m-in-two-days",
-"url": "https://lcinsight.net/news/hype-rose-6-percent-to-66-as-its-hyperliquid-bets-grew-109-million-in.html",
-"title": "HYPE rose 6% to $66 as its Hyperliquid bets grew $109 million in two days to $648 million",
-"dek": "HYPE climbed 11.5% from Thursday's low while bitcoin gained 1.3%. Open bets on its own exchange now lead ether's by $65 million, CoinGecko's derivatives data show.",
-"category": "Markets",
-"guide": false,
-"hot": true,
-"published": "2026-11-27T01:25:00-05:00",
-"image": "https://lcinsight.net/og/hype-bets-hit-648m-on-hyperliquid-up-109m-in-two-days.jpg",
-"hashtags": [
-"#Hyperliquid",
-"#HYPE",
-"#OpenInterest",
-"#PerpetualFutures",
-"#PriceMoves"
-],
-"x_thread": [
-"📈 HYPE rose 6% to $66 as its Hyperliquid bets grew $109 million in two days to $648 million\n\nHYPE climbed 11.5% from Thursday's low while bitcoin gained 1.3%. Open bets on its own exchange now lead ether's by $65 million, CoinGecko's derivatives data show.",
-"HYPE traded at $65.93 at 12:35 a.m. ET on November 27, up 6.3% in 24 hours. Bitcoin rose 1.3% and ether 2.6%, CoinGecko shows.",
-"Open bets on Hyperliquid's HYPE-USD contract reached $648.0 million, up from $539.3 million on November 25, second only to bitcoin's $1.06 billion.",
-"Counted in tokens, those bets grew about 7%, to roughly 9.8 million HYPE, so new positions, not only the higher price, drove the rise.",
-"Full story, with every source 👇\nhttps://lcinsight.net/news/hype-rose-6-percent-to-66-as-its-hyperliquid-bets-grew-109-million-in.html\n#Hyperliquid #HYPE"
 ]
 }
 ]
