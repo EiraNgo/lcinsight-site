@@ -225,5 +225,15 @@
    "source": "US SEC EDGAR 424B"
   },
   "found": "2026-12-18T20:01:02Z"
+ },
+ {
+  "id": "trend:extended-2:20261218",
+  "kind": "trending",
+  "hint": "Extended (XTEN) trending #3 on CoinGecko, +16.8% 24h",
+  "source": "https://www.coingecko.com/en/coins/extended-2",
+  "data": {
+   "ch24": 16.837351060490604
+  },
+  "found": "2026-12-18T23:43:17Z"
  }
 ]
