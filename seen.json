@@ -34,8 +34,6 @@
 "_warm:US SEC EDGAR 19b-4": "2026-11-07T03:34:50Z",
 "_warm:US SEC EDGAR 424B": "2026-11-07T03:34:50Z",
 "_warm:US OCC": "2026-11-13T00:51:14Z",
-"price:zcash:20261204:down": "2026-12-04T12:07:24Z",
-"trend:quantus:20261204": "2026-12-04T12:18:34Z",
 "hack:Hydration Lending:1796256000": "2026-12-04T22:16:48Z",
 "reg:https://www.sec.gov/Archives/edgar/data/2041869/000199937126027072/0001999371-26-027072-index.htm": "2026-12-04T22:18:00Z",
 "reg:https://www.sec.gov/Archives/edgar/data/2039461/000199937126027070/0001999371-26-027070-index.htm": "2026-12-04T22:18:00Z",
@@ -182,5 +180,6 @@
 "trend:akedo:20261218": "2026-12-18T02:12:09Z",
 "trend:monad:20261218": "2026-12-18T07:28:33Z",
 "trend:elrond-erd-2:20261218": "2026-12-18T08:01:32Z",
-"reg:https://www.sec.gov/Archives/edgar/data/1588489/000119312526501637/0001193125-26-501637-index.htm": "2026-12-18T11:10:03Z"
+"reg:https://www.sec.gov/Archives/edgar/data/1588489/000119312526501637/0001193125-26-501637-index.htm": "2026-12-18T11:10:03Z",
+"trend:antseed:20261218": "2026-12-18T15:31:21Z"
 }

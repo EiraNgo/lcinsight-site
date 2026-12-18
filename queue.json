@@ -1,25 +1,5 @@
 [
  {
-  "id": "trend:openeden:20261215",
-  "kind": "trending",
-  "hint": "OpenEden (EDEN) trending #2 on CoinGecko, -39.2% 24h",
-  "source": "https://www.coingecko.com/en/coins/openeden",
-  "data": {
-   "ch24": -39.16439718736747
-  },
-  "found": "2026-12-15T11:11:38Z"
- },
- {
-  "id": "trend:starknet:20261215",
-  "kind": "trending",
-  "hint": "Starknet (STRK) trending #2 on CoinGecko, +15.4% 24h",
-  "source": "https://www.coingecko.com/en/coins/starknet",
-  "data": {
-   "ch24": 15.440162558481957
-  },
-  "found": "2026-12-15T12:30:17Z"
- },
- {
   "id": "reg:https://occ.gov/GENIUS",
   "kind": "regulator",
   "hint": "US OCC: OCC Accepting Applications and Waiver Requests for Payment Stablecoin Issuers",
@@ -215,5 +195,15 @@
    "source": "US SEC EDGAR 424B"
   },
   "found": "2026-12-18T11:10:03Z"
+ },
+ {
+  "id": "trend:antseed:20261218",
+  "kind": "trending",
+  "hint": "AntSeed (ANTS) trending #1 on CoinGecko, +25.4% 24h",
+  "source": "https://www.coingecko.com/en/coins/antseed",
+  "data": {
+   "ch24": 25.372043096425966
+  },
+  "found": "2026-12-18T15:31:21Z"
  }
 ]
