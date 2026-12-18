@@ -1,15 +1,5 @@
 [
  {
-  "id": "trend:pi-network:20261215",
-  "kind": "trending",
-  "hint": "Pi Network (PI) trending #2 on CoinGecko, -15.2% 24h",
-  "source": "https://www.coingecko.com/en/coins/pi-network",
-  "data": {
-   "ch24": -15.209404326868302
-  },
-  "found": "2026-12-15T07:38:16Z"
- },
- {
   "id": "reg:https://www.sec.gov/Archives/edgar/data/1869699/000121390026129389/0001213900-26-129389-index.htm",
   "kind": "regulator",
   "hint": "US SEC EDGAR 424B: 424B3 - 21Shares Bitcoin ETF (0001869699) (Filer)",
@@ -215,5 +205,15 @@
    "ch24": 15.025154361031563
   },
   "found": "2026-12-18T07:28:33Z"
+ },
+ {
+  "id": "trend:elrond-erd-2:20261218",
+  "kind": "trending",
+  "hint": "MultiversX (EGLD) trending #3 on CoinGecko, +39.3% 24h",
+  "source": "https://www.coingecko.com/en/coins/elrond-erd-2",
+  "data": {
+   "ch24": 39.30319705196734
+  },
+  "found": "2026-12-18T08:01:32Z"
  }
 ]
