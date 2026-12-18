@@ -1,25 +1,5 @@
 [
  {
-  "id": "reg:https://www.justice.gov/opa/pr/us-and-foreign-partners-disrupt-one-worlds-largest-ransomware-networks",
-  "kind": "regulator",
-  "hint": "US DOJ: U.S. and Foreign Partners Disrupt One of the World\u2019s Largest Ransomware Networks The Justice Department announced today a coordinated disruption conducted in concert with 12 other international law en",
-  "source": "https://www.justice.gov/opa/pr/us-and-foreign-partners-disrupt-one-worlds-largest-ransomware-networks",
-  "data": {
-   "source": "US DOJ"
-  },
-  "found": "2026-12-15T07:16:07Z"
- },
- {
-  "id": "reg:https://www.sec.gov/Archives/edgar/data/2031069/000121390026129188/0001213900-26-129188-index.htm",
-  "kind": "regulator",
-  "hint": "US SEC EDGAR 424B: 424B3 - Hashdex Nasdaq CME Crypto Index ETF (0002031069) (Filer)",
-  "source": "https://www.sec.gov/Archives/edgar/data/2031069/000121390026129188/0001213900-26-129188-index.htm",
-  "data": {
-   "source": "US SEC EDGAR 424B"
-  },
-  "found": "2026-12-15T07:17:03Z"
- },
- {
   "id": "trend:pi-network:20261215",
   "kind": "trending",
   "hint": "Pi Network (PI) trending #2 on CoinGecko, -15.2% 24h",
@@ -225,5 +205,15 @@
    "ch24": 28.013073081071504
   },
   "found": "2026-12-18T02:12:09Z"
+ },
+ {
+  "id": "trend:monad:20261218",
+  "kind": "trending",
+  "hint": "Monad (MON) trending #3 on CoinGecko, +15.0% 24h",
+  "source": "https://www.coingecko.com/en/coins/monad",
+  "data": {
+   "ch24": 15.025154361031563
+  },
+  "found": "2026-12-18T07:28:33Z"
  }
 ]
