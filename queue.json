@@ -1,15 +1,5 @@
 [
  {
-  "id": "reg:https://www.sec.gov/Archives/edgar/data/1869699/000121390026129389/0001213900-26-129389-index.htm",
-  "kind": "regulator",
-  "hint": "US SEC EDGAR 424B: 424B3 - 21Shares Bitcoin ETF (0001869699) (Filer)",
-  "source": "https://www.sec.gov/Archives/edgar/data/1869699/000121390026129389/0001213900-26-129389-index.htm",
-  "data": {
-   "source": "US SEC EDGAR 424B"
-  },
-  "found": "2026-12-15T11:01:36Z"
- },
- {
   "id": "trend:openeden:20261215",
   "kind": "trending",
   "hint": "OpenEden (EDEN) trending #2 on CoinGecko, -39.2% 24h",
@@ -215,5 +205,15 @@
    "ch24": 39.30319705196734
   },
   "found": "2026-12-18T08:01:32Z"
+ },
+ {
+  "id": "reg:https://www.sec.gov/Archives/edgar/data/1588489/000119312526501637/0001193125-26-501637-index.htm",
+  "kind": "regulator",
+  "hint": "US SEC EDGAR 424B: 424B3 - Grayscale Bitcoin Trust ETF (0001588489) (Filer)",
+  "source": "https://www.sec.gov/Archives/edgar/data/1588489/000119312526501637/0001193125-26-501637-index.htm",
+  "data": {
+   "source": "US SEC EDGAR 424B"
+  },
+  "found": "2026-12-18T11:10:03Z"
  }
 ]
