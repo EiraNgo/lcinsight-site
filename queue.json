@@ -205,5 +205,25 @@
    "ch24": 25.372043096425966
   },
   "found": "2026-12-18T15:31:21Z"
+ },
+ {
+  "id": "reg:https://www.sec.gov/Archives/edgar/data/2103976/000110465926139076/0001104659-26-139076-index.htm",
+  "kind": "regulator",
+  "hint": "US SEC EDGAR 424B: 424B3 - Morgan Stanley Ethereum Trust (0002103976) (Filer)",
+  "source": "https://www.sec.gov/Archives/edgar/data/2103976/000110465926139076/0001104659-26-139076-index.htm",
+  "data": {
+   "source": "US SEC EDGAR 424B"
+  },
+  "found": "2026-12-18T20:01:02Z"
+ },
+ {
+  "id": "reg:https://www.sec.gov/Archives/edgar/data/2103547/000110465926139074/0001104659-26-139074-index.htm",
+  "kind": "regulator",
+  "hint": "US SEC EDGAR 424B: 424B3 - Morgan Stanley Solana Trust (0002103547) (Filer)",
+  "source": "https://www.sec.gov/Archives/edgar/data/2103547/000110465926139074/0001104659-26-139074-index.htm",
+  "data": {
+   "source": "US SEC EDGAR 424B"
+  },
+  "found": "2026-12-18T20:01:02Z"
  }
 ]
