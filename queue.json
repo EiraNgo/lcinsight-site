@@ -205,5 +205,15 @@
    "ch24": -30.01861426336207
   },
   "found": "2026-12-18T00:06:19Z"
+ },
+ {
+  "id": "trend:ethena:20261218",
+  "kind": "trending",
+  "hint": "Ethena (ENA) trending #3 on CoinGecko, +15.2% 24h",
+  "source": "https://www.coingecko.com/en/coins/ethena",
+  "data": {
+   "ch24": 15.227363259451336
+  },
+  "found": "2026-12-18T00:54:23Z"
  }
 ]
