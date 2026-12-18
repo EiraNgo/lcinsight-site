@@ -215,5 +215,15 @@
    "ch24": 15.227363259451336
   },
   "found": "2026-12-18T00:54:23Z"
+ },
+ {
+  "id": "trend:akedo:20261218",
+  "kind": "trending",
+  "hint": "Akedo (AKE) trending #2 on CoinGecko, +28.0% 24h",
+  "source": "https://www.coingecko.com/en/coins/akedo",
+  "data": {
+   "ch24": 28.013073081071504
+  },
+  "found": "2026-12-18T02:12:09Z"
  }
 ]
