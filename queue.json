@@ -195,5 +195,15 @@
    "source": "US SEC"
   },
   "found": "2026-12-17T23:54:13Z"
+ },
+ {
+  "id": "trend:velo:20261218",
+  "kind": "trending",
+  "hint": "Velo (VELO) trending #2 on CoinGecko, -30.0% 24h",
+  "source": "https://www.coingecko.com/en/coins/velo",
+  "data": {
+   "ch24": -30.01861426336207
+  },
+  "found": "2026-12-18T00:06:19Z"
  }
 ]
