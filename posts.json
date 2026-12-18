@@ -1,5 +1,121 @@
 [
 {
+"slug": "drift-v1-540096-usdc-drained-december-17",
+"url": "https://lcinsight.net/news/drift-v1-shut-down-in-2022-a-refund-bug-just-drained-540-096-defillama.html",
+"title": "Drift v1 shut down in 2022. A refund bug just drained $540,096, DefiLlama says",
+"dek": "A vault holding unclaimed refunds for former Drift v1 users on Solana was emptied to about 162 USDC on December 17, 2026, according to DefiLlama and a write-up on dev.to. The write-up says nobody can patch the old program.",
+"category": "Security",
+"guide": false,
+"hot": true,
+"published": "2026-12-18T06:55:00-05:00",
+"image": "https://lcinsight.net/og/drift-v1-540096-usdc-drained-december-17.jpg",
+"hashtags": [
+"#Drift",
+"#Solana",
+"#Hacks",
+"#USDC",
+"#DefiLlama"
+],
+"x_thread": [
+"🚨 Drift v1 shut down in 2022. A refund bug just drained $540,096, DefiLlama says\n\nA vault holding unclaimed refunds for former Drift v1 users on Solana was emptied to about 162 USDC on December 17, 2026, according to DefiLlama and a write-up on dev.to.",
+"DefiLlama lists a loss of 540,096 USDC from the retired Drift v1 program, classed as a withdrawal logic flaw.",
+"DefiLlama says the money was set aside for unclaimed refunds owed to former users, and that about 162 USDC is left.",
+"A write-up by the dev.to account PandaSecurity says the program has no upgrade authority, so nobody can fix its code in place.",
+"Full story, with every source 👇\nhttps://lcinsight.net/news/drift-v1-shut-down-in-2022-a-refund-bug-just-drained-540-096-defillama.html\n#Drift #Solana"
+]
+},
+{
+"slug": "eigen-inflation-end-proposal",
+"url": "https://lcinsight.net/news/eigenlayer-draft-would-stop-minting-new-eigen-with-the-token-up-11-5.html",
+"title": "EigenLayer draft would stop minting new EIGEN, with the token up 11.5% in a day",
+"dek": "A draft posted on December 17, 2026, asks EigenLayer's Protocol Council to stop minting EIGEN rewards. Companion drafts would shrink the role of Eigen Labs. Nothing is approved yet.",
+"category": "DeFi",
+"guide": false,
+"hot": false,
+"published": "2026-12-18T06:55:00-05:00",
+"image": "https://lcinsight.net/og/eigen-inflation-end-proposal.jpg",
+"hashtags": [
+"#EigenLayer",
+"#EIGEN",
+"#Governance",
+"#Restaking"
+]
+},
+{
+"slug": "etf-and-whale-flows-december-18",
+"url": "https://lcinsight.net/news/etf-and-whale-flows-december-18-bitcoin-etfs-lose-1-15b-in-6-days.html",
+"title": "ETF & Whale Flows, December 18: Bitcoin ETFs lose $1.15B in 6 days, ether adds $49M in one",
+"dek": "U.S. spot bitcoin ETFs lost a net $89.4 million on Thursday, December 17, the sixth trading day of outflows in a row, Farside's table shows. Ether funds took in $49.2 million. DeepSea's sharks were net buyers of tokenized gold and net sellers of UNI.",
+"category": "ETFs",
+"guide": false,
+"hot": true,
+"published": "2026-12-18T06:55:00-05:00",
+"image": "https://lcinsight.net/og/etf-and-whale-flows-december-18.jpg",
+"hashtags": [
+"#DeepSea",
+"#Desea",
+"#ETFWhaleFlows",
+"#ETF",
+"#Bitcoin"
+],
+"x_thread": [
+"🐋 ETF & Whale Flows, December 18: Bitcoin ETFs lose $1.15B in 6 days, ether adds $49M in one\n\nU.S. spot bitcoin ETFs lost a net $89.4 million on Thursday, December 17, the sixth trading day of outflows in a row, Farside's table shows. Ether funds took in $49.2 million.",
+"Spot ether ETFs took in a net $49.2 million on Thursday, nearly all of it ($48.5 million) into BlackRock's ETHA, after losing $12.0 million on Wednesday.",
+"DeepSea's sharks, the large wallets it tracks, were net sellers of about $1.7 million of UNI and net buyers of tokenized gold.",
+"Full story, with every source 👇\nhttps://lcinsight.net/news/etf-and-whale-flows-december-18-bitcoin-etfs-lose-1-15b-in-6-days.html\n#DeepSea #Desea"
+]
+},
+{
+"slug": "polymarket-bitcoin-40000-december-odds",
+"url": "https://lcinsight.net/news/polymarket-odds-of-bitcoin-touching-40-000-in-december-jump-11-points.html",
+"title": "Polymarket odds of bitcoin touching $40,000 in December jump 11 points to 43%",
+"dek": "The odds rose about 11 points in a day as bitcoin slipped to $44,471. Reaching $40,000 would take a drop of about 10% from there. Bitcoin already came within about $1,300 of that level on December 5.",
+"category": "Markets",
+"guide": false,
+"hot": true,
+"published": "2026-12-18T06:55:00-05:00",
+"image": "https://lcinsight.net/og/polymarket-bitcoin-40000-december-odds.jpg",
+"hashtags": [
+"#Bitcoin",
+"#Polymarket",
+"#PredictionMarkets",
+"#Derivatives",
+"#FearAndGreed"
+],
+"x_thread": [
+"🎁 Polymarket odds of bitcoin touching $40,000 in December jump 11 points to 43%\n\nThe odds rose about 11 points in a day as bitcoin slipped to $44,471. Reaching $40,000 would take a drop of about 10% from there.",
+"Polymarket traders price about 43% odds that bitcoin touches $40,000 in December, as of December 18, 2026, 6:45 a.m. ET, up about 11 points in 24 hours.",
+"Bitcoin traded at $44,471 at 6:48 a.m. ET, down 2.7% in 24 hours, per CoinGecko. Its lowest hourly price this month is about $41,334, on December 5.",
+"The $40,000 market has drawn $843,816 in volume. The whole December event, with all its price levels, has drawn $9.54 million.",
+"Full story, with every source 👇\nhttps://lcinsight.net/news/polymarket-odds-of-bitcoin-touching-40-000-in-december-jump-11-points.html\n#Bitcoin #Polymarket"
+]
+},
+{
+"slug": "zcash-nu8-post-quantum-addresses-live",
+"url": "https://lcinsight.net/news/zcashs-new-quantum-resistant-addresses-are-live-but-they-keep-amounts.html",
+"title": "Zcash's new quantum-resistant addresses are live, but they keep amounts public",
+"dek": "Network Upgrade 8 is live on Zcash at block 3,685,000. Holders can opt in to addresses built to resist quantum computers, and Sapling, an older shielded pool, is closed to new money.",
+"category": "Infrastructure",
+"guide": false,
+"hot": true,
+"published": "2026-12-18T06:55:00-05:00",
+"image": "https://lcinsight.net/og/zcash-nu8-post-quantum-addresses-live.jpg",
+"hashtags": [
+"#Zcash",
+"#ZEC",
+"#PostQuantum",
+"#Upgrades",
+"#Privacy"
+],
+"x_thread": [
+"⚡ Zcash's new quantum-resistant addresses are live, but they keep amounts public\n\nNetwork Upgrade 8 is live on Zcash at block 3,685,000. Holders can opt in to addresses built to resist quantum computers, and Sapling, an older shielded pool, is closed to new money.",
+"The Zcash Foundation confirmed on December 17, 2026, that NU8 activated on mainnet at block 3,685,000.",
+"The new addresses are opt-in and transparent: anyone can still see amounts and transfers.",
+"The Sapling shielded pool takes no new funds, but ZEC already inside can be withdrawn.",
+"Full story, with every source 👇\nhttps://lcinsight.net/news/zcashs-new-quantum-resistant-addresses-are-live-but-they-keep-amounts.html\n#Zcash #ZEC"
+]
+},
+{
 "slug": "egld-jumps-33-percent-in-five-minutes-bithumb-lifts-caution",
 "url": "https://lcinsight.net/news/egld-jumped-33-percent-in-five-minutes-on-the-day-bithumb-lifted-its.html",
 "title": "EGLD jumped 33% in five minutes on the day Bithumb lifted its caution label",
@@ -4470,131 +4586,6 @@
 "November is a record month for U.S. spot bitcoin ETF outflows in CoinMarketCap's data, but its figures are $5.11 billion (daily) and $5.65 billion (monthly), not the $5.39 billion in viral posts.",
 "Bitcoin did dip below $59,000. CoinGecko's five-minute data shows $58,956 at 8:50 a.m. ET on Saturday.",
 "Full story, with every source 👇\nhttps://lcinsight.net/news/rumor-vs-record-bitcoins-23-percent-november-fall-is-real-the-5-39.html\n#RumorCheck #Bitcoin"
-]
-},
-{
-"slug": "wlfi-new-low-0-0152-sharks-bought-119m-sold-57m",
-"url": "https://lcinsight.net/news/wlfi-sets-a-second-record-low-in-one-day-0-0152-as-trading-tops-its.html",
-"title": "WLFI sets a second record low in one day, $0.0152, as trading tops its market value",
-"dek": "World Liberty Financial's token is down 60.9% in a week. DeepSea's latest 24-hour table shows big Ethereum wallets bought about $44 million and sold about $42 million, almost equal amounts. The data does not show why.",
-"category": "Markets",
-"guide": false,
-"hot": true,
-"published": "2026-11-29T01:00:00-05:00",
-"image": "https://lcinsight.net/og/wlfi-new-low-0-0152-sharks-bought-119m-sold-57m.jpg",
-"hashtags": [
-"#DeepSea",
-"#Desea",
-"#Whales",
-"#WorldLibertyFinancial",
-"#WLFI"
-],
-"x_thread": [
-"📈 WLFI sets a second record low in one day, $0.0152, as trading tops its market value\n\nWorld Liberty Financial's token is down 60.9% in a week. DeepSea's latest 24-hour table shows big Ethereum wallets bought about $44 million and sold about $42 million, almost equal…",
-"CoinGecko shows WLFI hit a new all-time low of $0.01519 at 7:44 p.m. ET on November 28, 2026, about 9% below the $0.01668 low set at 12:46 a.m. ET the same day. It traded at $0.01720 at 12:51 a.m. ET on November 29, down 8.7% in 24 hours and 60.9% in 7 days.",
-"DeepSea's 24-hour table, in its newer build read at 12:51 a.m. ET on November 29, counts 48 shark wallets on Ethereum that bought $44,316,177 of WLFI and sold $42,403,766, a net $1.9 million bought.",
-"Trading was heavy: in CoinGecko's hourly data, 24-hour volume topped WLFI's market value every hour from 1 p.m. ET on November 28 to midnight, when it was $632.8 million against $550.9 million.",
-"Full story, with every source 👇\nhttps://lcinsight.net/news/wlfi-sets-a-second-record-low-in-one-day-0-0152-as-trading-tops-its.html\n#DeepSea #Desea"
-]
-},
-{
-"slug": "biggest-shark-seller-is-binance-151-hot-wallet-55-5m-out",
-"url": "https://lcinsight.net/news/deepseas-top-shark-seller-55-5-million-in-a-day-is-an-exchange-wallet.html",
-"title": "DeepSea's top shark seller, $55.5 million in a day, is an exchange wallet Etherscan labels Binance 151",
-"dek": "The top address in DeepSea's 24-hour shark table logged $55.5 million of sales in 1,220 trades. Etherscan labels it Binance 151, an exchange wallet holding stablecoins, tokenized gold and 18,208 ETH. The data does not show why the funds moved.",
-"category": "Exchanges",
-"guide": false,
-"hot": true,
-"published": "2026-11-28T07:05:00-05:00",
-"image": "https://lcinsight.net/og/biggest-shark-seller-is-binance-151-hot-wallet-55-5m-out.jpg",
-"hashtags": [
-"#DeepSea",
-"#Desea",
-"#Binance",
-"#ExchangeFlows",
-"#Whales"
-],
-"x_thread": [
-"🐋 DeepSea's top shark seller, $55.5 million in a day, is an exchange wallet Etherscan labels Binance 151\n\nThe top address in DeepSea's 24-hour shark table logged $55.5 million of sales in 1,220 trades.",
-"Etherscan labels the Ethereum address 0x690c...91cc as \"Binance 151\", with the labels Binance, Exchange and Deposit Address. At its snapshot it held 18,208 ETH ($30.29 million) and more than $91.2 million in other tokens.",
-"DeepSea's 24-hour table, built at 6:36 a.m. ET on November 28, 2026, lists the same address as an unlabeled shark with $55,512,851 counted as sold and $19,752,932 as bought, in 1,220 trades.",
-"That one address makes up about 43% of the $130.3 million sold by the 60 wallets in DeepSea's list. Exchange wallets move funds for many users, so these figures do not show one trader's view of the market.",
-"Full story, with every source 👇\nhttps://lcinsight.net/news/deepseas-top-shark-seller-55-5-million-in-a-day-is-an-exchange-wallet.html\n#DeepSea #Desea"
-]
-},
-{
-"slug": "rumor-vs-record-wlfi-record-low-usd1-dip-eth-sale-claims",
-"url": "https://lcinsight.net/news/rumor-vs-record-wlfis-record-low-and-usd1s-0-94-dip-are-real-the-20m.html",
-"title": "Rumor vs record: WLFI's record low and USD1's $0.94 dip are real; the $20M ether sale is unproven",
-"dek": "We checked six viral claims about World Liberty Financial's night against CoinGecko data. Two are true, one is partly true, one is misleading and two, including the claim that a $20 million ether sale caused the crash, we could not verify.",
-"category": "Markets",
-"guide": false,
-"hot": true,
-"published": "2026-11-28T07:00:00-05:00",
-"image": "https://lcinsight.net/og/rumor-vs-record-wlfi-record-low-usd1-dip-eth-sale-claims.jpg",
-"hashtags": [
-"#RumorCheck",
-"#WorldLibertyFinancial",
-"#WLFI",
-"#USD1",
-"#Stablecoins"
-],
-"x_thread": [
-"📈 Rumor vs record: WLFI's record low and USD1's $0.94 dip are real; the $20M ether sale is unproven\n\nWe checked six viral claims about World Liberty Financial's night against CoinGecko data.",
-"WLFI hit a record low of $0.01668 at 12:46 a.m. ET and was at $0.0191 at 6:36 a.m. ET, down 53% in 24 hours on CoinGecko. Its 24-hour trading peaked at $523 million by then, close to its $600 million market value.",
-"USD1, the project's dollar stablecoin, did drop to $0.9394 at 2:05 a.m. ET, but it was back above $0.99 within 45 minutes and at $0.998 by 6:36 a.m. ET.",
-"The claim that a World Liberty wallet sold about $20 million of ether and caused the crash circulated without a wallet address we could check. We found no statement from the project.",
-"Full story, with every source 👇\nhttps://lcinsight.net/news/rumor-vs-record-wlfis-record-low-and-usd1s-0-94-dip-are-real-the-20m.html\n#RumorCheck #WorldLibertyFinancial"
-]
-},
-{
-"slug": "bitcoin-slips-4-2-percent-to-59115-most-of-it-friday-morning",
-"url": "https://lcinsight.net/news/bitcoins-4-2-percent-slide-to-59-115-came-mostly-in-3-5-hours-friday.html",
-"title": "Bitcoin's 4.2% slide to $59,115 came mostly in 3.5 hours Friday morning, then it went flat",
-"dek": "CoinGecko's five-minute data shows bitcoin lost about $2,700 between 6:40 and 10:05 a.m. ET Friday, then moved sideways for 20 hours. Ether, XRP, Solana and HYPE fell 3% to 5%. We found no verified single cause.",
-"category": "Markets",
-"guide": false,
-"hot": true,
-"published": "2026-11-28T06:55:00-05:00",
-"image": "https://lcinsight.net/og/bitcoin-slips-4-2-percent-to-59115-most-of-it-friday-morning.jpg",
-"hashtags": [
-"#Bitcoin",
-"#Ethereum",
-"#XRP",
-"#Solana",
-"#PriceMoves"
-],
-"x_thread": [
-"📉 Bitcoin's 4.2% slide to $59,115 came mostly in 3.5 hours Friday morning, then it went flat\n\nCoinGecko's five-minute data shows bitcoin lost about $2,700 between 6:40 and 10:05 a.m. ET Friday, then moved sideways for 20 hours.",
-"Bitcoin traded at $59,115 at 6:36 a.m. ET on November 28, down 4.2% in 24 hours on CoinGecko. Its 24-hour high was $61,713 at 6:40 a.m. ET Friday.",
-"Most of the drop came early: bitcoin hit $59,033 by 10:05 a.m. ET Friday, then traded between about $59,500 and $60,200 until the early hours of Saturday.",
-"Ether fell 4.9% to $1,643, XRP 4.0% to $0.94, Solana 3.5% to $70.74 and HYPE 5.4% to $62.40. U.S. spot bitcoin ETFs lost $389.0 million on Friday.",
-"Full story, with every source 👇\nhttps://lcinsight.net/news/bitcoins-4-2-percent-slide-to-59-115-came-mostly-in-3-5-hours-friday.html\n#Bitcoin #Ethereum"
-]
-},
-{
-"slug": "sky-up-9-percent-sharks-sold-1-09m-bought-451k",
-"url": "https://lcinsight.net/news/sky-rose-9-percent-as-bitcoin-fell-4-percent-three-sharks-sold-1-09.html",
-"title": "SKY rose 9% as bitcoin fell 4%; three sharks sold $1.09 million of it and bought $451,000",
-"dek": "Sky's governance token was one of the few gainers on CoinGecko's trending list on Saturday morning. Over the same 24 hours, large wallets tracked by DeepSea sold more SKY than they bought.",
-"category": "Markets",
-"guide": false,
-"hot": true,
-"published": "2026-11-28T06:55:00-05:00",
-"image": "https://lcinsight.net/og/sky-up-9-percent-sharks-sold-1-09m-bought-451k.jpg",
-"hashtags": [
-"#DeepSea",
-"#Desea",
-"#Sky",
-"#SKY",
-"#Sharks"
-],
-"x_thread": [
-"🐋 SKY rose 9% as bitcoin fell 4%; three sharks sold $1.09 million of it and bought $451,000\n\nSky's governance token was one of the few gainers on CoinGecko's trending list on Saturday morning.",
-"SKY was $0.0506 on CoinGecko at 6:41 a.m. ET on November 28, 2026, up 9.5% in 24 hours, while bitcoin fell 4.2% to $59,159.",
-"Three shark wallets sold $1,091,691 of SKY on Ethereum and bought $451,256, in 50 trades, in DeepSea's 24-hour table built at 6:36 a.m. ET. That is about $640,000 net sold.",
-"Etherscan counted 17,968 SKY holders at 6:43 a.m. ET, and SKY is still 49.9% below its October 5, 2026, record of $0.1009.",
-"Full story, with every source 👇\nhttps://lcinsight.net/news/sky-rose-9-percent-as-bitcoin-fell-4-percent-three-sharks-sold-1-09.html\n#DeepSea #Desea"
 ]
 }
 ]
