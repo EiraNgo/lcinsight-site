@@ -1,5 +1,30 @@
 [
 {
+"slug": "morgan-stanley-solana-etf-now-expects-all-block-rewards",
+"url": "https://lcinsight.net/news/morgan-stanleys-solana-etf-now-expects-100-percent-of-block-rewards-in.html",
+"title": "Morgan Stanley's Solana ETF now expects 100% of block rewards. In July it expected none",
+"dek": "A December 18 SEC filing reverses a line in the MSOL prospectus on who keeps the fees from Solana blocks. A matching filing for the ether fund, MSSE, rewrites how its 5% staking cut is paid.",
+"category": "ETFs",
+"guide": false,
+"hot": true,
+"published": "2026-12-18T19:09:00-05:00",
+"image": "https://lcinsight.net/og/morgan-stanley-solana-etf-now-expects-all-block-rewards.jpg",
+"hashtags": [
+"#ETF",
+"#Solana",
+"#Ethereum",
+"#Staking",
+"#MorganStanley"
+],
+"x_thread": [
+"🏦 Morgan Stanley's Solana ETF now expects 100% of block rewards. In July it expected none\n\nA December 18 SEC filing reverses a line in the MSOL prospectus on who keeps the fees from Solana blocks.",
+"Morgan Stanley Solana Trust (MSOL) said on December 18, 2026 that it expects to receive all block rewards earned by the validators it stakes with. Its July 23 prospectus said those rewards would not go to the fund.",
+"The 5% cut of staking rewards for custodians and staking firms stays the same in both funds. Morgan Stanley's sponsor unit keeps none of it.",
+"MSOL earned $296,069 in net staking rewards from July 27 to September 30, 2026. The ether fund, MSSE, earned $35,098.",
+"Full story, with every source 👇\nhttps://lcinsight.net/news/morgan-stanleys-solana-etf-now-expects-100-percent-of-block-rewards-in.html\n#ETF #Solana"
+]
+},
+{
 "slug": "antseed-ants-jumps-23-percent-1-4m-weekly-tokens-36400-ai-sales",
 "url": "https://lcinsight.net/news/antseed-jumps-23-percent-it-can-issue-1-4-million-in-tokens-a-week-on.html",
 "title": "AntSeed jumps 23%. It can issue $1.4 million in tokens a week on $36,400 of AI sales",
@@ -4562,31 +4587,6 @@
 "#Markets",
 "#ETF",
 "#Price"
-]
-},
-{
-"slug": "etf-whale-flows-november-29-bitcoin-etfs-lost-1-64b-four-day-week",
-"url": "https://lcinsight.net/news/etf-and-whale-flows-november-29-bitcoin-etfs-lost-1-64-billion-in-a.html",
-"title": "ETF & Whale Flows, November 29: bitcoin ETFs lost $1.64 billion in a four-day holiday week",
-"dek": "Thanksgiving cut the week to four trading days, and money left U.S. spot bitcoin ETFs on all four. Bitcoin funds lost $1.64 billion and ether funds $261 million. On chain, sharks were net buyers of $3.7 million of the USDD stablecoin.",
-"category": "ETFs",
-"guide": false,
-"hot": true,
-"published": "2026-11-29T01:00:00-05:00",
-"image": "https://lcinsight.net/og/etf-whale-flows-november-29-bitcoin-etfs-lost-1-64b-four-day-week.jpg",
-"hashtags": [
-"#DeepSea",
-"#Desea",
-"#ETFWhaleFlows",
-"#ETF",
-"#Bitcoin"
-],
-"x_thread": [
-"🐋 ETF & Whale Flows, November 29: bitcoin ETFs lost $1.64 billion in a four-day holiday week\n\nThanksgiving cut the week to four trading days, and money left U.S. spot bitcoin ETFs on all four. Bitcoin funds lost $1.64 billion and ether funds $261 million.",
-"U.S. spot bitcoin ETFs lost $1,644.8 million from Monday, November 23, to Friday, November 27, in CoinMarketCap's final daily data, more than the $1,297.2 million they lost the week before.",
-"The bitcoin fund outflow streak is eight trading days, and November's daily figures add up to $5.11 billion out. Spot ether ETFs lost $261.1 million in the week, their ninth outflow day in a row on Friday.",
-"DeepSea's 24-hour table at 12:36 a.m. ET Sunday shows shark wallets bought $13.68 million and sold $9.94 million of USDD on Tron, the top line in its net buying list.",
-"Full story, with every source 👇\nhttps://lcinsight.net/news/etf-and-whale-flows-november-29-bitcoin-etfs-lost-1-64-billion-in-a.html\n#DeepSea #Desea"
 ]
 }
 ]
