@@ -1,15 +1,5 @@
 [
  {
-  "id": "trend:pons:20261216",
-  "kind": "trending",
-  "hint": "Pons (PONS) trending #3 on CoinGecko, +16.7% 24h",
-  "source": "https://www.coingecko.com/en/coins/pons",
-  "data": {
-   "ch24": 16.673445209900674
-  },
-  "found": "2026-12-16T06:17:43Z"
- },
- {
   "id": "reg:https://ofac.treasury.gov/recent-actions/20261216",
   "kind": "regulator",
   "hint": "US OFAC: Counter Narcotics Designations; Counter Narcotics and North Korea Designations Removals",
@@ -255,5 +245,15 @@
    "ch24": 31.27866795807125
   },
   "found": "2026-12-19T06:08:16Z"
+ },
+ {
+  "id": "trend:bittensor:20261219",
+  "kind": "trending",
+  "hint": "Bittensor (TAO) trending #3 on CoinGecko, +15.5% 24h",
+  "source": "https://www.coingecko.com/en/coins/bittensor",
+  "data": {
+   "ch24": 15.52697032770251
+  },
+  "found": "2026-12-19T14:14:28Z"
  }
 ]
