@@ -255,5 +255,15 @@
    "ch24": -15.249872117437766
   },
   "found": "2026-12-19T00:38:54Z"
+ },
+ {
+  "id": "trend:monad:20261219",
+  "kind": "trending",
+  "hint": "Monad (MON) trending #3 on CoinGecko, +16.1% 24h",
+  "source": "https://www.coingecko.com/en/coins/monad",
+  "data": {
+   "ch24": 16.057810013258138
+  },
+  "found": "2026-12-19T04:13:15Z"
  }
 ]
