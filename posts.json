@@ -1,5 +1,30 @@
 [
 {
+"slug": "gala-bridge-1-4-billion-gala-minted-1200-eth-tornado-cash",
+"url": "https://lcinsight.net/news/galas-bridge-minted-1-4-billion-gala-in-one-transaction-hours-later-1.html",
+"title": "Gala's bridge minted 1.4 billion GALA in one transaction. Hours later, 1,200 ETH went into Tornado Cash",
+"dek": "The bridge's own creator address sent the withdrawals on December 18, then paused the bridge six minutes later. Who was using that address is not known.",
+"category": "Security",
+"guide": false,
+"hot": true,
+"published": "2026-12-18T20:18:30-05:00",
+"image": "https://lcinsight.net/og/gala-bridge-1-4-billion-gala-minted-1200-eth-tornado-cash.jpg",
+"hashtags": [
+"#GALA",
+"#Hacks",
+"#Bridges",
+"#TornadoCash",
+"#Ethereum"
+],
+"x_thread": [
+"🚨 Gala's bridge minted 1.4 billion GALA in one transaction. Hours later, 1,200 ETH went into Tornado Cash\n\nThe bridge's own creator address sent the withdrawals on December 18, then paused the bridge six minutes later. Who was using that address is not known.",
+"At 1:59 p.m. ET on December 18, 2026, Gala's Ethereum bridge minted 1.4 billion GALA in one transaction and sent it to a fresh wallet. WETH, WBTC, WXRP and USDC worth about $1.47 million left in the same block.",
+"The wallet that received those four tokens was first funded through Tornado Cash. It passed 1,294 ETH to a second wallet, which put 1,200 ETH (about $1.85 million) into Tornado Cash by 4:31 p.m. ET.",
+"GALA fell as much as 23% on OKX within 15 minutes. It was down 15.3% over 24 hours at 8:01 p.m. ET, at $0.00095.",
+"Full story, with every source 👇\nhttps://lcinsight.net/news/galas-bridge-minted-1-4-billion-gala-in-one-transaction-hours-later-1.html\n#GALA #Hacks"
+]
+},
+{
 "slug": "morgan-stanley-solana-etf-now-expects-all-block-rewards",
 "url": "https://lcinsight.net/news/morgan-stanleys-solana-etf-now-expects-100-percent-of-block-rewards-in.html",
 "title": "Morgan Stanley's Solana ETF now expects 100% of block rewards. In July it expected none",
@@ -4570,23 +4595,6 @@
 "CoinGecko showed PEPE at $0.00000334 at 6:37 a.m. ET, down 2.7% in 24 hours and 36.4% in 30 days, with a market value of about $1.41 billion.",
 "The shark selling was small next to the $192.1 million of PEPE that traded across all venues CoinGecko tracks over the same 24 hours.",
 "Full story, with every source 👇\nhttps://lcinsight.net/news/31-pepe-sharks-sold-1-94-million-in-24-hours-almost-4-times-what-they.html\n#DeepSea #Desea"
-]
-},
-{
-"slug": "bitcoin-down-23-percent-in-november-worst-month-in-a-year",
-"url": "https://lcinsight.net/news/bitcoin-is-down-23-4-percent-in-november-from-77-521-to-59-379-its.html",
-"title": "Bitcoin is down 23.4% in November, from $77,521 to $59,379, its worst month in at least a year",
-"dek": "Bitcoin started November at $77,521 and traded at $59,379 early Sunday. That is the biggest monthly fall in CoinGecko's one-year daily data, worse than June's 20.4%. It has bounced 6.6% from its November low.",
-"category": "Markets",
-"guide": false,
-"hot": false,
-"published": "2026-11-29T01:00:00-05:00",
-"image": "https://lcinsight.net/og/bitcoin-down-23-percent-in-november-worst-month-in-a-year.jpg",
-"hashtags": [
-"#Bitcoin",
-"#Markets",
-"#ETF",
-"#Price"
 ]
 }
 ]
