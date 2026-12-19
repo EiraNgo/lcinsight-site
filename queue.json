@@ -235,5 +235,15 @@
    "ch24": 16.837351060490604
   },
   "found": "2026-12-18T23:43:17Z"
+ },
+ {
+  "id": "trend:extended-2:20261219",
+  "kind": "trending",
+  "hint": "Extended (XTEN) trending #1 on CoinGecko, +16.3% 24h",
+  "source": "https://www.coingecko.com/en/coins/extended-2",
+  "data": {
+   "ch24": 16.280501736134244
+  },
+  "found": "2026-12-19T00:05:33Z"
  }
 ]
