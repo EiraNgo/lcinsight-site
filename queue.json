@@ -1,15 +1,5 @@
 [
  {
-  "id": "reg:https://ofac.treasury.gov/recent-actions/20261216",
-  "kind": "regulator",
-  "hint": "US OFAC: Counter Narcotics Designations; Counter Narcotics and North Korea Designations Removals",
-  "source": "https://ofac.treasury.gov/recent-actions/20261216",
-  "data": {
-   "source": "US OFAC"
-  },
-  "found": "2026-12-16T15:45:07Z"
- },
- {
   "id": "hack:Initia:1797379200",
   "kind": "hack",
   "hint": "Initia hacked/exploited, ~$3.5M (Access Control)",
@@ -465,5 +455,43 @@
    "source": "Turkey SPK"
   },
   "found": "2026-12-19T14:26:31Z"
+ },
+ {
+  "id": "trend:morpho:20261219",
+  "kind": "trending",
+  "hint": "Morpho (MORPHO) trending #3 on CoinGecko, +16.6% 24h",
+  "source": "https://www.coingecko.com/en/coins/morpho",
+  "data": {
+   "ch24": 16.61810503073638
+  },
+  "found": "2026-12-19T18:59:12Z"
+ },
+ {
+  "id": "hack:Gala Bridge:1797552000",
+  "kind": "hack",
+  "hint": "Gala Bridge hacked/exploited, ~$4.6M ()",
+  "source": "https://defillama.com/hacks",
+  "data": {
+   "amount": 4630000,
+   "chain": [
+    "Ethereum"
+   ],
+   "technique": null
+  },
+  "found": "2026-12-19T18:59:12Z"
+ },
+ {
+  "id": "hack:EVAA Protocol:1797638400",
+  "kind": "hack",
+  "hint": "EVAA Protocol hacked/exploited, ~$1.2M ()",
+  "source": "https://defillama.com/hacks",
+  "data": {
+   "amount": 1171793,
+   "chain": [
+    "TON"
+   ],
+   "technique": null
+  },
+  "found": "2026-12-19T18:59:12Z"
  }
 ]
