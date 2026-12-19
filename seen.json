@@ -34,7 +34,6 @@
 "_warm:US SEC EDGAR 19b-4": "2026-11-07T03:34:50Z",
 "_warm:US SEC EDGAR 424B": "2026-11-07T03:34:50Z",
 "_warm:US OCC": "2026-11-13T00:51:14Z",
-"trend:starknet:20261205": "2026-12-05T05:46:47Z",
 "price:monero:20261205:down": "2026-12-05T07:26:11Z",
 "reg:https://www.sec.gov/newsroom/press-releases/2026-100-sec-proposal-would-address-how-investment-advisers-funds-can-custody-crypto-assets-under-federal": "2026-12-05T07:37:19Z",
 "reg:https://www.federalregister.gov/documents/2026/10/23/2026-21706/implementing-the-guiding-and-establishing-national-innovation-for-us-stablecoins-act-for-the": "2026-12-05T07:37:28Z",
@@ -162,5 +161,6 @@
 "trend:extended-2:20261219": "2026-12-19T00:05:33Z",
 "trend:gala:20261219": "2026-12-19T00:38:54Z",
 "trend:monad:20261219": "2026-12-19T04:13:15Z",
-"trend:river:20261219": "2026-12-19T05:29:58Z"
+"trend:river:20261219": "2026-12-19T05:29:58Z",
+"trend:initia:20261219": "2026-12-19T06:08:16Z"
 }

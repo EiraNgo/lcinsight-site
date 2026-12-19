@@ -1,35 +1,5 @@
 [
  {
-  "id": "reg:https://occ.gov/GENIUS",
-  "kind": "regulator",
-  "hint": "US OCC: OCC Accepting Applications and Waiver Requests for Payment Stablecoin Issuers",
-  "source": "https://occ.gov/GENIUS",
-  "data": {
-   "source": "US OCC"
-  },
-  "found": "2026-12-16T06:06:49Z"
- },
- {
-  "id": "reg:https://www.occ.gov/news-issuances/news-releases/2026/nr-occ-2026-115.html",
-  "kind": "regulator",
-  "hint": "US OCC: OCC Accepting Applications and Waiver Requests for Payment Stablecoin Issuers",
-  "source": "https://www.occ.gov/news-issuances/news-releases/2026/nr-occ-2026-115.html",
-  "data": {
-   "source": "US OCC"
-  },
-  "found": "2026-12-16T06:06:49Z"
- },
- {
-  "id": "reg:https://www.occ.gov/news-issuances/bulletins/2026/bulletin-2026-64.html",
-  "kind": "regulator",
-  "hint": "US OCC: GENIUS Act: Comptroller\u2019s Licensing Manual on Payment Stablecoin Issuers",
-  "source": "https://www.occ.gov/news-issuances/bulletins/2026/bulletin-2026-64.html",
-  "data": {
-   "source": "US OCC"
-  },
-  "found": "2026-12-16T06:06:49Z"
- },
- {
   "id": "trend:pons:20261216",
   "kind": "trending",
   "hint": "Pons (PONS) trending #3 on CoinGecko, +16.7% 24h",
@@ -275,5 +245,15 @@
    "ch24": 20.699828522556878
   },
   "found": "2026-12-19T05:29:58Z"
+ },
+ {
+  "id": "trend:initia:20261219",
+  "kind": "trending",
+  "hint": "Initia (INIT) trending #3 on CoinGecko, +31.3% 24h",
+  "source": "https://www.coingecko.com/en/coins/initia",
+  "data": {
+   "ch24": 31.27866795807125
+  },
+  "found": "2026-12-19T06:08:16Z"
  }
 ]
