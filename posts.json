@@ -1,5 +1,30 @@
 [
 {
+"slug": "bittensor-tao-up-12-percent-triple-quantum-resistant-group",
+"url": "https://lcinsight.net/news/bittensors-tao-jumps-12-percent-in-a-day-triple-the-gain-of-quantum.html",
+"title": "Bittensor's TAO jumps 12% in a day, triple the gain of quantum-resistant coins as a group",
+"dek": "TAO hit $181.27, its first trip above $180 since December 3, two days after the date Bittensor set to move its block-making keys to quantum-resistant cryptography. The timing does not prove the cause.",
+"category": "Markets",
+"guide": false,
+"hot": true,
+"published": "2026-12-19T10:25:00-05:00",
+"image": "https://lcinsight.net/og/bittensor-tao-up-12-percent-triple-quantum-resistant-group.jpg",
+"hashtags": [
+"#Bittensor",
+"#TAO",
+"#AI",
+"#Quantum",
+"#Hyperliquid"
+],
+"x_thread": [
+"📈 Bittensor's TAO jumps 12% in a day, triple the gain of quantum-resistant coins as a group\n\nTAO hit $181.27, its first trip above $180 since December 3, two days after the date Bittensor set to move its block-making keys to quantum-resistant cryptography.",
+"TAO traded at $178.80 at 10:08 a.m. ET on December 19, 2026, up 12.4% in 24 hours and 20.5% in seven days, CoinGecko data show.",
+"CoinGecko's quantum-resistant group, which includes TAO, gained 4.1% in 24 hours, while bitcoin rose 5.6%.",
+"Bittensor set December 17 for moving all block-making keys to quantum-resistant cryptography, yet TAO was lower the next morning, at $156.43.",
+"Full story, with every source 👇\nhttps://lcinsight.net/news/bittensors-tao-jumps-12-percent-in-a-day-triple-the-gain-of-quantum.html\n#Bittensor #TAO"
+]
+},
+{
 "slug": "binance-deposit-address-53190-eth-in-20-hours-ether-low",
 "url": "https://lcinsight.net/news/one-binance-deposit-address-took-in-53-190-eth-about-77-million-in-20.html",
 "title": "One Binance deposit address took in 53,190 ETH, about $77 million, in 20 hours",
@@ -4584,30 +4609,6 @@
 "#Chile",
 "#Exchanges",
 "#Security"
-]
-},
-{
-"slug": "rumor-vs-record-evaa-700-percent-day-118m-deposits-claim",
-"url": "https://lcinsight.net/news/rumor-vs-record-evaas-700-percent-day-is-real-the-118-million-deposits.html",
-"title": "Rumor vs record: EVAA's 700% day is real, the '$118 million deposits' claim is unverified",
-"dek": "EVAA tops CoinGecko's trending list after a 723% jump in 24 hours. We checked three claims making the rounds. One is true. Two cannot be backed up by the records we can see.",
-"category": "Markets",
-"guide": false,
-"hot": true,
-"published": "2026-11-30T01:20:00-05:00",
-"image": "https://lcinsight.net/og/rumor-vs-record-evaa-700-percent-day-118m-deposits-claim.jpg",
-"hashtags": [
-"#RumorCheck",
-"#EVAA",
-"#TON",
-"#Markets"
-],
-"x_thread": [
-"🎁 Rumor vs record: EVAA's 700% day is real, the '$118 million deposits' claim is unverified\n\nEVAA tops CoinGecko's trending list after a 723% jump in 24 hours. We checked three claims making the rounds. One is true. Two cannot be backed up by the records we can see.",
-"EVAA rose from $1.51 to $12.25 between 1 a.m. ET Sunday and 12:46 a.m. ET Monday on CoinGecko, up 723.5% in 24 hours. It is still below its $13.62 record from October 2025.",
-"About $576 million of EVAA traded in a day, 7.3 times its $78.4 million market value. Gate handled 52.5% of it.",
-"DefiLlama shows EVAA's lending app holding $6.38 million in deposits, not the '$118M+ peak deposits' in a promotional post. Its record is $84.3 million.",
-"Full story, with every source 👇\nhttps://lcinsight.net/news/rumor-vs-record-evaas-700-percent-day-is-real-the-118-million-deposits.html\n#RumorCheck #EVAA"
 ]
 }
 ]
