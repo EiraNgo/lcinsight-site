@@ -421,5 +421,7 @@
  "trend:antseed:20261218",
  "reg:https://www.sec.gov/Archives/edgar/data/2103976/000110465926139076/0001104659-26-139076-index.htm",
  "reg:https://www.sec.gov/Archives/edgar/data/2103547/000110465926139074/0001104659-26-139074-index.htm",
- "trend:extended-2:20261218"
+ "trend:extended-2:20261218",
+ "trend:gala:20261219",
+ "trend:extended-2:20261219"
 ]
