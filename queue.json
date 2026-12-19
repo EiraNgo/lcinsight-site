@@ -265,5 +265,15 @@
    "ch24": 16.057810013258138
   },
   "found": "2026-12-19T04:13:15Z"
+ },
+ {
+  "id": "trend:river:20261219",
+  "kind": "trending",
+  "hint": "River (RIVER) trending #3 on CoinGecko, +20.7% 24h",
+  "source": "https://www.coingecko.com/en/coins/river",
+  "data": {
+   "ch24": 20.699828522556878
+  },
+  "found": "2026-12-19T05:29:58Z"
  }
 ]
