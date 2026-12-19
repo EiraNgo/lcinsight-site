@@ -34,11 +34,6 @@
 "_warm:US SEC EDGAR 19b-4": "2026-11-07T03:34:50Z",
 "_warm:US SEC EDGAR 424B": "2026-11-07T03:34:50Z",
 "_warm:US OCC": "2026-11-13T00:51:14Z",
-"price:algorand:20261205:up": "2026-12-05T00:07:57Z",
-"price:mantle:20261205:down": "2026-12-05T00:07:57Z",
-"trend:solana:20261205": "2026-12-05T00:07:57Z",
-"price:bitway:20261205:down": "2026-12-05T00:30:06Z",
-"price:rain:20261205:down": "2026-12-05T00:30:06Z",
 "trend:bitcoin:20261205": "2026-12-05T00:41:23Z",
 "price:bitway:20261205:up": "2026-12-05T01:03:37Z",
 "trend:quantus:20261205": "2026-12-05T01:03:37Z",
@@ -167,5 +162,6 @@
 "reg:https://www.sec.gov/Archives/edgar/data/2103976/000110465926139076/0001104659-26-139076-index.htm": "2026-12-18T20:01:02Z",
 "reg:https://www.sec.gov/Archives/edgar/data/2103547/000110465926139074/0001104659-26-139074-index.htm": "2026-12-18T20:01:02Z",
 "trend:extended-2:20261218": "2026-12-18T23:43:17Z",
-"trend:extended-2:20261219": "2026-12-19T00:05:33Z"
+"trend:extended-2:20261219": "2026-12-19T00:05:33Z",
+"trend:gala:20261219": "2026-12-19T00:38:54Z"
 }

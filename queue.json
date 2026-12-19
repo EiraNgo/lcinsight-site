@@ -245,5 +245,15 @@
    "ch24": 16.280501736134244
   },
   "found": "2026-12-19T00:05:33Z"
+ },
+ {
+  "id": "trend:gala:20261219",
+  "kind": "trending",
+  "hint": "GALA (GALA) trending #3 on CoinGecko, -15.2% 24h",
+  "source": "https://www.coingecko.com/en/coins/gala",
+  "data": {
+   "ch24": -15.249872117437766
+  },
+  "found": "2026-12-19T00:38:54Z"
  }
 ]
