@@ -418,5 +418,8 @@
  "trend:elrond-erd-2:20261218",
  "trend:monad:20261218",
  "reg:https://www.sec.gov/Archives/edgar/data/1588489/000119312526501637/0001193125-26-501637-index.htm",
- "trend:antseed:20261218"
+ "trend:antseed:20261218",
+ "reg:https://www.sec.gov/Archives/edgar/data/2103976/000110465926139076/0001104659-26-139076-index.htm",
+ "reg:https://www.sec.gov/Archives/edgar/data/2103547/000110465926139074/0001104659-26-139074-index.htm",
+ "trend:extended-2:20261218"
 ]
