@@ -512,5 +512,15 @@
    "ch24": -39.607552584956906
   },
   "found": "2026-12-20T18:59:45Z"
+ },
+ {
+  "id": "trend:ondo-finance:20261220",
+  "kind": "trending",
+  "hint": "Ondo (ONDO) trending #3 on CoinGecko, -15.1% 24h",
+  "source": "https://www.coingecko.com/en/coins/ondo-finance",
+  "data": {
+   "ch24": -15.05808020520793
+  },
+  "found": "2026-12-20T22:26:47Z"
  }
 ]
