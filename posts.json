@@ -1,5 +1,30 @@
 [
 {
+"slug": "evaa-exploit-1-2-million-96-percent-gram-gone",
+"url": "https://lcinsight.net/news/evaa-lost-1-2-million-and-96-percent-of-its-idle-gram-was-gone-by-the.html",
+"title": "EVAA lost $1.2 million, and 96% of its idle GRAM was gone by the end of the day",
+"dek": "The TON lending app reported a security incident on December 19 and froze. DefiLlama's balances show the loss sitting on its books as new debt.",
+"category": "Security",
+"guide": false,
+"hot": true,
+"published": "2026-12-19T19:10:53-05:00",
+"image": "https://lcinsight.net/og/evaa-exploit-1-2-million-96-percent-gram-gone.jpg",
+"hashtags": [
+"#EVAA",
+"#Hacks",
+"#TON",
+"#DeFi",
+"#USDT"
+],
+"x_thread": [
+"🚨 EVAA lost $1.2 million, and 96% of its idle GRAM was gone by the end of the day\n\nThe TON lending app reported a security incident on December 19 and froze. DefiLlama's balances show the loss sitting on its books as new debt.",
+"EVAA Protocol, a lending app on the TON blockchain, reported losing about 796,299 USDT and 494,071 GRAM. DefiLlama values that at $1.17 million and dates it December 19, 2026.",
+"GRAM sitting unlent in EVAA fell from about 512,207 to 20,795 between 7 p.m. ET on December 18 and 6 p.m. ET on December 19, a 96% drop.",
+"The EVAA token traded at $0.516 at 7:08 p.m. ET on December 19, 18% under its high that morning and 97% below its December 2 record of $20.26.",
+"Full story, with every source 👇\nhttps://lcinsight.net/news/evaa-lost-1-2-million-and-96-percent-of-its-idle-gram-was-gone-by-the.html\n#EVAA #Hacks"
+]
+},
+{
 "slug": "bittensor-tao-up-12-percent-triple-quantum-resistant-group",
 "url": "https://lcinsight.net/news/bittensors-tao-jumps-12-percent-in-a-day-triple-the-gain-of-quantum.html",
 "title": "Bittensor's TAO jumps 12% in a day, triple the gain of quantum-resistant coins as a group",
@@ -4591,24 +4616,6 @@
 "On Sunday, November 29, at 5:20 a.m. ET, EUL hit $0.6505, the lowest price CoinGecko has on record for it.",
 "$114.6 million of EUL traded in 24 hours, 3.7 times its $31.2 million market value, and Upbit's Korean won market carried 65.5% of that volume.",
 "Full story, with every source 👇\nhttps://lcinsight.net/news/euler-eul-nearly-doubles-from-a-record-low-as-115-million-trades-in-a.html\n#Euler #EUL"
-]
-},
-{
-"slug": "buda-guessed-password-exposed-data-of-190000-customers",
-"url": "https://lcinsight.net/news/one-guessed-password-exposed-data-on-190-000-customers-of-chiles.html",
-"title": "One guessed password exposed data on 190,000 customers of Chile's crypto exchange Buda",
-"dek": "The Latin American crypto exchange says names and ID numbers from its accounting system were taken. It says wallets, funds and passwords were not touched.",
-"category": "Security",
-"guide": false,
-"hot": false,
-"published": "2026-11-30T01:25:00-05:00",
-"image": "https://lcinsight.net/og/buda-guessed-password-exposed-data-of-190000-customers.jpg",
-"hashtags": [
-"#Buda",
-"#DataBreach",
-"#Chile",
-"#Exchanges",
-"#Security"
 ]
 }
 ]
