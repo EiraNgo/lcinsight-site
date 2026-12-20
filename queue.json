@@ -1,28 +1,5 @@
 [
  {
-  "id": "price:worldcoin-wld:20261217:down",
-  "kind": "price",
-  "hint": "Worldcoin (WLD) -0.8% in 1h, +27.7% in 24h, now $0.236263",
-  "source": "https://www.coingecko.com/en/coins/worldcoin-wld",
-  "data": {
-   "h1": -0.7669,
-   "h24": 27.67706,
-   "price": 0.236263,
-   "mcap_rank": 68
-  },
-  "found": "2026-12-17T16:02:15Z"
- },
- {
-  "id": "trend:ethena:20261217",
-  "kind": "trending",
-  "hint": "Ethena (ENA) trending #3 on CoinGecko, +19.0% 24h",
-  "source": "https://www.coingecko.com/en/coins/ethena",
-  "data": {
-   "ch24": 18.979943965746262
-  },
-  "found": "2026-12-17T16:13:35Z"
- },
- {
   "id": "trend:velo:20261217",
   "kind": "trending",
   "hint": "Velo (VELO) trending #3 on CoinGecko, -31.3% 24h",
@@ -502,5 +479,38 @@
    "ch24": 57.21010642751333
   },
   "found": "2026-12-20T13:26:25Z"
+ },
+ {
+  "id": "price:bitway:20261220:up",
+  "kind": "price",
+  "hint": "Bitway (BTW) +32.9% in 1h, -45.1% in 24h, now $1.87",
+  "source": "https://www.coingecko.com/en/coins/bitway",
+  "data": {
+   "h1": 32.8682,
+   "h24": -45.08214,
+   "price": 1.87,
+   "mcap_rank": 54
+  },
+  "found": "2026-12-20T18:59:45Z"
+ },
+ {
+  "id": "trend:starknet:20261220",
+  "kind": "trending",
+  "hint": "Starknet (STRK) trending #2 on CoinGecko, +17.5% 24h",
+  "source": "https://www.coingecko.com/en/coins/starknet",
+  "data": {
+   "ch24": 17.50491204298756
+  },
+  "found": "2026-12-20T18:59:45Z"
+ },
+ {
+  "id": "trend:bitway:20261220",
+  "kind": "trending",
+  "hint": "Bitway (BTW) trending #3 on CoinGecko, -39.6% 24h",
+  "source": "https://www.coingecko.com/en/coins/bitway",
+  "data": {
+   "ch24": -39.607552584956906
+  },
+  "found": "2026-12-20T18:59:45Z"
  }
 ]
