@@ -1,5 +1,122 @@
 [
 {
+"slug": "bitcoin-mining-difficulty-second-cut-december-26-after-7-2-percent-drop",
+"url": "https://lcinsight.net/news/bitcoin-got-7-2-percent-easier-to-mine-on-december-12-and-a-second-cut.html",
+"title": "Bitcoin got 7.2% easier to mine on December 12, and a second cut is on track for December 26",
+"dek": "Blocks are still coming slower than one every 10 minutes, a sign that less computing power is pointed at the network.",
+"category": "Infrastructure",
+"guide": false,
+"hot": false,
+"published": "2026-12-20T07:00:00-05:00",
+"image": "https://lcinsight.net/og/bitcoin-mining-difficulty-second-cut-december-26-after-7-2-percent-drop.jpg",
+"hashtags": [
+"#Bitcoin",
+"#Mining",
+"#Hashrate",
+"#OnChainData"
+]
+},
+{
+"slug": "coinbase-24-percent-backup-withholding-crypto-sales-january-1-2027",
+"url": "https://lcinsight.net/news/from-january-1-coinbase-can-withhold-24-percent-of-a-crypto-sale-if.html",
+"title": "From January 1, Coinbase can withhold 24% of a crypto sale if your tax form isn't verified",
+"dek": "The IRS grace period for crypto brokers ends on December 31. The 24% applies to the whole sale, so even a sale at a loss can be hit.",
+"category": "Policy",
+"guide": false,
+"hot": true,
+"published": "2026-12-20T07:00:00-05:00",
+"image": "https://lcinsight.net/og/coinbase-24-percent-backup-withholding-crypto-sales-january-1-2027.jpg",
+"hashtags": [
+"#Taxes",
+"#IRS",
+"#Coinbase",
+"#Regulation",
+"#Bitcoin"
+],
+"x_thread": [
+"⚡ From January 1, Coinbase can withhold 24% of a crypto sale if your tax form isn't verified\n\nThe IRS grace period for crypto brokers ends on December 31. The 24% applies to the whole sale, so even a sale at a loss can be hit.",
+"Backup withholding on crypto sales starts January 1, 2027, at a 24% federal rate. The IRS waived it for sales in 2025 and 2026.",
+"It is taken from the full sale amount, not the profit. On a $1,000 sale, that is $240.",
+"Coinbase says it applies to U.S. customers who have not verified a Form W-9 or who have an open IRS notice. The money counts toward their federal tax bill.",
+"Full story, with every source 👇\nhttps://lcinsight.net/news/from-january-1-coinbase-can-withhold-24-percent-of-a-crypto-sale-if.html\n#Taxes #IRS"
+]
+},
+{
+"slug": "etf-and-whale-flows-december-20",
+"url": "https://lcinsight.net/news/etf-and-whale-flows-december-20-bitcoin-etfs-add-12-6m-ending-a-1-15b.html",
+"title": "ETF & Whale Flows, December 20: Bitcoin ETFs add $12.6M, ending a $1.15B six-day slide",
+"dek": "Friday's inflow was small, and the week still closed $902.4 million in the red. Ether funds finished the week with a gain.",
+"category": "ETFs",
+"guide": false,
+"hot": true,
+"published": "2026-12-20T07:00:00-05:00",
+"image": "https://lcinsight.net/og/etf-and-whale-flows-december-20.jpg",
+"hashtags": [
+"#DeepSea",
+"#Desea",
+"#ETFWhaleFlows",
+"#ETF",
+"#Bitcoin"
+],
+"x_thread": [
+"🐋 ETF & Whale Flows, December 20: Bitcoin ETFs add $12.6M, ending a $1.15B six-day slide\n\nFriday's inflow was small, and the week still closed $902.4 million in the red. Ether funds finished the week with a gain.",
+"U.S. spot bitcoin ETFs took in a net $12.6 million on Friday, December 18, after six outflow days that added up to $1.15 billion, according to Farside.",
+"Bitcoin funds still lost $902.4 million over the week of December 14 to 18. Ether funds gained $47.7 million.",
+"DeepSea's sharks, the large wallets it tracks, were net buyers of about $1.6 million of UNI in 24 hours and net sellers of about $1.7 million of VVV.",
+"Full story, with every source 👇\nhttps://lcinsight.net/news/etf-and-whale-flows-december-20-bitcoin-etfs-add-12-6m-ending-a-1-15b.html\n#DeepSea #Desea"
+]
+},
+{
+"slug": "eu-bans-transactions-kucoin-binance-bybit-cut-off",
+"url": "https://lcinsight.net/news/the-eu-has-banned-transactions-with-kucoin-binance-and-bybit-have.html",
+"title": "The EU has banned transactions with KuCoin. Binance and Bybit have already cut it off",
+"dek": "The ban took effect on December 18. It stops people and firms bound by EU law from dealing with the exchange, but it does not freeze customers' coins.",
+"category": "Policy",
+"guide": false,
+"hot": true,
+"published": "2026-12-20T07:00:00-05:00",
+"image": "https://lcinsight.net/og/eu-bans-transactions-kucoin-binance-bybit-cut-off.jpg",
+"hashtags": [
+"#KuCoin",
+"#Sanctions",
+"#EU",
+"#Binance",
+"#Bybit"
+],
+"x_thread": [
+"⚡ The EU has banned transactions with KuCoin. Binance and Bybit have already cut it off\n\nThe ban took effect on December 18. It stops people and firms bound by EU law from dealing with the exchange, but it does not freeze customers' coins.",
+"The EU banned transactions with KuCoin from December 18, 2026, as part of its 22nd sanctions package against Russia.",
+"Binance said the same day that it no longer processes transactions with KuCoin and 15 other listed firms. Two more names follow on June 19, 2027.",
+"KuCoin says the measure is a transaction ban, not an asset freeze, and that it will use every legal remedy available.",
+"Full story, with every source 👇\nhttps://lcinsight.net/news/the-eu-has-banned-transactions-with-kucoin-binance-and-bybit-have.html\n#KuCoin #Sanctions"
+]
+},
+{
+"slug": "kucoin-bitcoin-down-13-percent-since-eu-ban-lowest-since-october",
+"url": "https://lcinsight.net/news/kucoins-bitcoin-is-down-13-percent-since-the-eve-of-the-eu-ban-the.html",
+"title": "KuCoin's bitcoin is down 13% since the eve of the EU ban, the lowest since early October",
+"dek": "About 1,180 BTC left its known wallets in three and a half days. Its ether seemed to jump, but most of that looks like coins changing form.",
+"category": "Exchanges",
+"guide": false,
+"hot": true,
+"published": "2026-12-20T07:00:00-05:00",
+"image": "https://lcinsight.net/og/kucoin-bitcoin-down-13-percent-since-eu-ban-lowest-since-october.jpg",
+"hashtags": [
+"#KuCoin",
+"#Bitcoin",
+"#OnChainData",
+"#MoneyFlow",
+"#Sanctions"
+],
+"x_thread": [
+"⚡ KuCoin's bitcoin is down 13% since the eve of the EU ban, the lowest since early October\n\nAbout 1,180 BTC left its known wallets in three and a half days. Its ether seemed to jump, but most of that looks like coins changing form.",
+"KuCoin's known wallets held 7,765 BTC at 5:28 a.m. ET on December 20, down from 8,945 BTC on the evening of December 16, DefiLlama data shows.",
+"The USDT in those wallets slipped 2.8% over the same period, to about $573 million.",
+"KuCoin's own token, KCS, had already dropped about 40% between December 13 and December 16, before the EU adopted the ban.",
+"Full story, with every source 👇\nhttps://lcinsight.net/news/kucoins-bitcoin-is-down-13-percent-since-the-eve-of-the-eu-ban-the.html\n#KuCoin #Bitcoin"
+]
+},
+{
 "slug": "aave-39639-eth-treasury-plan-rseth-bad-debt",
 "url": "https://lcinsight.net/news/aave-may-spend-98-percent-of-its-ether-up-to-39-639-eth-to-erase-bad.html",
 "title": "Aave may spend 98% of its ether, up to 39,639 ETH, to erase bad debt from April",
@@ -4490,131 +4607,6 @@
 "Etherscan shows the big line was a plain transfer of 83,878,000 FET at 3:31 a.m. ET, 72 seconds after a 148 FET test transfer to the same new address. No swap or exchange deposit took place.",
 "The receiving address was funded on November 28 and holds only FET, 83,878,251.69 tokens worth about $10.44 million. FET traded at $0.1247, up 2.4% in 24 hours and 16.0% in a week, per CoinGecko.",
 "Full story, with every source 👇\nhttps://lcinsight.net/news/the-10-2-million-fet-shark-sale-was-83-9-million-fet-parked-in-a-brand.html\n#DeepSea #Desea"
-]
-},
-{
-"slug": "franklin-crypto-index-etf-ezpz-adds-hyperliquid-hype-december-1",
-"url": "https://lcinsight.net/news/franklin-templetons-ezpz-crypto-etf-adds-hype-as-its-8th-coin-today.html",
-"title": "Franklin Templeton's EZPZ crypto ETF adds HYPE as its 8th coin today, and HYPE rises 7% to $70",
-"dek": "An SEC filing says Franklin's index fund starts holding Hyperliquid's token on December 1, next to bitcoin, ether and five others. HYPE is the 10th-largest crypto by market value.",
-"category": "ETFs",
-"guide": false,
-"hot": true,
-"published": "2026-12-01T06:46:00-05:00",
-"image": "https://lcinsight.net/og/franklin-crypto-index-etf-ezpz-adds-hyperliquid-hype-december-1.jpg",
-"hashtags": [
-"#ETF",
-"#Hyperliquid",
-"#HYPE",
-"#FranklinTempleton",
-"#Bitcoin"
-],
-"x_thread": [
-"🏦 Franklin Templeton's EZPZ crypto ETF adds HYPE as its 8th coin today, and HYPE rises 7% to $70\n\nAn SEC filing says Franklin's index fund starts holding Hyperliquid's token on December 1, next to bitcoin, ether and five others.",
-"Franklin Crypto Index ETF (ticker EZPZ) adds Hyperliquid's HYPE on December 1, 2026, per a prospectus supplement dated November 25 and filed with the SEC.",
-"HYPE becomes the fund's 8th coin, after bitcoin, ether, XRP, Solana, Dogecoin, Cardano and Stellar. The filing gives no weights.",
-"HYPE traded at $70.43 at 6:39 a.m. ET, up 7.4% in 24 hours, with a $16.74 billion market value, 10th on CoinGecko.",
-"Full story, with every source 👇\nhttps://lcinsight.net/news/franklin-templetons-ezpz-crypto-etf-adds-hype-as-its-8th-coin-today.html\n#ETF #Hyperliquid"
-]
-},
-{
-"slug": "etf-whale-flows-december-1-bitcoin-etfs-lost-5-53b-in-november",
-"url": "https://lcinsight.net/news/etf-and-whale-flows-december-1-bitcoin-etfs-lost-5-53-billion-in.html",
-"title": "ETF & Whale Flows, December 1: bitcoin ETFs lost $5.53 billion in November, 9 red days in a row",
-"dek": "Monday's $423.5 million outflow closed bitcoin funds' worst stretch of the month. Ether funds lost $1.21 billion in November and have now bled for 10 straight trading days.",
-"category": "ETFs",
-"guide": false,
-"hot": true,
-"published": "2026-12-01T06:45:00-05:00",
-"image": "https://lcinsight.net/og/etf-whale-flows-december-1-bitcoin-etfs-lost-5-53b-in-november.jpg",
-"hashtags": [
-"#DeepSea",
-"#Desea",
-"#ETFWhaleFlows",
-"#ETF",
-"#Bitcoin"
-],
-"x_thread": [
-"🐋 ETF & Whale Flows, December 1: bitcoin ETFs lost $5.53 billion in November, 9 red days in a row\n\nMonday's $423.5 million outflow closed bitcoin funds' worst stretch of the month. Ether funds lost $1.21 billion in November and have now bled for 10 straight trading…",
-"U.S. spot bitcoin ETFs lost a net $5.53 billion in November, summing CoinMarketCap's daily rows for November 2 to 30. Only November 4 and 16 had inflows.",
-"Bitcoin funds have had outflows on 9 straight trading days since November 17, $3.38 billion in all. Monday, November 30, alone was $423.5 million.",
-"Spot ether ETFs lost $1.21 billion in November and $107.3 million on Monday, their 10th straight outflow day. Together the two groups lost $6.74 billion in the month.",
-"Full story, with every source 👇\nhttps://lcinsight.net/news/etf-and-whale-flows-december-1-bitcoin-etfs-lost-5-53-billion-in.html\n#DeepSea #Desea"
-]
-},
-{
-"slug": "uni-10-45m-shark-buy-was-two-transfers-from-one-wallet",
-"url": "https://lcinsight.net/news/the-10-45-million-uni-shark-buy-was-two-transfers-from-one-wallet-in.html",
-"title": "The $10.45 million UNI 'shark buy' was two transfers from one wallet in the same second",
-"dek": "DeepSea's table shows sharks bought $10.45 million of Uniswap's UNI in a day. Etherscan shows no purchase. One wallet sent 2.1 million UNI to two others at 11:31 p.m. ET Monday.",
-"category": "Markets",
-"guide": false,
-"hot": true,
-"published": "2026-12-01T06:45:00-05:00",
-"image": "https://lcinsight.net/og/uni-10-45m-shark-buy-was-two-transfers-from-one-wallet.jpg",
-"hashtags": [
-"#DeepSea",
-"#Desea",
-"#Uniswap",
-"#UNI",
-"#Whales"
-],
-"x_thread": [
-"🐋 The $10.45 million UNI 'shark buy' was two transfers from one wallet in the same second\n\nDeepSea's table shows sharks bought $10.45 million of Uniswap's UNI in a day. Etherscan shows no purchase. One wallet sent 2.1 million UNI to two others at 11:31 p.m. ET Monday.",
-"DeepSea's 24-hour table, built at 6:35 a.m. ET on December 1, shows four shark wallets bought $10,452,214 of UNI and sold $285,874.",
-"Etherscan shows the two buy lines were plain transfers of 2,014,965.62 UNI and 82,659.67 UNI, both sent by the same wallet at 11:31 p.m. ET on November 30. No swap took place.",
-"The 2.01 million UNI, about 0.33% of UNI in circulation, had not moved again by 5:56 a.m. ET. UNI traded at $4.95, up 5.9% in 24 hours and down 31.7% in 30 days, per CoinGecko.",
-"Full story, with every source 👇\nhttps://lcinsight.net/news/the-10-45-million-uni-shark-buy-was-two-transfers-from-one-wallet-in.html\n#DeepSea #Desea"
-]
-},
-{
-"slug": "tether-usdt-shrank-6-5-billion-in-november-usdc-2-6-billion",
-"url": "https://lcinsight.net/news/usdt-and-usdc-shrank-9-1-billion-in-november-as-tether-lost-6-5.html",
-"title": "USDT and USDC shrank $9.1 billion in November as Tether lost $6.5 billion",
-"dek": "The two biggest stablecoins both got smaller last month, USDT by $6.5 billion and USDC by $2.6 billion. When stablecoins shrink, it can mean money is leaving crypto.",
-"category": "Markets",
-"guide": false,
-"hot": true,
-"published": "2026-12-01T01:20:00-05:00",
-"image": "https://lcinsight.net/og/tether-usdt-shrank-6-5-billion-in-november-usdc-2-6-billion.jpg",
-"hashtags": [
-"#Stablecoins",
-"#Tether",
-"#USDT",
-"#USDC",
-"#Circle"
-],
-"x_thread": [
-"📉 USDT and USDC shrank $9.1 billion in November as Tether lost $6.5 billion\n\nThe two biggest stablecoins both got smaller last month, USDT by $6.5 billion and USDC by $2.6 billion. When stablecoins shrink, it can mean money is leaving crypto.",
-"Tether's USDT fell from $180.04 billion to $173.52 billion in November, a drop of $6.52 billion (3.6%), per CoinGecko daily data.",
-"Circle's USDC fell from $71.72 billion to $69.13 billion, down $2.59 billion (also 3.6%). Together the two lost $9.11 billion.",
-"USDT has shrunk steadily since October 10, its 60-day high. At 12:48 a.m. ET on December 1 it stood at $173.16 billion, $10.95 billion below that high and $17.03 billion below its May 24 level of $190.20 billion.",
-"Full story, with every source 👇\nhttps://lcinsight.net/news/usdt-and-usdc-shrank-9-1-billion-in-november-as-tether-lost-6-5.html\n#Stablecoins #Tether"
-]
-},
-{
-"slug": "derive-climbs-13-percent-to-42-cents-as-trading-nearly-triples",
-"url": "https://lcinsight.net/news/derive-climbs-13-percent-to-0-42-as-trading-nearly-triples-its-second.html",
-"title": "Derive climbs 13% to $0.42 as trading nearly triples, its second jump in 10 days",
-"dek": "Most of the gain came in five hours on Monday evening, while bitcoin stood still. DRV is now 35% above its price after the November 21 jump and 26% below its October record.",
-"category": "Markets",
-"guide": false,
-"hot": true,
-"published": "2026-11-30T23:15:00-05:00",
-"image": "https://lcinsight.net/og/derive-climbs-13-percent-to-42-cents-as-trading-nearly-triples.jpg",
-"hashtags": [
-"#Derive",
-"#DRV",
-"#DeFi",
-"#Derivatives",
-"#PriceMoves"
-],
-"x_thread": [
-"📈 Derive climbs 13% to $0.42 as trading nearly triples, its second jump in 10 days\n\nMost of the gain came in five hours on Monday evening, while bitcoin stood still. DRV is now 35% above its price after the November 21 jump and 26% below its October record.",
-"Derive's DRV token traded at $0.4193 at 11:02 p.m. ET on Monday, November 30, 2026, up 12.8% in 24 hours and 26.3% in seven days, CoinGecko data show.",
-"Most of the move came between 4 p.m. ET ($0.3644) and 9 p.m. ET ($0.4266), a 17% climb in five hours. Bitcoin was flat over the same 24 hours at $60,461.",
-"About $16.5 million of DRV traded in 24 hours, up from about $6 million on Sunday evening. Upbit's Korean won market led with 14.2%, ahead of Coinbase (13.1%) and Gate (12.4%).",
-"Full story, with every source 👇\nhttps://lcinsight.net/news/derive-climbs-13-percent-to-0-42-as-trading-nearly-triples-its-second.html\n#Derive #DRV"
 ]
 }
 ]
