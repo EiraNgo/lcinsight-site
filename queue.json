@@ -1,15 +1,5 @@
 [
  {
-  "id": "trend:genlayer:20261217",
-  "kind": "trending",
-  "hint": "GenLayer (GEN) trending #2 on CoinGecko, +15.7% 24h",
-  "source": "https://www.coingecko.com/en/coins/genlayer",
-  "data": {
-   "ch24": 15.692030140957721
-  },
-  "found": "2026-12-17T04:13:42Z"
- },
- {
   "id": "reg:https://www.federalregister.gov/documents/2026/12/17/2026-25711/broker-dealer-financial-responsibility-rules-as-applied-to-tokenized-securities-and-non-security",
   "kind": "regulator",
   "hint": "US Federal Register: Broker-Dealer Financial Responsibility Rules as Applied to Tokenized Securities and Non-Security Crypto Assets",
@@ -502,5 +492,15 @@
    "ch24": -62.77339493493377
   },
   "found": "2026-12-20T03:39:33Z"
+ },
+ {
+  "id": "trend:antseed:20261220",
+  "kind": "trending",
+  "hint": "AntSeed (ANTS) trending #2 on CoinGecko, +15.1% 24h",
+  "source": "https://www.coingecko.com/en/coins/antseed",
+  "data": {
+   "ch24": 15.054306696608707
+  },
+  "found": "2026-12-20T05:18:10Z"
  }
 ]
