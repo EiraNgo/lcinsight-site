@@ -34,12 +34,6 @@
 "_warm:US SEC EDGAR 19b-4": "2026-11-07T03:34:50Z",
 "_warm:US SEC EDGAR 424B": "2026-11-07T03:34:50Z",
 "_warm:US OCC": "2026-11-13T00:51:14Z",
-"price:algorand:20261206:down": "2026-12-06T01:24:32Z",
-"price:starknet:20261206:up": "2026-12-06T01:24:32Z",
-"trend:starknet:20261206": "2026-12-06T01:24:32Z",
-"trend:algorand:20261206": "2026-12-06T01:24:32Z",
-"trend:nervos-network:20261206": "2026-12-06T01:58:05Z",
-"price:starknet:20261206:down": "2026-12-06T03:04:29Z",
 "price:rain:20261206:up": "2026-12-06T14:08:04Z",
 "price:pepe:20261206:up": "2026-12-06T15:13:53Z",
 "hack:Dory:1796515200": "2026-12-06T22:13:14Z",
@@ -155,5 +149,6 @@
 "hack:Gala Bridge:1797552000": "2026-12-19T18:59:12Z",
 "hack:EVAA Protocol:1797638400": "2026-12-19T18:59:12Z",
 "trend:natix-network:20261220": "2026-12-20T00:55:23Z",
-"price:bitway:20261220:down": "2026-12-20T01:06:25Z"
+"price:bitway:20261220:down": "2026-12-20T01:06:25Z",
+"trend:jelly-my-jelly:20261220": "2026-12-20T03:39:33Z"
 }

@@ -1,15 +1,5 @@
 [
  {
-  "id": "trend:notcoin:20261217",
-  "kind": "trending",
-  "hint": "Notcoin (NOT) trending #2 on CoinGecko, +107.2% 24h",
-  "source": "https://www.coingecko.com/en/coins/notcoin",
-  "data": {
-   "ch24": 107.20363479545748
-  },
-  "found": "2026-12-17T02:44:17Z"
- },
- {
   "id": "trend:genlayer:20261217",
   "kind": "trending",
   "hint": "GenLayer (GEN) trending #2 on CoinGecko, +15.7% 24h",
@@ -502,5 +492,15 @@
    "mcap_rank": 40
   },
   "found": "2026-12-20T01:06:25Z"
+ },
+ {
+  "id": "trend:jelly-my-jelly:20261220",
+  "kind": "trending",
+  "hint": "Jelly-My-Jelly (JELLYJELLY) trending #3 on CoinGecko, -62.8% 24h",
+  "source": "https://www.coingecko.com/en/coins/jelly-my-jelly",
+  "data": {
+   "ch24": -62.77339493493377
+  },
+  "found": "2026-12-20T03:39:33Z"
  }
 ]
