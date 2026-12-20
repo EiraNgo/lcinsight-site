@@ -489,5 +489,18 @@
    "ch24": -15.671833796964707
   },
   "found": "2026-12-20T00:55:23Z"
+ },
+ {
+  "id": "price:bitway:20261220:down",
+  "kind": "price",
+  "hint": "Bitway (BTW) -11.3% in 1h, -23.1% in 24h, now $2.8",
+  "source": "https://www.coingecko.com/en/coins/bitway",
+  "data": {
+   "h1": -11.2605,
+   "h24": -23.14597,
+   "price": 2.8,
+   "mcap_rank": 40
+  },
+  "found": "2026-12-20T01:06:25Z"
  }
 ]
