@@ -1,19 +1,5 @@
 [
  {
-  "id": "hack:Initia:1797379200",
-  "kind": "hack",
-  "hint": "Initia hacked/exploited, ~$3.5M (Access Control)",
-  "source": "https://defillama.com/hacks",
-  "data": {
-   "amount": 3500000,
-   "chain": [
-    "Initia"
-   ],
-   "technique": "Caller Impersonation"
-  },
-  "found": "2026-12-16T19:02:57Z"
- },
- {
   "id": "trend:notcoin:20261217",
   "kind": "trending",
   "hint": "Notcoin (NOT) trending #2 on CoinGecko, +107.2% 24h",
@@ -493,5 +479,15 @@
    "technique": null
   },
   "found": "2026-12-19T18:59:12Z"
+ },
+ {
+  "id": "trend:natix-network:20261220",
+  "kind": "trending",
+  "hint": "NATIX Network (NATIX) trending #3 on CoinGecko, -15.7% 24h",
+  "source": "https://www.coingecko.com/en/coins/natix-network",
+  "data": {
+   "ch24": -15.671833796964707
+  },
+  "found": "2026-12-20T00:55:23Z"
  }
 ]

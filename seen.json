@@ -34,10 +34,6 @@
 "_warm:US SEC EDGAR 19b-4": "2026-11-07T03:34:50Z",
 "_warm:US SEC EDGAR 424B": "2026-11-07T03:34:50Z",
 "_warm:US OCC": "2026-11-13T00:51:14Z",
-"price:algorand:20261205:down": "2026-12-05T19:07:44Z",
-"price:starknet:20261205:up": "2026-12-05T19:07:44Z",
-"trend:nervos-network:20261205": "2026-12-05T19:18:49Z",
-"price:hedera-hashgraph:20261205:up": "2026-12-05T23:12:01Z",
 "price:algorand:20261206:down": "2026-12-06T01:24:32Z",
 "price:starknet:20261206:up": "2026-12-06T01:24:32Z",
 "trend:starknet:20261206": "2026-12-06T01:24:32Z",
@@ -157,5 +153,6 @@
 "reg:https://spk.gov.tr/kurumlar/kripto-varlik-hizmet-saglayicilar": "2026-12-19T14:26:31Z",
 "trend:morpho:20261219": "2026-12-19T18:59:12Z",
 "hack:Gala Bridge:1797552000": "2026-12-19T18:59:12Z",
-"hack:EVAA Protocol:1797638400": "2026-12-19T18:59:12Z"
+"hack:EVAA Protocol:1797638400": "2026-12-19T18:59:12Z",
+"trend:natix-network:20261220": "2026-12-20T00:55:23Z"
 }
