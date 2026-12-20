@@ -1,15 +1,5 @@
 [
  {
-  "id": "reg:https://www.federalregister.gov/documents/2026/12/17/2026-25711/broker-dealer-financial-responsibility-rules-as-applied-to-tokenized-securities-and-non-security",
-  "kind": "regulator",
-  "hint": "US Federal Register: Broker-Dealer Financial Responsibility Rules as Applied to Tokenized Securities and Non-Security Crypto Assets",
-  "source": "https://www.federalregister.gov/documents/2026/12/17/2026-25711/broker-dealer-financial-responsibility-rules-as-applied-to-tokenized-securities-and-non-security",
-  "data": {
-   "source": "US Federal Register"
-  },
-  "found": "2026-12-17T11:24:31Z"
- },
- {
   "id": "price:worldcoin-wld:20261217:down",
   "kind": "price",
   "hint": "Worldcoin (WLD) -0.8% in 1h, +27.7% in 24h, now $0.236263",
@@ -502,5 +492,15 @@
    "ch24": 15.054306696608707
   },
   "found": "2026-12-20T05:18:10Z"
+ },
+ {
+  "id": "trend:skyai:20261220",
+  "kind": "trending",
+  "hint": "SkyAI (SKYAI) trending #2 on CoinGecko, +57.2% 24h",
+  "source": "https://www.coingecko.com/en/coins/skyai",
+  "data": {
+   "ch24": 57.21010642751333
+  },
+  "found": "2026-12-20T13:26:25Z"
  }
 ]
