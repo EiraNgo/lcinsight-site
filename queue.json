@@ -1,35 +1,5 @@
 [
  {
-  "id": "trend:monad:20261218",
-  "kind": "trending",
-  "hint": "Monad (MON) trending #3 on CoinGecko, +15.0% 24h",
-  "source": "https://www.coingecko.com/en/coins/monad",
-  "data": {
-   "ch24": 15.025154361031563
-  },
-  "found": "2026-12-18T07:28:33Z"
- },
- {
-  "id": "trend:elrond-erd-2:20261218",
-  "kind": "trending",
-  "hint": "MultiversX (EGLD) trending #3 on CoinGecko, +39.3% 24h",
-  "source": "https://www.coingecko.com/en/coins/elrond-erd-2",
-  "data": {
-   "ch24": 39.30319705196734
-  },
-  "found": "2026-12-18T08:01:32Z"
- },
- {
-  "id": "reg:https://www.sec.gov/Archives/edgar/data/1588489/000119312526501637/0001193125-26-501637-index.htm",
-  "kind": "regulator",
-  "hint": "US SEC EDGAR 424B: 424B3 - Grayscale Bitcoin Trust ETF (0001588489) (Filer)",
-  "source": "https://www.sec.gov/Archives/edgar/data/1588489/000119312526501637/0001193125-26-501637-index.htm",
-  "data": {
-   "source": "US SEC EDGAR 424B"
-  },
-  "found": "2026-12-18T11:10:03Z"
- },
- {
   "id": "trend:antseed:20261218",
   "kind": "trending",
   "hint": "AntSeed (ANTS) trending #1 on CoinGecko, +25.4% 24h",
@@ -528,5 +498,15 @@
    "ch24": 22.59147945353611
   },
   "found": "2026-12-21T05:57:01Z"
+ },
+ {
+  "id": "trend:home:20261221",
+  "kind": "trending",
+  "hint": "HOME (HOME) trending #3 on CoinGecko, +112.0% 24h",
+  "source": "https://www.coingecko.com/en/coins/home",
+  "data": {
+   "ch24": 111.96489213294277
+  },
+  "found": "2026-12-21T12:53:54Z"
  }
 ]

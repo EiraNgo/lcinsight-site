@@ -34,10 +34,6 @@
 "_warm:US SEC EDGAR 19b-4": "2026-11-07T03:34:50Z",
 "_warm:US SEC EDGAR 424B": "2026-11-07T03:34:50Z",
 "_warm:US OCC": "2026-11-13T00:51:14Z",
-"trend:aztec:20261207": "2026-12-07T07:20:41Z",
-"price:bitway:20261207:down": "2026-12-07T08:16:51Z",
-"reg:https://www.fca.org.uk/news/press-releases/fca-bank-england-transform-uk-wholesale-markets-tokenisation": "2026-12-07T08:39:30Z",
-"price:pieverse:20261207:up": "2026-12-07T10:08:14Z",
 "price:memecore:20261207:down": "2026-12-07T23:30:23Z",
 "trend:zetachain:20261207": "2026-12-07T23:30:23Z",
 "price:memecore:20261208:down": "2026-12-08T00:03:48Z",
@@ -154,5 +150,6 @@
 "trend:ondo-finance:20261221": "2026-12-21T00:10:12Z",
 "price:bitway:20261221:up": "2026-12-21T02:03:24Z",
 "trend:starknet:20261221": "2026-12-21T03:20:29Z",
-"trend:genlayer:20261221": "2026-12-21T05:57:01Z"
+"trend:genlayer:20261221": "2026-12-21T05:57:01Z",
+"trend:home:20261221": "2026-12-21T12:53:54Z"
 }
