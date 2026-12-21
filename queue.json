@@ -518,5 +518,18 @@
    "source": "UK FCA"
   },
   "found": "2026-12-21T13:05:08Z"
+ },
+ {
+  "id": "price:ondo-finance:20261221:down",
+  "kind": "price",
+  "hint": "Ondo (ONDO) -4.7% in 1h, -26.5% in 24h, now $0.161038",
+  "source": "https://www.coingecko.com/en/coins/ondo-finance",
+  "data": {
+   "h1": -4.7446,
+   "h24": -26.49986,
+   "price": 0.161038,
+   "mcap_rank": 71
+  },
+  "found": "2026-12-21T14:11:36Z"
  }
 ]
