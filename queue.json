@@ -1,35 +1,5 @@
 [
  {
-  "id": "trend:velo:20261217",
-  "kind": "trending",
-  "hint": "Velo (VELO) trending #3 on CoinGecko, -31.3% 24h",
-  "source": "https://www.coingecko.com/en/coins/velo",
-  "data": {
-   "ch24": -31.261672184310243
-  },
-  "found": "2026-12-17T23:42:09Z"
- },
- {
-  "id": "reg:https://www.sec.gov/newsroom/press-releases/2026-115-sec-eight-entities-used-fake-crypto-asset-trading-platforms-steal-more-37-million-us-investors",
-  "kind": "regulator",
-  "hint": "US SEC: SEC: Eight Entities Used Fake Crypto Asset Trading Platforms to Steal More Than $37 Million From U.S. Investors\n The Securities and Exchange Commission today charged eight Colorado-based entities, lik",
-  "source": "https://www.sec.gov/newsroom/press-releases/2026-115-sec-eight-entities-used-fake-crypto-asset-trading-platforms-steal-more-37-million-us-investors",
-  "data": {
-   "source": "US SEC"
-  },
-  "found": "2026-12-17T23:54:13Z"
- },
- {
-  "id": "trend:velo:20261218",
-  "kind": "trending",
-  "hint": "Velo (VELO) trending #2 on CoinGecko, -30.0% 24h",
-  "source": "https://www.coingecko.com/en/coins/velo",
-  "data": {
-   "ch24": -30.01861426336207
-  },
-  "found": "2026-12-18T00:06:19Z"
- },
- {
   "id": "trend:ethena:20261218",
   "kind": "trending",
   "hint": "Ethena (ENA) trending #3 on CoinGecko, +15.2% 24h",
@@ -522,5 +492,28 @@
    "ch24": -15.05808020520793
   },
   "found": "2026-12-20T22:26:47Z"
+ },
+ {
+  "id": "price:bitway:20261221:down",
+  "kind": "price",
+  "hint": "Bitway (BTW) -7.5% in 1h, -47.8% in 24h, now $1.78",
+  "source": "https://www.coingecko.com/en/coins/bitway",
+  "data": {
+   "h1": -7.5359,
+   "h24": -47.79954,
+   "price": 1.78,
+   "mcap_rank": 57
+  },
+  "found": "2026-12-21T00:10:12Z"
+ },
+ {
+  "id": "trend:ondo-finance:20261221",
+  "kind": "trending",
+  "hint": "Ondo (ONDO) trending #1 on CoinGecko, -15.3% 24h",
+  "source": "https://www.coingecko.com/en/coins/ondo-finance",
+  "data": {
+   "ch24": -15.349172949148244
+  },
+  "found": "2026-12-21T00:10:12Z"
  }
 ]
