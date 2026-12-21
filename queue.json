@@ -1,15 +1,5 @@
 [
  {
-  "id": "trend:ethena:20261218",
-  "kind": "trending",
-  "hint": "Ethena (ENA) trending #3 on CoinGecko, +15.2% 24h",
-  "source": "https://www.coingecko.com/en/coins/ethena",
-  "data": {
-   "ch24": 15.227363259451336
-  },
-  "found": "2026-12-18T00:54:23Z"
- },
- {
   "id": "trend:akedo:20261218",
   "kind": "trending",
   "hint": "Akedo (AKE) trending #2 on CoinGecko, +28.0% 24h",
@@ -515,5 +505,18 @@
    "ch24": -15.349172949148244
   },
   "found": "2026-12-21T00:10:12Z"
+ },
+ {
+  "id": "price:bitway:20261221:up",
+  "kind": "price",
+  "hint": "Bitway (BTW) +3.2% in 1h, -43.3% in 24h, now $1.84",
+  "source": "https://www.coingecko.com/en/coins/bitway",
+  "data": {
+   "h1": 3.2148,
+   "h24": -43.26108,
+   "price": 1.84,
+   "mcap_rank": 54
+  },
+  "found": "2026-12-21T02:03:24Z"
  }
 ]
