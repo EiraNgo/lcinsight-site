@@ -1,35 +1,5 @@
 [
  {
-  "id": "trend:antseed:20261218",
-  "kind": "trending",
-  "hint": "AntSeed (ANTS) trending #1 on CoinGecko, +25.4% 24h",
-  "source": "https://www.coingecko.com/en/coins/antseed",
-  "data": {
-   "ch24": 25.372043096425966
-  },
-  "found": "2026-12-18T15:31:21Z"
- },
- {
-  "id": "reg:https://www.sec.gov/Archives/edgar/data/2103976/000110465926139076/0001104659-26-139076-index.htm",
-  "kind": "regulator",
-  "hint": "US SEC EDGAR 424B: 424B3 - Morgan Stanley Ethereum Trust (0002103976) (Filer)",
-  "source": "https://www.sec.gov/Archives/edgar/data/2103976/000110465926139076/0001104659-26-139076-index.htm",
-  "data": {
-   "source": "US SEC EDGAR 424B"
-  },
-  "found": "2026-12-18T20:01:02Z"
- },
- {
-  "id": "reg:https://www.sec.gov/Archives/edgar/data/2103547/000110465926139074/0001104659-26-139074-index.htm",
-  "kind": "regulator",
-  "hint": "US SEC EDGAR 424B: 424B3 - Morgan Stanley Solana Trust (0002103547) (Filer)",
-  "source": "https://www.sec.gov/Archives/edgar/data/2103547/000110465926139074/0001104659-26-139074-index.htm",
-  "data": {
-   "source": "US SEC EDGAR 424B"
-  },
-  "found": "2026-12-18T20:01:02Z"
- },
- {
   "id": "trend:extended-2:20261218",
   "kind": "trending",
   "hint": "Extended (XTEN) trending #3 on CoinGecko, +16.8% 24h",
@@ -531,5 +501,51 @@
    "mcap_rank": 71
   },
   "found": "2026-12-21T14:11:36Z"
+ },
+ {
+  "id": "hack:Doge.gay Bridge:1797724800",
+  "kind": "hack",
+  "hint": "Doge.gay Bridge hacked/exploited, ~$4.9M (Bridge & Cross-Chain)",
+  "source": "https://defillama.com/hacks",
+  "data": {
+   "amount": 4900000,
+   "chain": [
+    "Ethereum",
+    "BSC",
+    "Dogecoin"
+   ],
+   "technique": "Unbacked Cross-Chain Mint"
+  },
+  "found": "2026-12-21T22:20:49Z"
+ },
+ {
+  "id": "hack:DexFi Aggregator:1797724800",
+  "kind": "hack",
+  "hint": "DexFi Aggregator hacked/exploited, ~$1.2M (Access Control)",
+  "source": "https://defillama.com/hacks",
+  "data": {
+   "amount": 1200000,
+   "chain": [
+    "Base",
+    "Arbitrum",
+    "Robinhood Chain"
+   ],
+   "technique": "Proxy Upgrade Hijack"
+  },
+  "found": "2026-12-21T22:20:49Z"
+ },
+ {
+  "id": "hack:TAC Cross Chain Layer:1797811200",
+  "kind": "hack",
+  "hint": "TAC Cross Chain Layer hacked/exploited, ~$5.0M ()",
+  "source": "https://defillama.com/hacks",
+  "data": {
+   "amount": 4970000,
+   "chain": [
+    "TAC"
+   ],
+   "technique": null
+  },
+  "found": "2026-12-21T22:20:49Z"
  }
 ]
