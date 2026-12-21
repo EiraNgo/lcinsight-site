@@ -1,5 +1,30 @@
 [
 {
+"slug": "starknet-strk-up-20-percent-new-blockchain-bridge-not-started",
+"url": "https://lcinsight.net/news/starknets-strk-jumps-20-percent-in-a-day-while-the-bridge-to-its-new.html",
+"title": "Starknet's STRK jumps 20% in a day while the bridge to its new blockchain is \"Not started\"",
+"dek": "STRK rose to $0.0548 on Sunday as bitcoin and ether fell. Starknet aims to open a public test version of its own quantum-resistant blockchain around mid-January, and its code page shows how much is left to build.",
+"category": "Markets",
+"guide": false,
+"hot": true,
+"published": "2026-12-20T23:23:00-05:00",
+"image": "https://lcinsight.net/og/starknet-strk-up-20-percent-new-blockchain-bridge-not-started.jpg",
+"hashtags": [
+"#Starknet",
+"#STRK",
+"#Quantum",
+"#Layer1",
+"#PriceMoves"
+],
+"x_thread": [
+"📈 Starknet's STRK jumps 20% in a day while the bridge to its new blockchain is \"Not started\"\n\nSTRK rose to $0.0548 on Sunday as bitcoin and ether fell. Starknet aims to open a public test version of its own quantum-resistant blockchain around mid-January, and its code…",
+"STRK traded at $0.0548 at 11:15 p.m. ET on December 20, 2026, up 19.7% in 24 hours and 30.6% in seven days, while bitcoin fell 2.0%, CoinGecko data show.",
+"Starknet plans its own blockchain with STRK as the native token. Its public code page lists the STRK bridge as \"Not started\" and says the code is unaudited.",
+"The Starknet Foundation said on December 18 that it will end all current validator delegations and offer selected validators a fixed 10 million STRK each.",
+"Full story, with every source 👇\nhttps://lcinsight.net/news/starknets-strk-jumps-20-percent-in-a-day-while-the-bridge-to-its-new.html\n#Starknet #STRK"
+]
+},
+{
 "slug": "bitway-btw-loses-49-percent-in-a-day-shorts-paid-10-days",
 "url": "https://lcinsight.net/news/bitway-btw-lost-49-percent-in-a-day-after-shorts-paid-to-bet-against.html",
 "title": "Bitway (BTW) lost 49% in a day, after shorts paid to bet against it for 10 days straight",
@@ -4582,31 +4607,6 @@
 "#Whales",
 "#Sharks",
 "#Ethereum"
-]
-},
-{
-"slug": "two-tron-wallets-put-18-35m-of-usdd-into-usdt-swap-module-in-a-day",
-"url": "https://lcinsight.net/news/two-tron-wallets-fed-18-35-million-of-usdd-into-a-usdt-swap-module-in.html",
-"title": "Two Tron wallets fed $18.35 million of USDD into a USDT swap module in a day, and the peg held",
-"dek": "Sharks sold $32.65 million of USDD in 24 hours, DeepSea shows. Tronscan shows where much of it went. One wallet got 10.45 million new USDD, and the pair sent 18.35 million to the module that swaps it for USDT.",
-"category": "Markets",
-"guide": false,
-"hot": true,
-"published": "2026-12-01T06:47:00-05:00",
-"image": "https://lcinsight.net/og/two-tron-wallets-put-18-35m-of-usdd-into-usdt-swap-module-in-a-day.jpg",
-"hashtags": [
-"#DeepSea",
-"#Desea",
-"#USDD",
-"#Tron",
-"#Stablecoins"
-],
-"x_thread": [
-"⚡ Two Tron wallets fed $18.35 million of USDD into a USDT swap module in a day, and the peg held\n\nSharks sold $32.65 million of USDD in 24 hours, DeepSea shows. Tronscan shows where much of it went.",
-"Six shark wallets sold $32,653,008 of USDD on Tron and bought $17,197,796 in 27 trades, in DeepSea's 24-hour table built at 6:35 a.m. ET on December 1, 2026.",
-"On Tronscan, two of those wallets sent 18.35 million USDD to the contract tagged \"USDD: USDT PSM\", which swaps USDD and USDT at about one to one.",
-"USDD traded at $0.9982 on CoinGecko at 6:39 a.m. ET, in a 24-hour range of $0.9964 to $0.9993.",
-"Full story, with every source 👇\nhttps://lcinsight.net/news/two-tron-wallets-fed-18-35-million-of-usdd-into-a-usdt-swap-module-in.html\n#DeepSea #Desea"
 ]
 }
 ]
