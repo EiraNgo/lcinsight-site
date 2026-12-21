@@ -439,5 +439,7 @@
  "price:bitway:20261220:up",
  "trend:bitway:20261220",
  "trend:starknet:20261220",
- "trend:ondo-finance:20261220"
+ "trend:ondo-finance:20261220",
+ "price:bitway:20261221:down",
+ "trend:ondo-finance:20261221"
 ]
