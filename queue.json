@@ -1,15 +1,5 @@
 [
  {
-  "id": "trend:akedo:20261218",
-  "kind": "trending",
-  "hint": "Akedo (AKE) trending #2 on CoinGecko, +28.0% 24h",
-  "source": "https://www.coingecko.com/en/coins/akedo",
-  "data": {
-   "ch24": 28.013073081071504
-  },
-  "found": "2026-12-18T02:12:09Z"
- },
- {
   "id": "trend:monad:20261218",
   "kind": "trending",
   "hint": "Monad (MON) trending #3 on CoinGecko, +15.0% 24h",
@@ -518,5 +508,15 @@
    "mcap_rank": 54
   },
   "found": "2026-12-21T02:03:24Z"
+ },
+ {
+  "id": "trend:starknet:20261221",
+  "kind": "trending",
+  "hint": "Starknet (STRK) trending #3 on CoinGecko, +21.9% 24h",
+  "source": "https://www.coingecko.com/en/coins/starknet",
+  "data": {
+   "ch24": 21.88347093576195
+  },
+  "found": "2026-12-21T03:20:29Z"
  }
 ]
