@@ -1,43 +1,5 @@
 [
  {
-  "id": "trend:morpho:20261219",
-  "kind": "trending",
-  "hint": "Morpho (MORPHO) trending #3 on CoinGecko, +16.6% 24h",
-  "source": "https://www.coingecko.com/en/coins/morpho",
-  "data": {
-   "ch24": 16.61810503073638
-  },
-  "found": "2026-12-19T18:59:12Z"
- },
- {
-  "id": "hack:Gala Bridge:1797552000",
-  "kind": "hack",
-  "hint": "Gala Bridge hacked/exploited, ~$4.6M ()",
-  "source": "https://defillama.com/hacks",
-  "data": {
-   "amount": 4630000,
-   "chain": [
-    "Ethereum"
-   ],
-   "technique": null
-  },
-  "found": "2026-12-19T18:59:12Z"
- },
- {
-  "id": "hack:EVAA Protocol:1797638400",
-  "kind": "hack",
-  "hint": "EVAA Protocol hacked/exploited, ~$1.2M ()",
-  "source": "https://defillama.com/hacks",
-  "data": {
-   "amount": 1171793,
-   "chain": [
-    "TON"
-   ],
-   "technique": null
-  },
-  "found": "2026-12-19T18:59:12Z"
- },
- {
   "id": "trend:natix-network:20261220",
   "kind": "trending",
   "hint": "NATIX Network (NATIX) trending #3 on CoinGecko, -15.7% 24h",
@@ -310,5 +272,18 @@
    "source": "US SEC EDGAR 424B"
   },
   "found": "2026-12-22T18:19:36Z"
+ },
+ {
+  "id": "price:bitway:20261222:down",
+  "kind": "price",
+  "hint": "Bitway (BTW) -8.0% in 1h, -30.2% in 24h, now $1.11",
+  "source": "https://www.coingecko.com/en/coins/bitway",
+  "data": {
+   "h1": -7.9866,
+   "h24": -30.16918,
+   "price": 1.11,
+   "mcap_rank": 70
+  },
+  "found": "2026-12-22T19:03:31Z"
  }
 ]
