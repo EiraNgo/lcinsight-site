@@ -1,35 +1,5 @@
 [
  {
-  "id": "trend:monad:20261219",
-  "kind": "trending",
-  "hint": "Monad (MON) trending #3 on CoinGecko, +16.1% 24h",
-  "source": "https://www.coingecko.com/en/coins/monad",
-  "data": {
-   "ch24": 16.057810013258138
-  },
-  "found": "2026-12-19T04:13:15Z"
- },
- {
-  "id": "trend:river:20261219",
-  "kind": "trending",
-  "hint": "River (RIVER) trending #3 on CoinGecko, +20.7% 24h",
-  "source": "https://www.coingecko.com/en/coins/river",
-  "data": {
-   "ch24": 20.699828522556878
-  },
-  "found": "2026-12-19T05:29:58Z"
- },
- {
-  "id": "trend:initia:20261219",
-  "kind": "trending",
-  "hint": "Initia (INIT) trending #3 on CoinGecko, +31.3% 24h",
-  "source": "https://www.coingecko.com/en/coins/initia",
-  "data": {
-   "ch24": 31.27866795807125
-  },
-  "found": "2026-12-19T06:08:16Z"
- },
- {
   "id": "trend:bittensor:20261219",
   "kind": "trending",
   "hint": "Bittensor (TAO) trending #3 on CoinGecko, +15.5% 24h",
@@ -537,5 +507,18 @@
    "ch24": 38.61338017913815
   },
   "found": "2026-12-22T01:41:14Z"
+ },
+ {
+  "id": "price:bitway:20261222:up",
+  "kind": "price",
+  "hint": "Bitway (BTW) +0.6% in 1h, -26.2% in 24h, now $1.41",
+  "source": "https://www.coingecko.com/en/coins/bitway",
+  "data": {
+   "h1": 0.5856,
+   "h24": -26.17504,
+   "price": 1.41,
+   "mcap_rank": 62
+  },
+  "found": "2026-12-22T06:12:08Z"
  }
 ]

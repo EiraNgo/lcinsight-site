@@ -34,9 +34,6 @@
 "_warm:US SEC EDGAR 19b-4": "2026-11-07T03:34:50Z",
 "_warm:US SEC EDGAR 424B": "2026-11-07T03:34:50Z",
 "_warm:US OCC": "2026-11-13T00:51:14Z",
-"hack:MSTFinance:1796601600": "2026-12-08T02:28:19Z",
-"hack:Hegic:1796515200": "2026-12-08T02:28:19Z",
-"trend:starknet:20261208": "2026-12-08T03:13:06Z",
 "trend:ethena:20261208": "2026-12-08T21:40:59Z",
 "reg:https://www.sec.gov/newsroom/press-releases/2026-126-sec-proposes-amendments-broker-dealer-financial-responsibility-requirements-crypto-assets": "2026-12-08T21:40:59Z",
 "reg:https://www.cftc.gov/PressRoom/PressReleases/9331-26": "2026-12-08T21:52:03Z",
@@ -153,5 +150,6 @@
 "hack:DexFi Aggregator:1797724800": "2026-12-21T22:20:49Z",
 "hack:TAC Cross Chain Layer:1797811200": "2026-12-21T22:20:49Z",
 "trend:ondo-finance:20261222": "2026-12-22T00:01:11Z",
-"trend:genlayer:20261222": "2026-12-22T01:41:14Z"
+"trend:genlayer:20261222": "2026-12-22T01:41:14Z",
+"price:bitway:20261222:up": "2026-12-22T06:12:08Z"
 }
