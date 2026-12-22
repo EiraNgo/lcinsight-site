@@ -305,5 +305,31 @@
    "ch24": 15.90241439980988
   },
   "found": "2026-12-22T20:45:06Z"
+ },
+ {
+  "id": "price:bitcoin:20261222:up",
+  "kind": "price",
+  "hint": "Bitcoin (BTC) +3.3% in 1h, +5.1% in 24h, now $47,079",
+  "source": "https://www.coingecko.com/en/coins/bitcoin",
+  "data": {
+   "h1": 3.3034,
+   "h24": 5.06969,
+   "price": 47079,
+   "mcap_rank": 1
+  },
+  "found": "2026-12-22T21:07:31Z"
+ },
+ {
+  "id": "price:zcash:20261222:up",
+  "kind": "price",
+  "hint": "Zcash (ZEC) +12.5% in 1h, +17.1% in 24h, now $726.35",
+  "source": "https://www.coingecko.com/en/coins/zcash",
+  "data": {
+   "h1": 12.5304,
+   "h24": 17.11001,
+   "price": 726.35,
+   "mcap_rank": 11
+  },
+  "found": "2026-12-22T21:07:31Z"
  }
 ]
