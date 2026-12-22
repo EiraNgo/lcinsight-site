@@ -1,15 +1,5 @@
 [
  {
-  "id": "trend:extended-2:20261218",
-  "kind": "trending",
-  "hint": "Extended (XTEN) trending #3 on CoinGecko, +16.8% 24h",
-  "source": "https://www.coingecko.com/en/coins/extended-2",
-  "data": {
-   "ch24": 16.837351060490604
-  },
-  "found": "2026-12-18T23:43:17Z"
- },
- {
   "id": "trend:extended-2:20261219",
   "kind": "trending",
   "hint": "Extended (XTEN) trending #1 on CoinGecko, +16.3% 24h",
@@ -547,5 +537,15 @@
    "technique": null
   },
   "found": "2026-12-21T22:20:49Z"
+ },
+ {
+  "id": "trend:ondo-finance:20261222",
+  "kind": "trending",
+  "hint": "Ondo (ONDO) trending #1 on CoinGecko, -21.6% 24h",
+  "source": "https://www.coingecko.com/en/coins/ondo-finance",
+  "data": {
+   "ch24": -21.598946141138846
+  },
+  "found": "2026-12-22T00:01:11Z"
  }
 ]
