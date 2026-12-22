@@ -1,25 +1,5 @@
 [
  {
-  "id": "trend:extended-2:20261219",
-  "kind": "trending",
-  "hint": "Extended (XTEN) trending #1 on CoinGecko, +16.3% 24h",
-  "source": "https://www.coingecko.com/en/coins/extended-2",
-  "data": {
-   "ch24": 16.280501736134244
-  },
-  "found": "2026-12-19T00:05:33Z"
- },
- {
-  "id": "trend:gala:20261219",
-  "kind": "trending",
-  "hint": "GALA (GALA) trending #3 on CoinGecko, -15.2% 24h",
-  "source": "https://www.coingecko.com/en/coins/gala",
-  "data": {
-   "ch24": -15.249872117437766
-  },
-  "found": "2026-12-19T00:38:54Z"
- },
- {
   "id": "trend:monad:20261219",
   "kind": "trending",
   "hint": "Monad (MON) trending #3 on CoinGecko, +16.1% 24h",
@@ -547,5 +527,15 @@
    "ch24": -21.598946141138846
   },
   "found": "2026-12-22T00:01:11Z"
+ },
+ {
+  "id": "trend:genlayer:20261222",
+  "kind": "trending",
+  "hint": "GenLayer (GEN) trending #2 on CoinGecko, +38.6% 24h",
+  "source": "https://www.coingecko.com/en/coins/genlayer",
+  "data": {
+   "ch24": 38.61338017913815
+  },
+  "found": "2026-12-22T01:41:14Z"
  }
 ]
