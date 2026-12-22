@@ -1,5 +1,98 @@
 [
 {
+"slug": "aptos-enables-post-quantum-signatures-aip-137",
+"url": "https://lcinsight.net/news/aptos-turns-on-post-quantum-signatures-at-82-times-the-size-of-ed25519.html",
+"title": "Aptos turns on post-quantum signatures, at 82 times the size of Ed25519",
+"dek": "Aptos governance executed AIP-137 on December 21, enabling a hash-based signature standard built to resist quantum computers. The trade-off is size and speed.",
+"category": "Infrastructure",
+"guide": false,
+"hot": false,
+"published": "2026-12-22T07:00:00-05:00",
+"image": "https://lcinsight.net/og/aptos-enables-post-quantum-signatures-aip-137.jpg",
+"hashtags": [
+"#Aptos",
+"#PostQuantum",
+"#QuantumComputing",
+"#Security",
+"#Governance"
+]
+},
+{
+"slug": "congress-passes-death-bets-act-prediction-market-ban",
+"url": "https://lcinsight.net/news/congress-passes-its-first-prediction-market-law-no-bets-on-death-or.html",
+"title": "Congress passes its first prediction market law: no bets on death or war, sports untouched",
+"dek": "The DEATH BETS Act cleared the House on December 21 without opposition, sponsors say, a month after the Senate. It now needs only the president's signature.",
+"category": "Policy",
+"guide": false,
+"hot": true,
+"published": "2026-12-22T07:00:00-05:00",
+"image": "https://lcinsight.net/og/congress-passes-death-bets-act-prediction-market-ban.jpg",
+"hashtags": [
+"#PredictionMarkets",
+"#CFTC",
+"#Congress",
+"#Policy",
+"#Kalshi"
+],
+"x_thread": [
+"⚡ Congress passes its first prediction market law: no bets on death or war, sports untouched\n\nThe DEATH BETS Act cleared the House on December 21 without opposition, sponsors say, a month after the Senate. It now needs only the president's signature.",
+"The House passed S. 4035, the DEATH BETS Act, on December 21, 2026. The Senate passed it by unanimous consent in November.",
+"The bill bars CFTC-registered platforms from listing contracts on terrorism, assassination, war, U.S. military operations or a person's death.",
+"Sports contracts are left alone: the text says it does not affect their permissibility or pending court fights over them.",
+"Full story, with every source 👇\nhttps://lcinsight.net/news/congress-passes-its-first-prediction-market-law-no-bets-on-death-or.html\n#PredictionMarkets #CFTC"
+]
+},
+{
+"slug": "etf-and-whale-flows-december-22",
+"url": "https://lcinsight.net/news/etf-and-whale-flows-december-22-bitcoin-etfs-lose-193-1m-ether-funds.html",
+"title": "ETF & Whale Flows, December 22: Bitcoin ETFs lose $193.1M, ether funds add a third inflow day",
+"dek": "Monday's outflow takes bitcoin funds to $1.86 billion out this month on CoinMarketCap's count. On-chain, 10,394 BTC, about $473 million, moved to a brand new address.",
+"category": "ETFs",
+"guide": false,
+"hot": true,
+"published": "2026-12-22T07:00:00-05:00",
+"image": "https://lcinsight.net/og/etf-and-whale-flows-december-22.jpg",
+"hashtags": [
+"#ETFWhaleFlows",
+"#ETF",
+"#Bitcoin",
+"#Ethereum",
+"#Whales"
+],
+"x_thread": [
+"🐋 ETF & Whale Flows, December 22: Bitcoin ETFs lose $193.1M, ether funds add a third inflow day\n\nMonday's outflow takes bitcoin funds to $1.86 billion out this month on CoinMarketCap's count. On-chain, 10,394 BTC, about $473 million, moved to a brand new address.",
+"U.S. spot bitcoin ETFs had a net outflow of $193.1 million on Monday, December 21, CoinMarketCap's daily figures show, their fourth losing day in five.",
+"Spot ether ETFs took in $26.6 million, their third straight inflow, for $118.1 million over those three days.",
+"The day's largest bitcoin transfer sent 10,393.8 BTC, about $473 million, to an address that had never been used before.",
+"Full story, with every source 👇\nhttps://lcinsight.net/news/etf-and-whale-flows-december-22-bitcoin-etfs-lose-193-1m-ether-funds.html\n#ETFWhaleFlows #ETF"
+]
+},
+{
+"slug": "hyperliquid-validators-delist-apex-pnut-68-percent-stake",
+"url": "https://lcinsight.net/news/hyperliquid-validators-delist-apex-with-68-percent-of-stake-bringing.html",
+"title": "Hyperliquid validators delist APEX with 68% of stake, bringing delisted perps to 58 of 235",
+"dek": "Validators holding 68.1% of active stake backed removing the APEX contract, and open interest is now zero. PNUT went the same way in an earlier vote. Counting every past removal, 58 of Hyperliquid's 235 listed perps now carry a delisted flag.",
+"category": "Exchanges",
+"guide": false,
+"hot": true,
+"published": "2026-12-22T07:00:00-05:00",
+"image": "https://lcinsight.net/og/hyperliquid-validators-delist-apex-pnut-68-percent-stake.jpg",
+"hashtags": [
+"#Hyperliquid",
+"#Perps",
+"#Validators",
+"#Governance",
+"#Derivatives"
+],
+"x_thread": [
+"⚡ Hyperliquid validators delist APEX with 68% of stake, bringing delisted perps to 58 of 235\n\nValidators holding 68.1% of active stake backed removing the APEX contract, and open interest is now zero. PNUT went the same way in an earlier vote.",
+"Hyperliquid's API marks the APEX perpetual contract as delisted, with open interest of zero. Its last trade printed at 5:09 a.m. ET on December 22, 2026, at $0.1238.",
+"Seventeen of 27 active validators, holding 68.1% of active stake, voted to delist APEX. The four largest Hyper Foundation validators were among them.",
+"PNUT's contract is also delisted after 20 validators with 82.0% of stake voted for it. Counting all past removals, 58 of the 235 perps in Hyperliquid's list are flagged delisted.",
+"Full story, with every source 👇\nhttps://lcinsight.net/news/hyperliquid-validators-delist-apex-with-68-percent-of-stake-bringing.html\n#Hyperliquid #Perps"
+]
+},
+{
 "slug": "five-defi-hacks-two-days-tac-doge-gay-bridge-12m",
 "url": "https://lcinsight.net/news/five-defi-hacks-in-two-days-took-12-1-million-and-two-bridges-lost.html",
 "title": "Five DeFi hacks in two days took $12.1 million, and two bridges lost almost $10 million",
@@ -4561,91 +4654,6 @@
 "#Stablecoins",
 "#USDT",
 "#USDC",
-"#OnChainData"
-]
-},
-{
-"slug": "etf-whale-flows-december-4-bitcoin-etfs-lose-299-7m",
-"url": "https://lcinsight.net/news/etf-and-whale-flows-december-4-bitcoin-etfs-lose-299-7m-erasing.html",
-"title": "ETF & Whale Flows, December 4: bitcoin ETFs lose $720.1M, worst day in at least 3 months",
-"dek": "Final figures show U.S. spot bitcoin funds lost $720.1 million on Thursday, more than any day since at least early September. Ether funds lost $154.3 million. Bitcoin is near $51,000.",
-"category": "ETFs",
-"guide": false,
-"hot": true,
-"published": "2026-12-04T01:00:00-05:00",
-"image": "https://lcinsight.net/og/etf-whale-flows-december-4-bitcoin-etfs-lose-299-7m.jpg",
-"hashtags": [
-"#ETFWhaleFlows",
-"#ETF",
-"#Bitcoin",
-"#Ethereum"
-],
-"x_thread": [
-"🐋 ETF & Whale Flows, December 4: bitcoin ETFs lose $720.1M, worst day in at least 3 months\n\nFinal figures show U.S. spot bitcoin funds lost $720.1 million on Thursday, more than any day since at least early September. Ether funds lost $154.3 million.",
-"U.S. spot bitcoin ETFs had net outflows of $720.1 million on Thursday, December 3, in CoinMarketCap's final figure.",
-"That is the largest daily outflow in CoinMarketCap's 90-day series, which starts September 7. The previous biggest was $643.2 million on October 30.",
-"Spot ether ETFs lost $154.3 million, their biggest daily outflow since November 9 ($163.4 million).",
-"Full story, with every source 👇\nhttps://lcinsight.net/news/etf-and-whale-flows-december-4-bitcoin-etfs-lose-299-7m-erasing.html\n#ETFWhaleFlows #ETF"
-]
-},
-{
-"slug": "rumor-vs-record-crash-explainer-prices-true-nsa-whale-unverified",
-"url": "https://lcinsight.net/news/rumor-vs-record-crash-posts-prices-check-out-but-its-nsa-and-whale.html",
-"title": "Rumor vs record: crash post's prices check out, but its NSA and whale claims lack proof",
-"dek": "An explainer shared on social media blamed bitcoin's fall on liquidations, an NSA quantum warning and whale deposits. Of the seven lines we checked, the two price figures hold up and five could not be confirmed on primary records.",
-"category": "Markets",
-"guide": false,
-"hot": true,
-"published": "2026-12-04T01:00:00-05:00",
-"image": "https://lcinsight.net/og/rumor-vs-record-crash-explainer-prices-true-nsa-whale-unverified.jpg",
-"hashtags": [
-"#RumorCheck",
-"#Bitcoin",
-"#Ethereum",
-"#Whales",
-"#Data"
-],
-"x_thread": [
-"🐋 Rumor vs record: crash post's prices check out, but its NSA and whale claims lack proof\n\nAn explainer shared on social media blamed bitcoin's fall on liquidations, an NSA quantum warning and whale deposits.",
-"The post's bitcoin price of $52,846.86 and ether price of $1,527.40 match CoinGecko and CoinMarketCap data from about 6 a.m. to 6:35 a.m. ET on December 3, 2026.",
-"Its claim that the NSA advised an \"immediate shift\" to post-quantum cryptography on December 2 has no match on the NSA's post-quantum page, whose latest dated post-quantum item is from March 4, 2025.",
-"A 4,501 BTC whale deposit, six 17-year-old miner wallets and $1.86 billion in liquidations come with no addresses or primary data, so we rate them unverified.",
-"Full story, with every source 👇\nhttps://lcinsight.net/news/rumor-vs-record-crash-posts-prices-check-out-but-its-nsa-and-whale.html\n#RumorCheck #Bitcoin"
-]
-},
-{
-"slug": "bitcoin-low-deepens-to-50785-three-rebounds-fade",
-"url": "https://lcinsight.net/news/bitcoin-sinks-to-50-785-its-lowest-since-august-2024-as-three-rebounds.html",
-"title": "Bitcoin sinks to $50,785, its lowest since August 2024, as three rebounds above $53,000 fade",
-"dek": "After our $52,515 report, bitcoin kept falling to a daily low of $50,785.41 on December 3. It bounced to $54,834, slid back twice and sat near $51,500 at midnight ET. Ether held up far better.",
-"category": "Markets",
-"guide": false,
-"hot": false,
-"published": "2026-12-04T00:55:00-05:00",
-"image": "https://lcinsight.net/og/bitcoin-low-deepens-to-50785-three-rebounds-fade.jpg",
-"hashtags": [
-"#Bitcoin",
-"#Ethereum",
-"#PriceMoves",
-"#Markets",
-"#Data"
-]
-},
-{
-"slug": "hyperliquid-24h-volume-doubles-to-16-35b-in-six-hours",
-"url": "https://lcinsight.net/news/hyperliquids-24-hour-volume-more-than-doubled-to-16-35-billion-in-six.html",
-"title": "Hyperliquid's 24-hour volume more than doubled to $16.35 billion in six hours of the crash",
-"dek": "On-chain exchanges got busy as bitcoin fell. Hyperliquid's rolling 24-hour volume jumped from $7.57 billion at midnight ET to $16.35 billion by 6 a.m., and Uniswap v3 on Ethereum traded 2.6 times as much as a day earlier.",
-"category": "DeFi",
-"guide": false,
-"hot": false,
-"published": "2026-12-03T07:15:00-05:00",
-"image": "https://lcinsight.net/og/hyperliquid-24h-volume-doubles-to-16-35b-in-six-hours.jpg",
-"hashtags": [
-"#Hyperliquid",
-"#Uniswap",
-"#PerpetualFutures",
-"#TradingVolume",
 "#OnChainData"
 ]
 }
