@@ -354,5 +354,18 @@
    "ch24": 120.26465030333154
   },
   "found": "2026-12-23T11:57:41Z"
+ },
+ {
+  "id": "price:bitway:20261223:up",
+  "kind": "price",
+  "hint": "Bitway (BTW) +3.1% in 1h, -25.1% in 24h, now $1.001",
+  "source": "https://www.coingecko.com/en/coins/bitway",
+  "data": {
+   "h1": 3.0915,
+   "h24": -25.12424,
+   "price": 1.001,
+   "mcap_rank": 75
+  },
+  "found": "2026-12-23T13:05:36Z"
  }
 ]

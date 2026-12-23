@@ -34,7 +34,6 @@
 "_warm:US SEC EDGAR 19b-4": "2026-11-07T03:34:50Z",
 "_warm:US SEC EDGAR 424B": "2026-11-07T03:34:50Z",
 "_warm:US OCC": "2026-11-13T00:51:14Z",
-"trend:iotex:20261209": "2026-12-09T12:08:41Z",
 "trend:lil-shrub:20261210": "2026-12-10T00:30:57Z",
 "trend:pons:20261210": "2026-12-10T00:30:57Z",
 "reg:https://www.sec.gov/newsroom/press-releases/2026-118-sec-investor-advisory-committee-host-dec-3-virtual-meeting": "2026-12-10T00:42:09Z",
@@ -155,5 +154,6 @@
 "trend:zcash:20261223": "2026-12-23T00:06:28Z",
 "reg:https://www.sec.gov/newsroom/press-releases/2026-126-sec-proposes-amendments-broker-dealer-financial-responsibility-requirements-crypto-assets": "2026-12-23T00:17:43Z",
 "reg:https://www.cftc.gov/PressRoom/PressReleases/9331-26": "2026-12-23T00:17:44Z",
-"trend:dia-data:20261223": "2026-12-23T11:57:41Z"
+"trend:dia-data:20261223": "2026-12-23T11:57:41Z",
+"price:bitway:20261223:up": "2026-12-23T13:05:36Z"
 }
