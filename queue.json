@@ -367,5 +367,25 @@
    "ch24": 27.79731537809294
   },
   "found": "2026-12-23T00:06:28Z"
+ },
+ {
+  "id": "reg:https://www.sec.gov/newsroom/press-releases/2026-126-sec-proposes-amendments-broker-dealer-financial-responsibility-requirements-crypto-assets",
+  "kind": "regulator",
+  "hint": "US SEC: SEC Proposes Amendments to Broker-Dealer Financial Responsibility Requirements for Crypto Assets\n The Securities and Exchange Commission today proposed amendments to existing rules, as well as a new r",
+  "source": "https://www.sec.gov/newsroom/press-releases/2026-126-sec-proposes-amendments-broker-dealer-financial-responsibility-requirements-crypto-assets",
+  "data": {
+   "source": "US SEC"
+  },
+  "found": "2026-12-23T00:17:43Z"
+ },
+ {
+  "id": "reg:https://www.cftc.gov/PressRoom/PressReleases/9331-26",
+  "kind": "regulator",
+  "hint": "US CFTC: CFTC Staff Issues Advisory Concerning the Use of Crypto Assets to Satisfy Financial Resources Requirements",
+  "source": "https://www.cftc.gov/PressRoom/PressReleases/9331-26",
+  "data": {
+   "source": "US CFTC"
+  },
+  "found": "2026-12-23T00:17:44Z"
  }
 ]
