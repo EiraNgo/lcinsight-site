@@ -1,15 +1,5 @@
 [
  {
-  "id": "trend:skyai:20261220",
-  "kind": "trending",
-  "hint": "SkyAI (SKYAI) trending #2 on CoinGecko, +57.2% 24h",
-  "source": "https://www.coingecko.com/en/coins/skyai",
-  "data": {
-   "ch24": 57.21010642751333
-  },
-  "found": "2026-12-20T13:26:25Z"
- },
- {
   "id": "price:bitway:20261220:up",
   "kind": "price",
   "hint": "Bitway (BTW) +32.9% in 1h, -45.1% in 24h, now $1.87",
@@ -367,5 +357,19 @@
    "mcap_rank": 75
   },
   "found": "2026-12-23T13:05:36Z"
+ },
+ {
+  "id": "hack:Paribu:1797897600",
+  "kind": "hack",
+  "hint": "Paribu hacked/exploited, ~$13.6M ()",
+  "source": "https://defillama.com/hacks",
+  "data": {
+   "amount": 13600000,
+   "chain": [
+    "Chiliz"
+   ],
+   "technique": null
+  },
+  "found": "2026-12-23T17:00:24Z"
  }
 ]
