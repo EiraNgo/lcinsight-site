@@ -34,9 +34,6 @@
 "_warm:US SEC EDGAR 19b-4": "2026-11-07T03:34:50Z",
 "_warm:US SEC EDGAR 424B": "2026-11-07T03:34:50Z",
 "_warm:US OCC": "2026-11-13T00:51:14Z",
-"trend:ethena:20261208": "2026-12-08T21:40:59Z",
-"reg:https://www.sec.gov/newsroom/press-releases/2026-126-sec-proposes-amendments-broker-dealer-financial-responsibility-requirements-crypto-assets": "2026-12-08T21:40:59Z",
-"reg:https://www.cftc.gov/PressRoom/PressReleases/9331-26": "2026-12-08T21:52:03Z",
 "price:ethena:20261209:down": "2026-12-09T00:17:04Z",
 "trend:starknet:20261209": "2026-12-09T08:59:22Z",
 "trend:ethena:20261209": "2026-12-09T10:39:34Z",
@@ -157,5 +154,8 @@
 "reg:https://www.justice.gov/opa/pr/dual-israeli-and-russian-national-pleads-guilty-laundering-proceeds-nearly-3m-virtual": "2026-12-22T20:11:20Z",
 "trend:zcash:20261222": "2026-12-22T20:45:06Z",
 "price:bitcoin:20261222:up": "2026-12-22T21:07:31Z",
-"price:zcash:20261222:up": "2026-12-22T21:07:31Z"
+"price:zcash:20261222:up": "2026-12-22T21:07:31Z",
+"price:zcash:20261223:down": "2026-12-23T00:06:28Z",
+"price:bitway:20261223:down": "2026-12-23T00:06:28Z",
+"trend:zcash:20261223": "2026-12-23T00:06:28Z"
 }
