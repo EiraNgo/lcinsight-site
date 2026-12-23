@@ -452,5 +452,14 @@
  "hack:TAC Cross Chain Layer:1797811200",
  "trend:ondo-finance:20261222",
  "trend:genlayer:20261222",
- "price:bitway:20261222:up"
+ "price:bitway:20261222:up",
+ "reg:https://www.sec.gov/Archives/edgar/data/2060717/000206071726000016/0002060717-26-000016-index.htm",
+ "price:bitway:20261222:down",
+ "reg:https://www.justice.gov/opa/pr/dual-israeli-and-russian-national-pleads-guilty-laundering-proceeds-nearly-3m-virtual",
+ "trend:zcash:20261222",
+ "price:bitcoin:20261222:up",
+ "price:zcash:20261222:up",
+ "price:zcash:20261223:down",
+ "price:bitway:20261223:down",
+ "trend:zcash:20261223"
 ]
