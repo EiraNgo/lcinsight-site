@@ -1,5 +1,55 @@
 [
 {
+"slug": "nomad-bridge-exploiter-pleads-guilty-2-89m-laundering",
+"url": "https://lcinsight.net/news/nomad-bridge-exploiter-pleads-guilty-to-laundering-2-89-million-faces.html",
+"title": "Nomad Bridge exploiter pleads guilty to laundering $2.89 million, faces 20 years per count",
+"dek": "Alexander Gurevich admitted three counts of money laundering tied to the August 2022 Nomad Bridge exploit, the Justice Department said on Tuesday. Sentencing is set for March 22, 2027.",
+"category": "Security",
+"guide": false,
+"hot": true,
+"published": "2026-12-22T19:55:00-05:00",
+"image": "https://lcinsight.net/og/nomad-bridge-exploiter-pleads-guilty-2-89m-laundering.jpg",
+"hashtags": [
+"#Nomad",
+"#Hacks",
+"#Bridges",
+"#USDOJ",
+"#MoneyLaundering"
+],
+"x_thread": [
+"🚨 Nomad Bridge exploiter pleads guilty to laundering $2.89 million, faces 20 years per count\n\nAlexander Gurevich admitted three counts of money laundering tied to the August 2022 Nomad Bridge exploit, the Justice Department said on Tuesday.",
+"Alexander Gurevich, 49, a dual Israeli and Russian national, pleaded guilty to three counts of money laundering in federal court in San Francisco, the Justice Department said on December 22, 2026.",
+"Prosecutors say that on or about August 1, 2022, he used a flaw in the Nomad Bridge smart contract to move 103 WBTC and 300 WETH, worth about $2.89 million, to an address he controlled.",
+"Each count carries up to 20 years in prison. Sentencing is scheduled for March 22, 2027, less than two months after his October extradition from Israel was announced.",
+"Full story, with every source 👇\nhttps://lcinsight.net/news/nomad-bridge-exploiter-pleads-guilty-to-laundering-2-89-million-faces.html\n#Nomad #Hacks"
+]
+},
+{
+"slug": "bitcoin-jumps-8-percent-in-two-hours-to-49248-then-gives-back",
+"url": "https://lcinsight.net/news/bitcoin-jumps-8-percent-in-two-hours-to-49-248-then-gives-back-40.html",
+"title": "Bitcoin jumps 8% in two hours to $49,248, then gives back 40% of the gain",
+"dek": "Bitcoin went from $45,512 to $49,248 between 3:25 and 5:25 p.m. ET on Tuesday after a quiet day near $45,000. It was at $47,702 by 7:21 p.m. We found no official news behind the move.",
+"category": "Markets",
+"guide": false,
+"hot": true,
+"published": "2026-12-22T19:50:00-05:00",
+"image": "https://lcinsight.net/og/bitcoin-jumps-8-percent-in-two-hours-to-49248-then-gives-back.jpg",
+"hashtags": [
+"#Bitcoin",
+"#Zcash",
+"#Ethereum",
+"#Hyperliquid",
+"#PriceMoves"
+],
+"x_thread": [
+"📈 Bitcoin jumps 8% in two hours to $49,248, then gives back 40% of the gain\n\nBitcoin went from $45,512 to $49,248 between 3:25 and 5:25 p.m. ET on Tuesday after a quiet day near $45,000. It was at $47,702 by 7:21 p.m. We found no official news behind the move.",
+"Bitcoin rose from $45,512 at 3:25 p.m. ET on Tuesday, December 22, to $49,248 at 5:25 p.m. ET, a gain of 8.2% in two hours, CoinGecko's five-minute prices show.",
+"The biggest single step came first: $943, or 2.1%, in the five minutes to 3:30 p.m. ET. By 7:21 p.m. ET bitcoin was at $47,702, still up 6.4% in 24 hours.",
+"Zcash's ZEC led the 40 largest coins with a 25.4% gain to $766.92. On Hyperliquid, ZEC futures traded $1.05 billion in a day, the same as ether futures there.",
+"Full story, with every source 👇\nhttps://lcinsight.net/news/bitcoin-jumps-8-percent-in-two-hours-to-49-248-then-gives-back-40.html\n#Bitcoin #Zcash"
+]
+},
+{
 "slug": "aptos-enables-post-quantum-signatures-aip-137",
 "url": "https://lcinsight.net/news/aptos-turns-on-post-quantum-signatures-at-82-times-the-size-of-ed25519.html",
 "title": "Aptos turns on post-quantum signatures, at 82 times the size of Ed25519",
@@ -4620,41 +4670,6 @@
 "#Binance",
 "#USDT",
 "#RLUSD"
-]
-},
-{
-"slug": "strategy-852500-bitcoin-20-8b-below-cost-near-51000",
-"url": "https://lcinsight.net/news/strategys-852-500-bitcoin-now-sit-20-8-billion-below-cost-with-bitcoin.html",
-"title": "Strategy's 852,500 bitcoin now sit $20.8 billion below cost with bitcoin near $51,000",
-"dek": "Strategy paid an average of $75,424 per coin, its latest SEC filing shows. At Friday morning's price of about $51,000, its stack is worth roughly $43.5 billion against a $64.3 billion cost.",
-"category": "Markets",
-"guide": false,
-"hot": false,
-"published": "2026-12-04T07:00:00-05:00",
-"image": "https://lcinsight.net/og/strategy-852500-bitcoin-20-8b-below-cost-near-51000.jpg",
-"hashtags": [
-"#CryptoStocks",
-"#Strategy",
-"#MSTR",
-"#Bitcoin",
-"#BitcoinTreasury"
-]
-},
-{
-"slug": "usdt-supply-cut-598-6m-in-one-hour-as-bitcoin-slid",
-"url": "https://lcinsight.net/news/usdt-supply-fell-598-6-million-in-one-hour-thursday-night-as-bitcoin.html",
-"title": "USDT supply fell $598.6 million in one hour Thursday night as bitcoin slid below $52,000",
-"dek": "Tether's dollar coin was flat all day, then lost $598.6 million of circulating supply between 9 p.m. and 10 p.m. ET. USDC and USDS shrank too, and the four big dollar stablecoins we checked are down $773.9 million since Thursday morning.",
-"category": "Markets",
-"guide": false,
-"hot": false,
-"published": "2026-12-04T01:05:00-05:00",
-"image": "https://lcinsight.net/og/usdt-supply-cut-598-6m-in-one-hour-as-bitcoin-slid.jpg",
-"hashtags": [
-"#Stablecoins",
-"#USDT",
-"#USDC",
-"#OnChainData"
 ]
 }
 ]
