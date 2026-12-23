@@ -1,48 +1,5 @@
 [
  {
-  "id": "trend:natix-network:20261220",
-  "kind": "trending",
-  "hint": "NATIX Network (NATIX) trending #3 on CoinGecko, -15.7% 24h",
-  "source": "https://www.coingecko.com/en/coins/natix-network",
-  "data": {
-   "ch24": -15.671833796964707
-  },
-  "found": "2026-12-20T00:55:23Z"
- },
- {
-  "id": "price:bitway:20261220:down",
-  "kind": "price",
-  "hint": "Bitway (BTW) -11.3% in 1h, -23.1% in 24h, now $2.8",
-  "source": "https://www.coingecko.com/en/coins/bitway",
-  "data": {
-   "h1": -11.2605,
-   "h24": -23.14597,
-   "price": 2.8,
-   "mcap_rank": 40
-  },
-  "found": "2026-12-20T01:06:25Z"
- },
- {
-  "id": "trend:jelly-my-jelly:20261220",
-  "kind": "trending",
-  "hint": "Jelly-My-Jelly (JELLYJELLY) trending #3 on CoinGecko, -62.8% 24h",
-  "source": "https://www.coingecko.com/en/coins/jelly-my-jelly",
-  "data": {
-   "ch24": -62.77339493493377
-  },
-  "found": "2026-12-20T03:39:33Z"
- },
- {
-  "id": "trend:antseed:20261220",
-  "kind": "trending",
-  "hint": "AntSeed (ANTS) trending #2 on CoinGecko, +15.1% 24h",
-  "source": "https://www.coingecko.com/en/coins/antseed",
-  "data": {
-   "ch24": 15.054306696608707
-  },
-  "found": "2026-12-20T05:18:10Z"
- },
- {
   "id": "trend:skyai:20261220",
   "kind": "trending",
   "hint": "SkyAI (SKYAI) trending #2 on CoinGecko, +57.2% 24h",
@@ -387,5 +344,15 @@
    "source": "US CFTC"
   },
   "found": "2026-12-23T00:17:44Z"
+ },
+ {
+  "id": "trend:dia-data:20261223",
+  "kind": "trending",
+  "hint": "DIA (DIA) trending #2 on CoinGecko, +120.3% 24h",
+  "source": "https://www.coingecko.com/en/coins/dia-data",
+  "data": {
+   "ch24": 120.26465030333154
+  },
+  "found": "2026-12-23T11:57:41Z"
  }
 ]
