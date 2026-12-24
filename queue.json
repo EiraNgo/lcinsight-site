@@ -322,5 +322,18 @@
    "mcap_rank": 76
   },
   "found": "2026-12-24T16:54:32Z"
+ },
+ {
+  "id": "price:bitway:20261224:up",
+  "kind": "price",
+  "hint": "Bitway (BTW) +6.2% in 1h, +30.3% in 24h, now $1.044",
+  "source": "https://www.coingecko.com/en/coins/bitway",
+  "data": {
+   "h1": 6.1526,
+   "h24": 30.34235,
+   "price": 1.044,
+   "mcap_rank": 74
+  },
+  "found": "2026-12-24T17:06:13Z"
  }
 ]
