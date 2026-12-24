@@ -302,5 +302,25 @@
    "ch24": 16.45608453423746
   },
   "found": "2026-12-24T04:30:11Z"
+ },
+ {
+  "id": "trend:skyai:20261224",
+  "kind": "trending",
+  "hint": "SkyAI (SKYAI) trending #3 on CoinGecko, -17.1% 24h",
+  "source": "https://www.coingecko.com/en/coins/skyai",
+  "data": {
+   "ch24": -17.054185733436107
+  },
+  "found": "2026-12-24T04:41:17Z"
+ },
+ {
+  "id": "reg:https://www.sec.gov/newsroom/press-releases/2026-118-sec-investor-advisory-committee-host-dec-3-virtual-meeting",
+  "kind": "regulator",
+  "hint": "US SEC: SEC Investor Advisory Committee to Host Dec. 3 Virtual Meeting\n The Securities and Exchange Commission\u2019s&nbsp;Investor Advisory Committee will hold a virtual public meeting on Dec. 3, at 9:30 a.m. ET ",
+  "source": "https://www.sec.gov/newsroom/press-releases/2026-118-sec-investor-advisory-committee-host-dec-3-virtual-meeting",
+  "data": {
+   "source": "US SEC"
+  },
+  "found": "2026-12-24T04:41:18Z"
  }
 ]
