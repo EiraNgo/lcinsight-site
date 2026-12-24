@@ -322,5 +322,15 @@
    "source": "US SEC"
   },
   "found": "2026-12-24T04:41:18Z"
+ },
+ {
+  "id": "trend:antseed:20261224",
+  "kind": "trending",
+  "hint": "AntSeed (ANTS) trending #3 on CoinGecko, +23.7% 24h",
+  "source": "https://www.coingecko.com/en/coins/antseed",
+  "data": {
+   "ch24": 23.690364822545877
+  },
+  "found": "2026-12-24T05:03:25Z"
  }
 ]
