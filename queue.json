@@ -1,38 +1,5 @@
 [
  {
-  "id": "trend:home:20261221",
-  "kind": "trending",
-  "hint": "HOME (HOME) trending #3 on CoinGecko, +112.0% 24h",
-  "source": "https://www.coingecko.com/en/coins/home",
-  "data": {
-   "ch24": 111.96489213294277
-  },
-  "found": "2026-12-21T12:53:54Z"
- },
- {
-  "id": "reg:https://www.fca.org.uk/news/press-releases/fca-bank-england-transform-uk-wholesale-markets-tokenisation",
-  "kind": "regulator",
-  "hint": "UK FCA: FCA and Bank of England set out path to transform UK wholesale markets through tokenisation \nUK financial markets could take full advantage of tokenisation under a joint roadmap of 18 initiatives set ",
-  "source": "https://www.fca.org.uk/news/press-releases/fca-bank-england-transform-uk-wholesale-markets-tokenisation",
-  "data": {
-   "source": "UK FCA"
-  },
-  "found": "2026-12-21T13:05:08Z"
- },
- {
-  "id": "price:ondo-finance:20261221:down",
-  "kind": "price",
-  "hint": "Ondo (ONDO) -4.7% in 1h, -26.5% in 24h, now $0.161038",
-  "source": "https://www.coingecko.com/en/coins/ondo-finance",
-  "data": {
-   "h1": -4.7446,
-   "h24": -26.49986,
-   "price": 0.161038,
-   "mcap_rank": 71
-  },
-  "found": "2026-12-21T14:11:36Z"
- },
- {
   "id": "hack:Doge.gay Bridge:1797724800",
   "kind": "hack",
   "hint": "Doge.gay Bridge hacked/exploited, ~$4.9M (Bridge & Cross-Chain)",
@@ -332,5 +299,15 @@
    "ch24": 37.33835681568302
   },
   "found": "2026-12-24T12:03:48Z"
+ },
+ {
+  "id": "trend:starknet:20261224",
+  "kind": "trending",
+  "hint": "Starknet (STRK) trending #3 on CoinGecko, +19.5% 24h",
+  "source": "https://www.coingecko.com/en/coins/starknet",
+  "data": {
+   "ch24": 19.50641704051979
+  },
+  "found": "2026-12-24T14:58:30Z"
  }
 ]
