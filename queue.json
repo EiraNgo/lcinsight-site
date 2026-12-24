@@ -1,61 +1,5 @@
 [
  {
-  "id": "trend:ondo-finance:20261220",
-  "kind": "trending",
-  "hint": "Ondo (ONDO) trending #3 on CoinGecko, -15.1% 24h",
-  "source": "https://www.coingecko.com/en/coins/ondo-finance",
-  "data": {
-   "ch24": -15.05808020520793
-  },
-  "found": "2026-12-20T22:26:47Z"
- },
- {
-  "id": "price:bitway:20261221:down",
-  "kind": "price",
-  "hint": "Bitway (BTW) -7.5% in 1h, -47.8% in 24h, now $1.78",
-  "source": "https://www.coingecko.com/en/coins/bitway",
-  "data": {
-   "h1": -7.5359,
-   "h24": -47.79954,
-   "price": 1.78,
-   "mcap_rank": 57
-  },
-  "found": "2026-12-21T00:10:12Z"
- },
- {
-  "id": "trend:ondo-finance:20261221",
-  "kind": "trending",
-  "hint": "Ondo (ONDO) trending #1 on CoinGecko, -15.3% 24h",
-  "source": "https://www.coingecko.com/en/coins/ondo-finance",
-  "data": {
-   "ch24": -15.349172949148244
-  },
-  "found": "2026-12-21T00:10:12Z"
- },
- {
-  "id": "price:bitway:20261221:up",
-  "kind": "price",
-  "hint": "Bitway (BTW) +3.2% in 1h, -43.3% in 24h, now $1.84",
-  "source": "https://www.coingecko.com/en/coins/bitway",
-  "data": {
-   "h1": 3.2148,
-   "h24": -43.26108,
-   "price": 1.84,
-   "mcap_rank": 54
-  },
-  "found": "2026-12-21T02:03:24Z"
- },
- {
-  "id": "trend:starknet:20261221",
-  "kind": "trending",
-  "hint": "Starknet (STRK) trending #3 on CoinGecko, +21.9% 24h",
-  "source": "https://www.coingecko.com/en/coins/starknet",
-  "data": {
-   "ch24": 21.88347093576195
-  },
-  "found": "2026-12-21T03:20:29Z"
- },
- {
   "id": "trend:genlayer:20261221",
   "kind": "trending",
   "hint": "GenLayer (GEN) trending #2 on CoinGecko, +22.6% 24h",
@@ -348,5 +292,15 @@
    "source": "US SEC EDGAR 424B"
   },
   "found": "2026-12-23T22:15:45Z"
+ },
+ {
+  "id": "trend:toshi:20261224",
+  "kind": "trending",
+  "hint": "Toshi (TOSHI) trending #1 on CoinGecko, +16.5% 24h",
+  "source": "https://www.coingecko.com/en/coins/toshi",
+  "data": {
+   "ch24": 16.45608453423746
+  },
+  "found": "2026-12-24T04:30:11Z"
  }
 ]
