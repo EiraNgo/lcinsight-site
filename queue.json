@@ -1,15 +1,5 @@
 [
  {
-  "id": "trend:genlayer:20261221",
-  "kind": "trending",
-  "hint": "GenLayer (GEN) trending #2 on CoinGecko, +22.6% 24h",
-  "source": "https://www.coingecko.com/en/coins/genlayer",
-  "data": {
-   "ch24": 22.59147945353611
-  },
-  "found": "2026-12-21T05:57:01Z"
- },
- {
   "id": "trend:home:20261221",
   "kind": "trending",
   "hint": "HOME (HOME) trending #3 on CoinGecko, +112.0% 24h",
@@ -332,5 +322,15 @@
    "ch24": 23.690364822545877
   },
   "found": "2026-12-24T05:03:25Z"
+ },
+ {
+  "id": "trend:zilliqa:20261224",
+  "kind": "trending",
+  "hint": "Zilliqa (ZIL) trending #1 on CoinGecko, +37.3% 24h",
+  "source": "https://www.coingecko.com/en/coins/zilliqa",
+  "data": {
+   "ch24": 37.33835681568302
+  },
+  "found": "2026-12-24T12:03:48Z"
  }
 ]

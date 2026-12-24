@@ -34,7 +34,6 @@
 "_warm:US SEC EDGAR 19b-4": "2026-11-07T03:34:50Z",
 "_warm:US SEC EDGAR 424B": "2026-11-07T03:34:50Z",
 "_warm:US OCC": "2026-11-13T00:51:14Z",
-"trend:iotex:20261210": "2026-12-10T05:55:01Z",
 "price:rain:20261210:down": "2026-12-10T20:32:50Z",
 "trend:cat-wif-sword-3:20261210": "2026-12-10T20:32:50Z",
 "reg:https://www.fdic.gov/news/press-releases/2026/fdic-board-approves-final-rule-implementing-genius-act": "2026-12-10T20:33:02Z",
@@ -158,5 +157,6 @@
 "trend:toshi:20261224": "2026-12-24T04:30:11Z",
 "trend:skyai:20261224": "2026-12-24T04:41:17Z",
 "reg:https://www.sec.gov/newsroom/press-releases/2026-118-sec-investor-advisory-committee-host-dec-3-virtual-meeting": "2026-12-24T04:41:18Z",
-"trend:antseed:20261224": "2026-12-24T05:03:25Z"
+"trend:antseed:20261224": "2026-12-24T05:03:25Z",
+"trend:zilliqa:20261224": "2026-12-24T12:03:48Z"
 }
