@@ -1,38 +1,5 @@
 [
  {
-  "id": "reg:https://www.sec.gov/Archives/edgar/data/2060717/000206071726000016/0002060717-26-000016-index.htm",
-  "kind": "regulator",
-  "hint": "US SEC EDGAR 424B: 424B3 - VanEck Avalanche ETF (0002060717) (Filer)",
-  "source": "https://www.sec.gov/Archives/edgar/data/2060717/000206071726000016/0002060717-26-000016-index.htm",
-  "data": {
-   "source": "US SEC EDGAR 424B"
-  },
-  "found": "2026-12-22T18:19:36Z"
- },
- {
-  "id": "price:bitway:20261222:down",
-  "kind": "price",
-  "hint": "Bitway (BTW) -8.0% in 1h, -30.2% in 24h, now $1.11",
-  "source": "https://www.coingecko.com/en/coins/bitway",
-  "data": {
-   "h1": -7.9866,
-   "h24": -30.16918,
-   "price": 1.11,
-   "mcap_rank": 70
-  },
-  "found": "2026-12-22T19:03:31Z"
- },
- {
-  "id": "reg:https://www.justice.gov/opa/pr/dual-israeli-and-russian-national-pleads-guilty-laundering-proceeds-nearly-3m-virtual",
-  "kind": "regulator",
-  "hint": "US DOJ: Dual Israeli and Russian National Pleads Guilty to Laundering Proceeds of Nearly $3M Virtual Currency Heist Alexander Gurevich, 49, a dual Israeli and Russian national, pleaded guilty in the Northern ",
-  "source": "https://www.justice.gov/opa/pr/dual-israeli-and-russian-national-pleads-guilty-laundering-proceeds-nearly-3m-virtual",
-  "data": {
-   "source": "US DOJ"
-  },
-  "found": "2026-12-22T20:11:20Z"
- },
- {
   "id": "trend:zcash:20261222",
   "kind": "trending",
   "hint": "Zcash (ZEC) trending #2 on CoinGecko, +15.9% 24h",
@@ -296,5 +263,15 @@
    "ch24": 44.16183080533804
   },
   "found": "2026-12-25T13:35:28Z"
+ },
+ {
+  "id": "trend:inku-the-cat:20261225",
+  "kind": "trending",
+  "hint": "Inku the Cat (INKU) trending #2 on CoinGecko, +226.0% 24h",
+  "source": "https://www.coingecko.com/en/coins/inku-the-cat",
+  "data": {
+   "ch24": 225.95748277755203
+  },
+  "found": "2026-12-25T20:22:33Z"
  }
 ]
