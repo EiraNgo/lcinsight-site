@@ -289,5 +289,15 @@
    "ch24": 21.78765072314894
   },
   "found": "2026-12-25T00:20:23Z"
+ },
+ {
+  "id": "reg:https://www.fdic.gov/news/press-releases/2026/fdic-board-approves-final-rule-implementing-genius-act",
+  "kind": "regulator",
+  "hint": "US FDIC: Final Rule: Approval Requirements for Issuance of Payment Stablecoins by S\u2026",
+  "source": "https://www.fdic.gov/news/press-releases/2026/fdic-board-approves-final-rule-implementing-genius-act",
+  "data": {
+   "source": "US FDIC"
+  },
+  "found": "2026-12-25T00:31:50Z"
  }
 ]
