@@ -1,15 +1,5 @@
 [
  {
-  "id": "trend:zcash:20261222",
-  "kind": "trending",
-  "hint": "Zcash (ZEC) trending #2 on CoinGecko, +15.9% 24h",
-  "source": "https://www.coingecko.com/en/coins/zcash",
-  "data": {
-   "ch24": 15.90241439980988
-  },
-  "found": "2026-12-22T20:45:06Z"
- },
- {
   "id": "price:bitcoin:20261222:up",
   "kind": "price",
   "hint": "Bitcoin (BTC) +3.3% in 1h, +5.1% in 24h, now $47,079",
@@ -273,5 +263,25 @@
    "ch24": 225.95748277755203
   },
   "found": "2026-12-25T20:22:33Z"
+ },
+ {
+  "id": "hack:Butter Network:1798070400",
+  "kind": "hack",
+  "hint": "Butter Network hacked/exploited, ~$3.3M (Input Validation)",
+  "source": "https://defillama.com/hacks",
+  "data": {
+   "amount": 3300000,
+   "chain": [
+    "Ethereum",
+    "BSC",
+    "Arbitrum",
+    "Base",
+    "Polygon",
+    "Optimism",
+    "Tron"
+   ],
+   "technique": "Missing Input Validation"
+  },
+  "found": "2026-12-25T20:55:33Z"
  }
 ]
