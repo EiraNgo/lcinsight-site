@@ -1,61 +1,5 @@
 [
  {
-  "id": "hack:Doge.gay Bridge:1797724800",
-  "kind": "hack",
-  "hint": "Doge.gay Bridge hacked/exploited, ~$4.9M (Bridge & Cross-Chain)",
-  "source": "https://defillama.com/hacks",
-  "data": {
-   "amount": 4900000,
-   "chain": [
-    "Ethereum",
-    "BSC",
-    "Dogecoin"
-   ],
-   "technique": "Unbacked Cross-Chain Mint"
-  },
-  "found": "2026-12-21T22:20:49Z"
- },
- {
-  "id": "hack:DexFi Aggregator:1797724800",
-  "kind": "hack",
-  "hint": "DexFi Aggregator hacked/exploited, ~$1.2M (Access Control)",
-  "source": "https://defillama.com/hacks",
-  "data": {
-   "amount": 1200000,
-   "chain": [
-    "Base",
-    "Arbitrum",
-    "Robinhood Chain"
-   ],
-   "technique": "Proxy Upgrade Hijack"
-  },
-  "found": "2026-12-21T22:20:49Z"
- },
- {
-  "id": "hack:TAC Cross Chain Layer:1797811200",
-  "kind": "hack",
-  "hint": "TAC Cross Chain Layer hacked/exploited, ~$5.0M ()",
-  "source": "https://defillama.com/hacks",
-  "data": {
-   "amount": 4970000,
-   "chain": [
-    "TAC"
-   ],
-   "technique": null
-  },
-  "found": "2026-12-21T22:20:49Z"
- },
- {
-  "id": "trend:ondo-finance:20261222",
-  "kind": "trending",
-  "hint": "Ondo (ONDO) trending #1 on CoinGecko, -21.6% 24h",
-  "source": "https://www.coingecko.com/en/coins/ondo-finance",
-  "data": {
-   "ch24": -21.598946141138846
-  },
-  "found": "2026-12-22T00:01:11Z"
- },
- {
   "id": "trend:genlayer:20261222",
   "kind": "trending",
   "hint": "GenLayer (GEN) trending #2 on CoinGecko, +38.6% 24h",
@@ -335,5 +279,15 @@
    "mcap_rank": 74
   },
   "found": "2026-12-24T17:06:13Z"
+ },
+ {
+  "id": "trend:starknet:20261225",
+  "kind": "trending",
+  "hint": "Starknet (STRK) trending #3 on CoinGecko, +21.8% 24h",
+  "source": "https://www.coingecko.com/en/coins/starknet",
+  "data": {
+   "ch24": 21.78765072314894
+  },
+  "found": "2026-12-25T00:20:23Z"
  }
 ]

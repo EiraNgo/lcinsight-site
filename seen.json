@@ -34,11 +34,6 @@
 "_warm:US SEC EDGAR 19b-4": "2026-11-07T03:34:50Z",
 "_warm:US SEC EDGAR 424B": "2026-11-07T03:34:50Z",
 "_warm:US OCC": "2026-11-13T00:51:14Z",
-"price:rain:20261210:down": "2026-12-10T20:32:50Z",
-"trend:cat-wif-sword-3:20261210": "2026-12-10T20:32:50Z",
-"reg:https://www.fdic.gov/news/press-releases/2026/fdic-board-approves-final-rule-implementing-genius-act": "2026-12-10T20:33:02Z",
-"price:bitway:20261210:up": "2026-12-10T22:34:45Z",
-"price:bitway:20261211:up": "2026-12-11T00:03:47Z",
 "trend:saturn:20261211": "2026-12-11T00:47:56Z",
 "trend:pons:20261211": "2026-12-11T01:10:25Z",
 "trend:apro:20261211": "2026-12-11T13:08:27Z",
@@ -161,5 +156,6 @@
 "trend:zilliqa:20261224": "2026-12-24T12:03:48Z",
 "trend:starknet:20261224": "2026-12-24T14:58:30Z",
 "price:bitway:20261224:down": "2026-12-24T16:54:32Z",
-"price:bitway:20261224:up": "2026-12-24T17:06:13Z"
+"price:bitway:20261224:up": "2026-12-24T17:06:13Z",
+"trend:starknet:20261225": "2026-12-25T00:20:23Z"
 }
