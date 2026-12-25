@@ -1,28 +1,5 @@
 [
  {
-  "id": "trend:genlayer:20261222",
-  "kind": "trending",
-  "hint": "GenLayer (GEN) trending #2 on CoinGecko, +38.6% 24h",
-  "source": "https://www.coingecko.com/en/coins/genlayer",
-  "data": {
-   "ch24": 38.61338017913815
-  },
-  "found": "2026-12-22T01:41:14Z"
- },
- {
-  "id": "price:bitway:20261222:up",
-  "kind": "price",
-  "hint": "Bitway (BTW) +0.6% in 1h, -26.2% in 24h, now $1.41",
-  "source": "https://www.coingecko.com/en/coins/bitway",
-  "data": {
-   "h1": 0.5856,
-   "h24": -26.17504,
-   "price": 1.41,
-   "mcap_rank": 62
-  },
-  "found": "2026-12-22T06:12:08Z"
- },
- {
   "id": "reg:https://www.sec.gov/Archives/edgar/data/2060717/000206071726000016/0002060717-26-000016-index.htm",
   "kind": "regulator",
   "hint": "US SEC EDGAR 424B: 424B3 - VanEck Avalanche ETF (0002060717) (Filer)",
@@ -309,5 +286,15 @@
    "ch24": 15.277299375271683
   },
   "found": "2026-12-25T01:16:04Z"
+ },
+ {
+  "id": "trend:antseed:20261225",
+  "kind": "trending",
+  "hint": "AntSeed (ANTS) trending #3 on CoinGecko, +44.2% 24h",
+  "source": "https://www.coingecko.com/en/coins/antseed",
+  "data": {
+   "ch24": 44.16183080533804
+  },
+  "found": "2026-12-25T13:35:28Z"
  }
 ]
