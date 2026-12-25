@@ -299,5 +299,15 @@
    "source": "US FDIC"
   },
   "found": "2026-12-25T00:31:50Z"
+ },
+ {
+  "id": "trend:zcash:20261225",
+  "kind": "trending",
+  "hint": "Zcash (ZEC) trending #2 on CoinGecko, +15.3% 24h",
+  "source": "https://www.coingecko.com/en/coins/zcash",
+  "data": {
+   "ch24": 15.277299375271683
+  },
+  "found": "2026-12-25T01:16:04Z"
  }
 ]
