@@ -211,5 +211,15 @@
    "ch24": 47.20752447109021
   },
   "found": "2026-12-26T05:00:55Z"
+ },
+ {
+  "id": "trend:skyai:20261226",
+  "kind": "trending",
+  "hint": "SkyAI (SKYAI) trending #3 on CoinGecko, +34.9% 24h",
+  "source": "https://www.coingecko.com/en/coins/skyai",
+  "data": {
+   "ch24": 34.89899939242485
+  },
+  "found": "2026-12-26T07:44:45Z"
  }
 ]

@@ -34,7 +34,6 @@
 "_warm:US SEC EDGAR 19b-4": "2026-11-07T03:34:50Z",
 "_warm:US SEC EDGAR 424B": "2026-11-07T03:34:50Z",
 "_warm:US OCC": "2026-11-13T00:51:14Z",
-"trend:evaa-protocol:20261212": "2026-12-12T07:22:48Z",
 "trend:predict-fun:20261212": "2026-12-12T09:56:30Z",
 "price:pieverse:20261213:up": "2026-12-13T01:44:51Z",
 "hack:Hylo Protocol:1796947200": "2026-12-13T01:44:51Z",
@@ -156,5 +155,6 @@
 "trend:antseed:20261225": "2026-12-25T13:35:28Z",
 "trend:inku-the-cat:20261225": "2026-12-25T20:22:33Z",
 "hack:Butter Network:1798070400": "2026-12-25T20:55:33Z",
-"trend:movement:20261226": "2026-12-26T05:00:55Z"
+"trend:movement:20261226": "2026-12-26T05:00:55Z",
+"trend:skyai:20261226": "2026-12-26T07:44:45Z"
 }
