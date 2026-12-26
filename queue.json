@@ -1,87 +1,5 @@
 [
  {
-  "id": "price:bitcoin:20261222:up",
-  "kind": "price",
-  "hint": "Bitcoin (BTC) +3.3% in 1h, +5.1% in 24h, now $47,079",
-  "source": "https://www.coingecko.com/en/coins/bitcoin",
-  "data": {
-   "h1": 3.3034,
-   "h24": 5.06969,
-   "price": 47079,
-   "mcap_rank": 1
-  },
-  "found": "2026-12-22T21:07:31Z"
- },
- {
-  "id": "price:zcash:20261222:up",
-  "kind": "price",
-  "hint": "Zcash (ZEC) +12.5% in 1h, +17.1% in 24h, now $726.35",
-  "source": "https://www.coingecko.com/en/coins/zcash",
-  "data": {
-   "h1": 12.5304,
-   "h24": 17.11001,
-   "price": 726.35,
-   "mcap_rank": 11
-  },
-  "found": "2026-12-22T21:07:31Z"
- },
- {
-  "id": "price:zcash:20261223:down",
-  "kind": "price",
-  "hint": "Zcash (ZEC) -3.3% in 1h, +27.0% in 24h, now $774.21",
-  "source": "https://www.coingecko.com/en/coins/zcash",
-  "data": {
-   "h1": -3.307,
-   "h24": 27.00992,
-   "price": 774.21,
-   "mcap_rank": 11
-  },
-  "found": "2026-12-23T00:06:28Z"
- },
- {
-  "id": "price:bitway:20261223:down",
-  "kind": "price",
-  "hint": "Bitway (BTW) -2.0% in 1h, -27.8% in 24h, now $1.14",
-  "source": "https://www.coingecko.com/en/coins/bitway",
-  "data": {
-   "h1": -1.9672,
-   "h24": -27.7667,
-   "price": 1.14,
-   "mcap_rank": 70
-  },
-  "found": "2026-12-23T00:06:28Z"
- },
- {
-  "id": "trend:zcash:20261223",
-  "kind": "trending",
-  "hint": "Zcash (ZEC) trending #1 on CoinGecko, +27.8% 24h",
-  "source": "https://www.coingecko.com/en/coins/zcash",
-  "data": {
-   "ch24": 27.79731537809294
-  },
-  "found": "2026-12-23T00:06:28Z"
- },
- {
-  "id": "reg:https://www.sec.gov/newsroom/press-releases/2026-126-sec-proposes-amendments-broker-dealer-financial-responsibility-requirements-crypto-assets",
-  "kind": "regulator",
-  "hint": "US SEC: SEC Proposes Amendments to Broker-Dealer Financial Responsibility Requirements for Crypto Assets\n The Securities and Exchange Commission today proposed amendments to existing rules, as well as a new r",
-  "source": "https://www.sec.gov/newsroom/press-releases/2026-126-sec-proposes-amendments-broker-dealer-financial-responsibility-requirements-crypto-assets",
-  "data": {
-   "source": "US SEC"
-  },
-  "found": "2026-12-23T00:17:43Z"
- },
- {
-  "id": "reg:https://www.cftc.gov/PressRoom/PressReleases/9331-26",
-  "kind": "regulator",
-  "hint": "US CFTC: CFTC Staff Issues Advisory Concerning the Use of Crypto Assets to Satisfy Financial Resources Requirements",
-  "source": "https://www.cftc.gov/PressRoom/PressReleases/9331-26",
-  "data": {
-   "source": "US CFTC"
-  },
-  "found": "2026-12-23T00:17:44Z"
- },
- {
   "id": "trend:dia-data:20261223",
   "kind": "trending",
   "hint": "DIA (DIA) trending #2 on CoinGecko, +120.3% 24h",
@@ -283,5 +201,15 @@
    "technique": "Missing Input Validation"
   },
   "found": "2026-12-25T20:55:33Z"
+ },
+ {
+  "id": "trend:movement:20261226",
+  "kind": "trending",
+  "hint": "Movement (MOVE) trending #1 on CoinGecko, +47.2% 24h",
+  "source": "https://www.coingecko.com/en/coins/movement",
+  "data": {
+   "ch24": 47.20752447109021
+  },
+  "found": "2026-12-26T05:00:55Z"
  }
 ]
