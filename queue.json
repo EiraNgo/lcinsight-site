@@ -1,45 +1,5 @@
 [
  {
-  "id": "trend:toshi:20261224",
-  "kind": "trending",
-  "hint": "Toshi (TOSHI) trending #1 on CoinGecko, +16.5% 24h",
-  "source": "https://www.coingecko.com/en/coins/toshi",
-  "data": {
-   "ch24": 16.45608453423746
-  },
-  "found": "2026-12-24T04:30:11Z"
- },
- {
-  "id": "trend:skyai:20261224",
-  "kind": "trending",
-  "hint": "SkyAI (SKYAI) trending #3 on CoinGecko, -17.1% 24h",
-  "source": "https://www.coingecko.com/en/coins/skyai",
-  "data": {
-   "ch24": -17.054185733436107
-  },
-  "found": "2026-12-24T04:41:17Z"
- },
- {
-  "id": "reg:https://www.sec.gov/newsroom/press-releases/2026-118-sec-investor-advisory-committee-host-dec-3-virtual-meeting",
-  "kind": "regulator",
-  "hint": "US SEC: SEC Investor Advisory Committee to Host Dec. 3 Virtual Meeting\n The Securities and Exchange Commission\u2019s&nbsp;Investor Advisory Committee will hold a virtual public meeting on Dec. 3, at 9:30 a.m. ET ",
-  "source": "https://www.sec.gov/newsroom/press-releases/2026-118-sec-investor-advisory-committee-host-dec-3-virtual-meeting",
-  "data": {
-   "source": "US SEC"
-  },
-  "found": "2026-12-24T04:41:18Z"
- },
- {
-  "id": "trend:antseed:20261224",
-  "kind": "trending",
-  "hint": "AntSeed (ANTS) trending #3 on CoinGecko, +23.7% 24h",
-  "source": "https://www.coingecko.com/en/coins/antseed",
-  "data": {
-   "ch24": 23.690364822545877
-  },
-  "found": "2026-12-24T05:03:25Z"
- },
- {
   "id": "trend:zilliqa:20261224",
   "kind": "trending",
   "hint": "Zilliqa (ZIL) trending #1 on CoinGecko, +37.3% 24h",
@@ -191,5 +151,15 @@
    "technique": "Deposit Logic Flaw"
   },
   "found": "2026-12-27T02:54:21Z"
+ },
+ {
+  "id": "trend:magma-finance:20261227",
+  "kind": "trending",
+  "hint": "Magma Finance (MAGMA) trending #3 on CoinGecko, +65.8% 24h",
+  "source": "https://www.coingecko.com/en/coins/magma-finance",
+  "data": {
+   "ch24": 65.84943132005867
+  },
+  "found": "2026-12-27T06:38:08Z"
  }
 ]
