@@ -1,52 +1,5 @@
 [
  {
-  "id": "trend:dia-data:20261223",
-  "kind": "trending",
-  "hint": "DIA (DIA) trending #2 on CoinGecko, +120.3% 24h",
-  "source": "https://www.coingecko.com/en/coins/dia-data",
-  "data": {
-   "ch24": 120.26465030333154
-  },
-  "found": "2026-12-23T11:57:41Z"
- },
- {
-  "id": "price:bitway:20261223:up",
-  "kind": "price",
-  "hint": "Bitway (BTW) +3.1% in 1h, -25.1% in 24h, now $1.001",
-  "source": "https://www.coingecko.com/en/coins/bitway",
-  "data": {
-   "h1": 3.0915,
-   "h24": -25.12424,
-   "price": 1.001,
-   "mcap_rank": 75
-  },
-  "found": "2026-12-23T13:05:36Z"
- },
- {
-  "id": "hack:Paribu:1797897600",
-  "kind": "hack",
-  "hint": "Paribu hacked/exploited, ~$13.6M ()",
-  "source": "https://defillama.com/hacks",
-  "data": {
-   "amount": 13600000,
-   "chain": [
-    "Chiliz"
-   ],
-   "technique": null
-  },
-  "found": "2026-12-23T17:00:24Z"
- },
- {
-  "id": "reg:https://www.sec.gov/Archives/edgar/data/2064314/000121390026132602/0001213900-26-132602-index.htm",
-  "kind": "regulator",
-  "hint": "US SEC EDGAR 424B: 424B3 - 21Shares Dogecoin ETF (0002064314) (Filer)",
-  "source": "https://www.sec.gov/Archives/edgar/data/2064314/000121390026132602/0001213900-26-132602-index.htm",
-  "data": {
-   "source": "US SEC EDGAR 424B"
-  },
-  "found": "2026-12-23T22:15:45Z"
- },
- {
   "id": "trend:toshi:20261224",
   "kind": "trending",
   "hint": "Toshi (TOSHI) trending #1 on CoinGecko, +16.5% 24h",
@@ -221,5 +174,22 @@
    "ch24": 34.89899939242485
   },
   "found": "2026-12-26T07:44:45Z"
+ },
+ {
+  "id": "hack:Coinbase:1798156800",
+  "kind": "hack",
+  "hint": "Coinbase hacked/exploited, ~$86.0M (Protocol Logic)",
+  "source": "https://defillama.com/hacks",
+  "data": {
+   "amount": 86000000,
+   "chain": [
+    "Ethereum",
+    "Base",
+    "Arbitrum",
+    "Optimism"
+   ],
+   "technique": "Deposit Logic Flaw"
+  },
+  "found": "2026-12-27T02:54:21Z"
  }
 ]
