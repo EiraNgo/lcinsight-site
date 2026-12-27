@@ -1,15 +1,5 @@
 [
  {
-  "id": "trend:zilliqa:20261224",
-  "kind": "trending",
-  "hint": "Zilliqa (ZIL) trending #1 on CoinGecko, +37.3% 24h",
-  "source": "https://www.coingecko.com/en/coins/zilliqa",
-  "data": {
-   "ch24": 37.33835681568302
-  },
-  "found": "2026-12-24T12:03:48Z"
- },
- {
   "id": "trend:starknet:20261224",
   "kind": "trending",
   "hint": "Starknet (STRK) trending #3 on CoinGecko, +19.5% 24h",
@@ -171,5 +161,15 @@
    "ch24": -38.62931843457006
   },
   "found": "2026-12-27T11:14:52Z"
+ },
+ {
+  "id": "trend:le-chonk:20261227",
+  "kind": "trending",
+  "hint": "Le Chonk (CHONK) trending #2 on CoinGecko, +226.6% 24h",
+  "source": "https://www.coingecko.com/en/coins/le-chonk",
+  "data": {
+   "ch24": 226.58441713628665
+  },
+  "found": "2026-12-27T12:21:04Z"
  }
 ]
