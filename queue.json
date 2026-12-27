@@ -161,5 +161,15 @@
    "ch24": 65.84943132005867
   },
   "found": "2026-12-27T06:38:08Z"
+ },
+ {
+  "id": "trend:tau-fa:20261227",
+  "kind": "trending",
+  "hint": "TAU FA (TAUFA) trending #2 on CoinGecko, -38.6% 24h",
+  "source": "https://www.coingecko.com/en/coins/tau-fa",
+  "data": {
+   "ch24": -38.62931843457006
+  },
+  "found": "2026-12-27T11:14:52Z"
  }
 ]
