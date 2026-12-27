@@ -461,5 +461,19 @@
  "price:zcash:20261222:up",
  "price:zcash:20261223:down",
  "price:bitway:20261223:down",
- "trend:zcash:20261223"
+ "trend:zcash:20261223",
+ "trend:starknet:20261224",
+ "price:bitway:20261224:down",
+ "price:bitway:20261224:up",
+ "trend:starknet:20261225",
+ "trend:zcash:20261225",
+ "trend:antseed:20261225",
+ "trend:inku-the-cat:20261225",
+ "hack:Butter Network:1798070400",
+ "trend:movement:20261226",
+ "trend:skyai:20261226",
+ "hack:Coinbase:1798156800",
+ "trend:magma-finance:20261227",
+ "trend:tau-fa:20261227",
+ "trend:le-chonk:20261227"
 ]
