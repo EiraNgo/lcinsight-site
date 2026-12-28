@@ -1,35 +1,5 @@
 [
  {
-  "id": "trend:starknet:20261225",
-  "kind": "trending",
-  "hint": "Starknet (STRK) trending #3 on CoinGecko, +21.8% 24h",
-  "source": "https://www.coingecko.com/en/coins/starknet",
-  "data": {
-   "ch24": 21.78765072314894
-  },
-  "found": "2026-12-25T00:20:23Z"
- },
- {
-  "id": "reg:https://www.fdic.gov/news/press-releases/2026/fdic-board-approves-final-rule-implementing-genius-act",
-  "kind": "regulator",
-  "hint": "US FDIC: Final Rule: Approval Requirements for Issuance of Payment Stablecoins by S\u2026",
-  "source": "https://www.fdic.gov/news/press-releases/2026/fdic-board-approves-final-rule-implementing-genius-act",
-  "data": {
-   "source": "US FDIC"
-  },
-  "found": "2026-12-25T00:31:50Z"
- },
- {
-  "id": "trend:zcash:20261225",
-  "kind": "trending",
-  "hint": "Zcash (ZEC) trending #2 on CoinGecko, +15.3% 24h",
-  "source": "https://www.coingecko.com/en/coins/zcash",
-  "data": {
-   "ch24": 15.277299375271683
-  },
-  "found": "2026-12-25T01:16:04Z"
- },
- {
   "id": "trend:antseed:20261225",
   "kind": "trending",
   "hint": "AntSeed (ANTS) trending #3 on CoinGecko, +44.2% 24h",
@@ -158,5 +128,18 @@
    "ch24": 600232.3252762625
   },
   "found": "2026-12-28T00:08:55Z"
+ },
+ {
+  "id": "price:bitway:20261228:down",
+  "kind": "price",
+  "hint": "Bitway (BTW) -1.1% in 1h, -25.7% in 24h, now $0.546557",
+  "source": "https://www.coingecko.com/en/coins/bitway",
+  "data": {
+   "h1": -1.1182,
+   "h24": -25.68695,
+   "price": 0.546557,
+   "mcap_rank": 100
+  },
+  "found": "2026-12-28T04:40:15Z"
  }
 ]
