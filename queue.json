@@ -141,5 +141,15 @@
    "mcap_rank": 100
   },
   "found": "2026-12-28T04:40:15Z"
+ },
+ {
+  "id": "trend:magma-finance:20261228",
+  "kind": "trending",
+  "hint": "Magma Finance (MAGMA) trending #1 on CoinGecko, +55.1% 24h",
+  "source": "https://www.coingecko.com/en/coins/magma-finance",
+  "data": {
+   "ch24": 55.090352279841156
+  },
+  "found": "2026-12-28T10:57:06Z"
  }
 ]
