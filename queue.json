@@ -1,15 +1,5 @@
 [
  {
-  "id": "trend:antseed:20261225",
-  "kind": "trending",
-  "hint": "AntSeed (ANTS) trending #3 on CoinGecko, +44.2% 24h",
-  "source": "https://www.coingecko.com/en/coins/antseed",
-  "data": {
-   "ch24": 44.16183080533804
-  },
-  "found": "2026-12-25T13:35:28Z"
- },
- {
   "id": "trend:inku-the-cat:20261225",
   "kind": "trending",
   "hint": "Inku the Cat (INKU) trending #2 on CoinGecko, +226.0% 24h",
@@ -151,5 +141,15 @@
    "ch24": 55.090352279841156
   },
   "found": "2026-12-28T10:57:06Z"
+ },
+ {
+  "id": "trend:home:20261228",
+  "kind": "trending",
+  "hint": "HOME (HOME) trending #2 on CoinGecko, +62.5% 24h",
+  "source": "https://www.coingecko.com/en/coins/home",
+  "data": {
+   "ch24": 62.45677985192444
+  },
+  "found": "2026-12-28T14:24:26Z"
  }
 ]
