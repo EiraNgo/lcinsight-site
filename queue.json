@@ -151,5 +151,15 @@
    "ch24": 62.45677985192444
   },
   "found": "2026-12-28T14:24:26Z"
+ },
+ {
+  "id": "reg:https://www.occ.gov/topics/charters-and-licensing/digital-assets-licensing-applications/index-digital-assets-licensing-applications.html",
+  "kind": "regulator",
+  "hint": "US OCC: Digital Assets Licensing Applications",
+  "source": "https://www.occ.gov/topics/charters-and-licensing/digital-assets-licensing-applications/index-digital-assets-licensing-applications.html",
+  "data": {
+   "source": "US OCC"
+  },
+  "found": "2026-12-28T15:20:12Z"
  }
 ]
