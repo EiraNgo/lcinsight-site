@@ -148,5 +148,15 @@
    "mcap_rank": 100
   },
   "found": "2026-12-27T19:22:22Z"
+ },
+ {
+  "id": "trend:le-chonk:20261228",
+  "kind": "trending",
+  "hint": "Le Chonk (CHONK) trending #1 on CoinGecko, +600232.3% 24h",
+  "source": "https://www.coingecko.com/en/coins/le-chonk",
+  "data": {
+   "ch24": 600232.3252762625
+  },
+  "found": "2026-12-28T00:08:55Z"
  }
 ]
