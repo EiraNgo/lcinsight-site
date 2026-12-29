@@ -1,7 +1,7 @@
 name: Hot-news watcher (tips for the hourly breaking run)
 on:
   schedule:
-    - cron: '2 0,5,10,15,20 * * *'   # each start keeps checking every 10 min for ~5.5 h (GitHub cron is unreliable)
+    - cron: '2 * * * *'   # hourly restart attempt; one run keeps checking every 10 min for ~5.5 h, extra starts wait in line (GitHub skips some cron starts)
   workflow_dispatch:
     inputs:
       once: {description: 'Run one check and stop (test)', default: '1'}
