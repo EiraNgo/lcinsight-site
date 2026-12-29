@@ -1,35 +1,5 @@
 [
  {
-  "id": "trend:inku-the-cat:20261225",
-  "kind": "trending",
-  "hint": "Inku the Cat (INKU) trending #2 on CoinGecko, +226.0% 24h",
-  "source": "https://www.coingecko.com/en/coins/inku-the-cat",
-  "data": {
-   "ch24": 225.95748277755203
-  },
-  "found": "2026-12-25T20:22:33Z"
- },
- {
-  "id": "hack:Butter Network:1798070400",
-  "kind": "hack",
-  "hint": "Butter Network hacked/exploited, ~$3.3M (Input Validation)",
-  "source": "https://defillama.com/hacks",
-  "data": {
-   "amount": 3300000,
-   "chain": [
-    "Ethereum",
-    "BSC",
-    "Arbitrum",
-    "Base",
-    "Polygon",
-    "Optimism",
-    "Tron"
-   ],
-   "technique": "Missing Input Validation"
-  },
-  "found": "2026-12-25T20:55:33Z"
- },
- {
   "id": "trend:movement:20261226",
   "kind": "trending",
   "hint": "Movement (MOVE) trending #1 on CoinGecko, +47.2% 24h",
@@ -161,5 +131,15 @@
    "source": "US OCC"
   },
   "found": "2026-12-28T15:20:12Z"
+ },
+ {
+  "id": "trend:venice-token:20261229",
+  "kind": "trending",
+  "hint": "Venice Token (VVV) trending #1 on CoinGecko, +16.3% 24h",
+  "source": "https://www.coingecko.com/en/coins/venice-token",
+  "data": {
+   "ch24": 16.30431518733713
+  },
+  "found": "2026-12-29T00:35:27Z"
  }
 ]
