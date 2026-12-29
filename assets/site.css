@@ -308,7 +308,9 @@ footer .legal .wrap{display:flex;justify-content:space-between;padding:16px 32px
 .mast .sbox button{background:transparent;border:0;color:#fff;font-size:18px;cursor:pointer;padding:4px 8px;transform:rotate(-45deg)}
 .mnav .sbox.m{margin:8px 0 12px;padding:8px 14px;width:auto}
 .mnav .sbox.m input{width:100%}
-@media (max-width:900px){.mast > .wrap > .sbox{display:none}}
+.mast .sicon{display:none;color:#fff;padding:10px;margin-left:auto;margin-right:4px;line-height:0;border-radius:999px}
+.mast .sicon:hover{color:var(--red)}
+@media (max-width:900px){.mast > .wrap > .sbox{display:none}.mast .sicon{display:flex;align-items:center;justify-content:center;min-width:44px;min-height:44px}}
 .sfull input{width:100%;font:inherit;font-size:20px;padding:14px 18px;border:2px solid #2E3338;border-radius:14px;box-sizing:border-box}
 .smeta{color:#6b737b;margin:10px 0}
 .sres{list-style:none;padding:0;margin:0 0 40px}.sres li{padding:16px 0;border-bottom:1px solid #e4e1dc}
