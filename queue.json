@@ -141,5 +141,15 @@
    "ch24": 16.30431518733713
   },
   "found": "2026-12-29T00:35:27Z"
+ },
+ {
+  "id": "trend:magma-finance:20261229",
+  "kind": "trending",
+  "hint": "Magma Finance (MAGMA) trending #2 on CoinGecko, +135.4% 24h",
+  "source": "https://www.coingecko.com/en/coins/magma-finance",
+  "data": {
+   "ch24": 135.43489269760786
+  },
+  "found": "2026-12-29T01:52:15Z"
  }
 ]
