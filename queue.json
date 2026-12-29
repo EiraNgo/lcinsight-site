@@ -289,5 +289,18 @@
    "txid": "2c19f1277808078ba02c5f6d81ab77c9a1d362d93de8bef4a83e2370839be0e9"
   },
   "found": "2026-12-29T15:44:16Z"
+ },
+ {
+  "id": "onchain:watch:4ece46af58b7d94b0c00c50626412765e7df07624fbed95512ccbe39fdc2f5fb",
+  "kind": "onchain",
+  "hint": "Mt. Gox hop moved 12,051.56 BTC (Dec 28 05:22 UTC) to 1E9Ao5p1... 12,051.56 BTC, 15HszYS3... 0.00 BTC",
+  "source": "https://mempool.space/tx/4ece46af58b7d94b0c00c50626412765e7df07624fbed95512ccbe39fdc2f5fb",
+  "data": {
+   "label": "Mt. Gox hop",
+   "from": "1HjVQZbLLsne65TrhbrboGEXgJ8CEqKuTK",
+   "btc": 12051.5582,
+   "txid": "4ece46af58b7d94b0c00c50626412765e7df07624fbed95512ccbe39fdc2f5fb"
+  },
+  "found": "2026-12-29T15:55:49Z"
  }
 ]

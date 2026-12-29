@@ -168,7 +168,7 @@
 "onchain:watch:8121f19b64e92a075e50dd78289e2882203515a3f2e0b10fdbfa39b48eb9aec7": "2026-12-29T06:06:21Z",
 "_wat:1P57vMf7jXLQQwrN2EXhX2fTap3ciDX5jW": "Mt. Gox hop|2026-12-29T06:06:21Z",
 "_wat:1221cwxoQ7oktzL2VRCKUfFdJXXzn1GkMf": "Mt. Gox hop|2026-12-29T06:06:21Z",
-"_eth_h": 26736945,
+"_eth_h": 26737002,
 "price:magma-finance:20261229:up": "2026-12-29T15:42:52Z",
 "reg:https://www.sec.gov/Archives/edgar/data/2061626/000121390026133267/0001213900-26-133267-index.htm": "2026-12-29T15:43:49Z",
 "onchain:watch:6de52cccff5bbdfdbaf3a6bc4a9c04c007242bb6146922c9a62eb7276eb3a0b0": "2026-12-29T15:44:13Z",
@@ -176,5 +176,7 @@
 "_wat:1HjVQZbLLsne65TrhbrboGEXgJ8CEqKuTK": "Mt. Gox hop|2026-12-29T15:44:13Z",
 "onchain:watch:2c19f1277808078ba02c5f6d81ab77c9a1d362d93de8bef4a83e2370839be0e9": "2026-12-29T15:44:16Z",
 "_wat:1Ss4GzKNdJw4HFxiYdc8dyTG6BeHzs54B": "Mt. Gox hop|2026-12-29T15:44:16Z",
-"_wat:1APg1mFLHkdPrzumhJcxnMZrjwFLeiCCQU": "Mt. Gox hop|2026-12-29T15:44:16Z"
+"_wat:1APg1mFLHkdPrzumhJcxnMZrjwFLeiCCQU": "Mt. Gox hop|2026-12-29T15:44:16Z",
+"onchain:watch:4ece46af58b7d94b0c00c50626412765e7df07624fbed95512ccbe39fdc2f5fb": "2026-12-29T15:55:49Z",
+"_wat:1E9Ao5p1GMA7RkK7jmMQQwSnATCvDT7w7q": "Mt. Gox hop|2026-12-29T15:55:49Z"
 }
