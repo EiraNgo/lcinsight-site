@@ -217,5 +217,5 @@ if __name__ == '__main__':
     while True:
         try: step()
         except Exception as e: print('step error:', e)
-        if (time.time() - t0) / 60 + LOOP_MIN > RUN_FOR_MIN or os.environ.get('ONCE'): break
+        if (time.time() - t0) / 60 + LOOP_MIN > RUN_FOR_MIN or os.environ.get('ONCE') == '1': break
         time.sleep(LOOP_MIN * 60)
