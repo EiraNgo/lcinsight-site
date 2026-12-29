@@ -491,5 +491,10 @@
  "onchain:watch:9c06b49ec3a8d69abe4c45f886c6e718ed10e7526988c14af6790e80213cbe1a",
  "onchain:watch:b4d41714ae5dfb2b05f226f7f6bec1f36ed7d1609e0d0120cb1b832d69e5b654",
  "onchain:watch:c8eb50ee575da4790846a59a44206476c167ddf0e3beaf01dea2cd0fd694cfc2",
- "onchain:watch:8121f19b64e92a075e50dd78289e2882203515a3f2e0b10fdbfa39b48eb9aec7"
+ "onchain:watch:8121f19b64e92a075e50dd78289e2882203515a3f2e0b10fdbfa39b48eb9aec7",
+ "price:magma-finance:20261229:up",
+ "reg:https://www.sec.gov/Archives/edgar/data/2061626/000121390026133267/0001213900-26-133267-index.htm",
+ "onchain:watch:6de52cccff5bbdfdbaf3a6bc4a9c04c007242bb6146922c9a62eb7276eb3a0b0",
+ "onchain:watch:2c19f1277808078ba02c5f6d81ab77c9a1d362d93de8bef4a83e2370839be0e9",
+ "onchain:watch:4ece46af58b7d94b0c00c50626412765e7df07624fbed95512ccbe39fdc2f5fb"
 ]
