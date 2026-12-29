@@ -164,5 +164,13 @@
    "ch24": 74.49799463314001
   },
   "found": "2026-12-29T05:32:16Z"
+ },
+ {
+  "id": "owner:mtgox-34358-btc:20261229",
+  "kind": "owner",
+  "priority": 1,
+  "hint": "Mt. Gox wallets moved 34,358 BTC on Dec 28, 2026 (BTC, not ETH). Full verified brief: ASSIGNMENT, DECEMBER 29, 2026 in site NEWSROOM.md",
+  "source": "https://mempool.space/tx/17c5fdeca3b59fe578ba623ec808c9e231df11137475fe4a0b6fe2c26969e74c",
+  "found": "2026-12-29T05:40:45Z"
  }
 ]
