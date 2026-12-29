@@ -3,9 +3,11 @@ on:
   schedule:
     - cron: '2 0,5,10,15,20 * * *'   # each start keeps checking every 10 min for ~5.5 h (GitHub cron is unreliable)
   workflow_dispatch:
+    inputs:
+      once: {description: 'Run one check and stop (test)', default: '1'}
 permissions:
   contents: write
-concurrency: {group: hotwatch, cancel-in-progress: false}
+concurrency: {group: 'hotwatch-${{ github.event_name }}', cancel-in-progress: false}
 jobs:
   watch:
     runs-on: ubuntu-latest
@@ -14,3 +16,5 @@ jobs:
       - uses: actions/checkout@v4
         with: {fetch-depth: 1}
       - run: python3 .github/scripts/hot_watch.py
+        env:
+          ONCE: ${{ github.event.inputs.once }}

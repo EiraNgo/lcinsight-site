@@ -10,6 +10,12 @@ Signals:
   - hack: a new DefiLlama hacks entry >= $1M
   - regulator: new item on any government / regulator channel in gov_sources.json that mentions crypto (many languages)
   - trending: a coin new to CoinGecko's trending top 3 with >= 15% 24h move
+  - onchain (owner, Dec 29 2026: "follow hot on-chain news closely and publish at once"; the Mt. Gox move went up a day late):
+      * any BTC transaction >= 5,000 BTC in a new block (mempool.space block summary, one call per block)
+      * any BTC transaction >= 1,000 BTC that spends coins unmoved for >= 3 years (dormant wallet wakes up)
+      * any move out of a watched wallet (watch_addresses.json: Mt. Gox, governments, hack wallets); its outputs >= 10 BTC
+        are then followed for 30 days, so every hop of the money gets a tip
+      * Ethereum: native transfers >= 20,000 ETH, USDT issue/redeem and USDC mint/burn >= $100M (public RPC)
 """
 import json, os, re, subprocess, sys, time, urllib.request, xml.etree.ElementTree as ET
 from datetime import datetime, timezone
@@ -88,7 +94,96 @@ def signals(seen):
                 if link and re.search(KW, text, re.I) and not re.search(r'cookie|subscribe|privacy policy', text, re.I):
                     add(f"reg:{link}", 'regulator', f"{name}: {text.strip()[:200]}", link, {'source': name})
         except Exception as e: print(name, type(e).__name__, str(e)[:120])
+    onchain(seen, add)
     return out
+
+MEM, RPC = 'https://mempool.space/api', 'https://ethereum-rpc.publicnode.com'
+USDT, USDC = '0xdac17f958d2ee523a2206206994597c13d831ec7', '0xa0b86991c6218b36c1d19d4a2e9eb0ce3606eb48'
+T_ISSUE, T_REDEEM = '0xcb8241adb0c3fdb35b70c24ce35c5eb0c17af7431c99f827d44a445ca624176a', '0x702d5967f45f6513a38ffc42d6ba9bf230bd40e8f53b16363c7eb4fd2deb9a44'
+T_TRANSFER, ZERO = '0xddf252ad1be2c89b69c2b068fc378daa952ba7f163c4a11628f55a4df523b3ef', '0x' + '0' * 64
+
+def rpc(method, params):
+    req = urllib.request.Request(RPC, data=json.dumps({'jsonrpc': '2.0', 'id': 1, 'method': method, 'params': params}).encode(),
+                                 headers={**UA, 'Content-Type': 'application/json'})
+    return json.loads(urllib.request.urlopen(req, timeout=30).read())['result']
+
+def onchain(seen, add):
+    day = datetime.now(timezone.utc)
+    # ---- bitcoin: big transfers and dormant coins, block by block
+    try:
+        tip = int(get(f'{MEM}/blocks/tip/height'))
+        last = int(seen.get('_btc_h', tip - 1))
+        for h in range(max(last + 1, tip - 5), tip + 1):
+            bh = get(f'{MEM}/block-height/{h}', js=False).decode().strip()
+            for x in get(f'{MEM}/v1/block/{bh}/summary'):
+                v = x['value'] / 1e8; txid = x['txid']
+                if v >= 5000:
+                    add(f'onchain:btc:{txid}', 'onchain', f'{v:,.2f} BTC moved in one transaction (block {h}); check Arkham labels: exchange reshuffle or news?',
+                        f'https://mempool.space/tx/{txid}', {'btc': round(v, 4), 'block': h, 'txid': txid})
+                if v >= 1000:
+                    try:
+                        t = get(f'{MEM}/tx/{txid}'); vin = t['vin'][0]
+                        if vin.get('is_coinbase'): continue
+                        pt = get(f"{MEM}/tx/{vin['txid']}")['status'].get('block_time') or 0
+                        if pt and time.time() - pt >= 3 * 365 * 86400:
+                            add(f'onchain:dormant:{txid}', 'onchain', f'Dormant bitcoin woke up: {v:,.2f} BTC from coins last moved {datetime.fromtimestamp(pt, timezone.utc):%B %-d, %Y} (block {h})',
+                                f'https://mempool.space/tx/{txid}', {'btc': round(v, 4), 'last_moved': pt, 'txid': txid})
+                    except Exception as e: print('dormant check:', e)
+            seen['_btc_h'] = h
+    except Exception as e: print('btc blocks:', e)
+    # ---- bitcoin: watched wallets and the wallets they pay (followed 30 days)
+    try:
+        static = json.load(open(os.path.join(os.path.dirname(__file__), 'watch_addresses.json')))['btc']
+        dyn = {k[5:]: v for k, v in seen.items() if k.startswith('_wat:')}   # value: "label|added"
+        watch = {**{a: l for a, l in static.items()}, **{a: v.split('|')[0] for a, v in dyn.items()}}
+        for a, label in watch.items():
+            try:
+                for t in get(f'{MEM}/address/{a}/txs')[:10]:
+                    if not any((i.get('prevout') or {}).get('scriptpubkey_address') == a for i in t['vin']): continue
+                    outs = [(o.get('scriptpubkey_address'), o['value'] / 1e8) for o in t['vout'] if o.get('scriptpubkey_address') != a]
+                    total = sum(v for _, v in outs)
+                    if total < 1: continue
+                    key = f"onchain:watch:{t['txid']}"
+                    if key not in seen:
+                        when = t['status'].get('block_time')
+                        dest = ', '.join(f'{o[:8]}... {v:,.2f} BTC' for o, v in sorted(outs, key=lambda x: -x[1])[:3])
+                        add(key, 'onchain', f"{label} moved {total:,.2f} BTC ({'unconfirmed' if not when else datetime.fromtimestamp(when, timezone.utc).strftime('%b %-d %H:%M UTC')}) to {dest}",
+                            f"https://mempool.space/tx/{t['txid']}", {'label': label, 'from': a, 'btc': round(total, 4), 'txid': t['txid']})
+                    for o, v in outs:
+                        if o and v >= 10 and f'_wat:{o}' not in seen and o not in static:
+                            seen[f'_wat:{o}'] = f"{label.split(' hop')[0].split(' (')[0]} hop|{now()}"
+            except Exception as e: print('watch', a[:10], e)
+            time.sleep(0.5)
+        for k in [k for k, v in seen.items() if k.startswith('_wat:') and time.time() - datetime.strptime(v.split('|')[1], '%Y-%m-%dT%H:%M:%SZ').replace(tzinfo=timezone.utc).timestamp() > 30 * 86400]:
+            del seen[k]
+    except Exception as e: print('watchlist:', e)
+    # ---- ethereum: whale ETH transfers, USDT/USDC printed or burned
+    try:
+        tip = int(rpc('eth_blockNumber', []), 16)
+        last = int(seen.get('_eth_h', tip - 1))
+        start = max(last + 1, tip - 60)
+        for n in range(start, tip + 1):
+            b = rpc('eth_getBlockByNumber', [hex(n), True])
+            for t in b['transactions']:
+                v = int(t['value'], 16) / 1e18
+                if v >= 20000:
+                    add(f"onchain:eth:{t['hash']}", 'onchain', f"{v:,.0f} ETH moved in one transfer {t['from'][:10]}... -> {(t.get('to') or '')[:10]}... (block {n}); check Arkham labels",
+                        f"https://etherscan.io/tx/{t['hash']}", {'eth': round(v, 2), 'from': t['from'], 'to': t.get('to'), 'txid': t['hash']})
+        if tip >= start:
+            logs = rpc('eth_getLogs', [{'fromBlock': hex(start), 'toBlock': hex(tip), 'address': [USDT, USDC], 'topics': [[T_ISSUE, T_REDEEM, T_TRANSFER]]}])
+            for lg in logs:
+                tp = lg['topics']; tok = 'USDT' if lg['address'].lower() == USDT else 'USDC'
+                if tp[0] == T_TRANSFER:
+                    if tok != 'USDC' or len(tp) < 3 or ZERO not in (tp[1], tp[2]): continue
+                    what = 'minted' if tp[1] == ZERO else 'burned'
+                elif tok == 'USDT': what = 'issued' if tp[0] == T_ISSUE else 'redeemed'
+                else: continue
+                amt = int(lg['data'][:66], 16) / 1e6
+                if amt >= 1e8:
+                    add(f"onchain:{tok}:{lg['transactionHash']}:{lg['logIndex']}", 'onchain', f"{amt/1e6:,.0f} million {tok} {what} on Ethereum (block {int(lg['blockNumber'],16)})",
+                        f"https://etherscan.io/tx/{lg['transactionHash']}", {'token': tok, 'usd': amt, 'action': what, 'txid': lg['transactionHash']})
+        seen['_eth_h'] = tip
+    except Exception as e: print('eth:', e)
 
 def git(*a, cwd=STATE): return subprocess.run(['git', *a], cwd=cwd, capture_output=True, text=True)
 
@@ -105,10 +200,14 @@ def step():
     git('pull', '-q', 'origin', 'hot-queue')
     q = json.load(open(f'{STATE}/queue.json')) if os.path.exists(f'{STATE}/queue.json') else []
     seen = json.load(open(f'{STATE}/seen.json')) if os.path.exists(f'{STATE}/seen.json') else {}
+    before = json.dumps(seen, sort_keys=True)
     new = signals(seen)
-    if not new: print(now(), 'no new tips'); return
+    if not new:
+        if json.dumps(seen, sort_keys=True) != before:   # block cursors / followed wallets changed: keep them
+            json.dump(seen, open(f'{STATE}/seen.json', 'w'), indent=0); git('add', 'seen.json'); git('commit', '-qm', 'watch state'); git('push', '-q', 'origin', 'hot-queue')
+        print(now(), 'no new tips'); return
     q = [x for x in q if (time.time() - datetime.strptime(x['found'], '%Y-%m-%dT%H:%M:%SZ').replace(tzinfo=timezone.utc).timestamp()) < 3 * 86400] + new
-    seen = {k: v for k, v in seen.items() if k.startswith('_warm:') or (time.time() - datetime.strptime(v, '%Y-%m-%dT%H:%M:%SZ').replace(tzinfo=timezone.utc).timestamp()) < 14 * 86400}
+    seen = {k: v for k, v in seen.items() if k.startswith(('_warm:', '_wat:', '_btc_h', '_eth_h')) or (time.time() - datetime.strptime(v, '%Y-%m-%dT%H:%M:%SZ').replace(tzinfo=timezone.utc).timestamp()) < 14 * 86400}
     json.dump(q, open(f'{STATE}/queue.json', 'w'), indent=1); json.dump(seen, open(f'{STATE}/seen.json', 'w'), indent=0)
     git('add', '-A'); git('commit', '-qm', f'{len(new)} hot tips'); r = git('push', '-q', 'origin', 'hot-queue')
     print(now(), len(new), 'tips:', '; '.join(x['hint'] for x in new), r.stderr[-200:])

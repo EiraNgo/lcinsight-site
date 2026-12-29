@@ -1,0 +1,9 @@
+{
+ "_note": "Wallets whose every move is news. Add only addresses whose label you verified (Arkham, official statement or court record). Outputs of a watched wallet are followed automatically for 30 days.",
+ "btc": {
+  "1N7jWmv63mkMdsYzbNUVHbEYDQfcq1u8Yp": "Mt. Gox (Arkham label)",
+  "14FEEMRhaUwMbhf2rA1cFXmS1Zuk9nc9eq": "Mt. Gox (Arkham label)",
+  "16uquPGH4MiMrDYRQVY4d29pyDjbRwHu6J": "Mt. Gox hop (received 24,051.76 BTC on Dec 28, 2026)",
+  "145FTBWimHRGuKngaAnv9t5YtFRd3d3uQi": "Mt. Gox hop (received 10,306.35 BTC on Dec 28, 2026)"
+ }
+}
