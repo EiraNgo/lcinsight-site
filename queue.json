@@ -375,5 +375,75 @@
    "technique": null
   },
   "found": "2026-12-29T17:04:09Z"
+ },
+ {
+  "id": "reg:https://www.sec.gov/Archives/edgar/data/1588489/000119312526513522/0001193125-26-513522-index.htm",
+  "kind": "regulator",
+  "hint": "US SEC EDGAR 424B: 424B3 - Grayscale Bitcoin Trust ETF (0001588489) (Filer)",
+  "source": "https://www.sec.gov/Archives/edgar/data/1588489/000119312526513522/0001193125-26-513522-index.htm",
+  "data": {
+   "source": "US SEC EDGAR 424B"
+  },
+  "found": "2026-12-29T22:08:07Z"
+ },
+ {
+  "id": "reg:https://www.sec.gov/Archives/edgar/data/2020455/000119312526513517/0001193125-26-513517-index.htm",
+  "kind": "regulator",
+  "hint": "US SEC EDGAR 424B: 424B3 - Grayscale Ethereum Staking Mini ETF (0002020455) (Filer)",
+  "source": "https://www.sec.gov/Archives/edgar/data/2020455/000119312526513517/0001193125-26-513517-index.htm",
+  "data": {
+   "source": "US SEC EDGAR 424B"
+  },
+  "found": "2026-12-29T22:08:07Z"
+ },
+ {
+  "id": "reg:https://www.sec.gov/Archives/edgar/data/2060703/000199937126028760/0001999371-26-028760-index.htm",
+  "kind": "regulator",
+  "hint": "US SEC EDGAR 424B: 424B3 - Canary Staked SUI ETF (0002060703) (Filer)",
+  "source": "https://www.sec.gov/Archives/edgar/data/2060703/000199937126028760/0001999371-26-028760-index.htm",
+  "data": {
+   "source": "US SEC EDGAR 424B"
+  },
+  "found": "2026-12-29T22:08:07Z"
+ },
+ {
+  "id": "reg:https://www.sec.gov/Archives/edgar/data/2064314/000121390026133588/0001213900-26-133588-index.htm",
+  "kind": "regulator",
+  "hint": "US SEC EDGAR 424B: 424B3 - 21Shares Dogecoin ETF (0002064314) (Filer)",
+  "source": "https://www.sec.gov/Archives/edgar/data/2064314/000121390026133588/0001213900-26-133588-index.htm",
+  "data": {
+   "source": "US SEC EDGAR 424B"
+  },
+  "found": "2026-12-29T22:08:07Z"
+ },
+ {
+  "id": "reg:https://www.sec.gov/Archives/edgar/data/2064768/000199937126028756/0001999371-26-028756-index.htm",
+  "kind": "regulator",
+  "hint": "US SEC EDGAR 424B: 424B3 - Canary Staked TRX ETF (0002064768) (Filer)",
+  "source": "https://www.sec.gov/Archives/edgar/data/2064768/000199937126028756/0001999371-26-028756-index.htm",
+  "data": {
+   "source": "US SEC EDGAR 424B"
+  },
+  "found": "2026-12-29T22:08:07Z"
+ },
+ {
+  "id": "reg:https://www.sec.gov/Archives/edgar/data/2041869/000199937126028752/0001999371-26-028752-index.htm",
+  "kind": "regulator",
+  "hint": "US SEC EDGAR 424B: 424B3 - Canary Marinade Solana ETF (0002041869) (Filer)",
+  "source": "https://www.sec.gov/Archives/edgar/data/2041869/000199937126028752/0001999371-26-028752-index.htm",
+  "data": {
+   "source": "US SEC EDGAR 424B"
+  },
+  "found": "2026-12-29T22:08:07Z"
+ },
+ {
+  "id": "reg:https://www.sec.gov/Archives/edgar/data/2028834/000121390026133583/0001213900-26-133583-index.htm",
+  "kind": "regulator",
+  "hint": "US SEC EDGAR 424B: 424B3 - 21Shares Solana Staking ETF (0002028834) (Filer)",
+  "source": "https://www.sec.gov/Archives/edgar/data/2028834/000121390026133583/0001213900-26-133583-index.htm",
+  "data": {
+   "source": "US SEC EDGAR 424B"
+  },
+  "found": "2026-12-29T22:08:07Z"
  }
 ]
