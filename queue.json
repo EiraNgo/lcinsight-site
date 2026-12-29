@@ -341,5 +341,39 @@
    "txid": "7e25785e97e2ee75216bc524caadb0fd6df42e8a69e147bdbc9f78e4e9ae50cc"
   },
   "found": "2026-12-29T16:30:22Z"
+ },
+ {
+  "id": "price:magma-finance:20261229:down",
+  "kind": "price",
+  "hint": "Magma Finance (MAGMA) -9.7% in 1h, +413.2% in 24h, now $3.8",
+  "source": "https://www.coingecko.com/en/coins/magma-finance",
+  "data": {
+   "h1": -9.7256,
+   "h24": 413.19837,
+   "price": 3.8,
+   "mcap_rank": 77
+  },
+  "found": "2026-12-29T17:04:08Z"
+ },
+ {
+  "id": "hack:Brasil Bitcoin:1798502400",
+  "kind": "hack",
+  "hint": "Brasil Bitcoin hacked/exploited, ~$6.7M ()",
+  "source": "https://defillama.com/hacks",
+  "data": {
+   "amount": 6700000,
+   "chain": [
+    "Tron",
+    "Bitcoin",
+    "Ethereum",
+    "XRPL",
+    "Solana",
+    "Base",
+    "Polygon",
+    "BSC"
+   ],
+   "technique": null
+  },
+  "found": "2026-12-29T17:04:09Z"
  }
 ]
