@@ -1,15 +1,5 @@
 [
  {
-  "id": "trend:skyai:20261226",
-  "kind": "trending",
-  "hint": "SkyAI (SKYAI) trending #3 on CoinGecko, +34.9% 24h",
-  "source": "https://www.coingecko.com/en/coins/skyai",
-  "data": {
-   "ch24": 34.89899939242485
-  },
-  "found": "2026-12-26T07:44:45Z"
- },
- {
   "id": "hack:Coinbase:1798156800",
   "kind": "hack",
   "hint": "Coinbase hacked/exploited, ~$86.0M (Protocol Logic)",
@@ -250,5 +240,54 @@
    "txid": "8121f19b64e92a075e50dd78289e2882203515a3f2e0b10fdbfa39b48eb9aec7"
   },
   "found": "2026-12-29T06:06:21Z"
+ },
+ {
+  "id": "price:magma-finance:20261229:up",
+  "kind": "price",
+  "hint": "Magma Finance (MAGMA) +11.3% in 1h, +383.3% in 24h, now $3.47",
+  "source": "https://www.coingecko.com/en/coins/magma-finance",
+  "data": {
+   "h1": 11.2869,
+   "h24": 383.27562,
+   "price": 3.47,
+   "mcap_rank": 79
+  },
+  "found": "2026-12-29T15:42:52Z"
+ },
+ {
+  "id": "reg:https://www.sec.gov/Archives/edgar/data/2061626/000121390026133267/0001213900-26-133267-index.htm",
+  "kind": "regulator",
+  "hint": "US SEC EDGAR 424B: 424B3 - 21Shares Sui Staking ETF (0002061626) (Filer)",
+  "source": "https://www.sec.gov/Archives/edgar/data/2061626/000121390026133267/0001213900-26-133267-index.htm",
+  "data": {
+   "source": "US SEC EDGAR 424B"
+  },
+  "found": "2026-12-29T15:43:49Z"
+ },
+ {
+  "id": "onchain:watch:6de52cccff5bbdfdbaf3a6bc4a9c04c007242bb6146922c9a62eb7276eb3a0b0",
+  "kind": "onchain",
+  "hint": "Mt. Gox hop moved 18,051.66 BTC (Dec 28 05:12 UTC) to 1HjVQZbL... 12,051.56 BTC, 1849uEVz... 6,000.10 BTC",
+  "source": "https://mempool.space/tx/6de52cccff5bbdfdbaf3a6bc4a9c04c007242bb6146922c9a62eb7276eb3a0b0",
+  "data": {
+   "label": "Mt. Gox hop",
+   "from": "19UJKnoYV7hxGJ8t5FEW5tQpaNmWgbjWhW",
+   "btc": 18051.6573,
+   "txid": "6de52cccff5bbdfdbaf3a6bc4a9c04c007242bb6146922c9a62eb7276eb3a0b0"
+  },
+  "found": "2026-12-29T15:44:13Z"
+ },
+ {
+  "id": "onchain:watch:2c19f1277808078ba02c5f6d81ab77c9a1d362d93de8bef4a83e2370839be0e9",
+  "kind": "onchain",
+  "hint": "Mt. Gox hop moved 4,306.25 BTC (Dec 28 05:12 UTC) to 1Ss4GzKN... 4,250.10 BTC, 1APg1mFL... 56.15 BTC",
+  "source": "https://mempool.space/tx/2c19f1277808078ba02c5f6d81ab77c9a1d362d93de8bef4a83e2370839be0e9",
+  "data": {
+   "label": "Mt. Gox hop",
+   "from": "1221cwxoQ7oktzL2VRCKUfFdJXXzn1GkMf",
+   "btc": 4306.2462,
+   "txid": "2c19f1277808078ba02c5f6d81ab77c9a1d362d93de8bef4a83e2370839be0e9"
+  },
+  "found": "2026-12-29T15:44:16Z"
  }
 ]
