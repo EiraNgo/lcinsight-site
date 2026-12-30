@@ -525,5 +525,9 @@
  "reg:https://www.sec.gov/Archives/edgar/data/2041869/000199937126028857/0001999371-26-028857-index.htm",
  "reg:https://www.sec.gov/Archives/edgar/data/2039505/000199937126028855/0001999371-26-028855-index.htm",
  "hack:Bittensor:1798588800",
- "price:starknet:20261230:down"
+ "price:starknet:20261230:down",
+ "price:starknet:20261230:up",
+ "trend:enjincoin:20261230",
+ "onchain:eth:0x836bf04cc74fbb943376ec8bd361d342d92548c16d10f1257455503800c66e2c",
+ "onchain:eth:0x654f1b851826221c34d1a22a863a331c3fae7cfe7c659b5adbccdb84bae81598"
 ]
