@@ -535,5 +535,28 @@
    "txid": "0x70d805fcf169e222250d4775b026d5332d8c48df19040f3ee94649476ed02728"
   },
   "found": "2026-12-30T07:19:52Z"
+ },
+ {
+  "id": "price:memecore:20261230:up",
+  "kind": "price",
+  "hint": "MemeCore (M) +10.2% in 1h, +11.2% in 24h, now $0.545769",
+  "source": "https://www.coingecko.com/en/coins/memecore",
+  "data": {
+   "h1": 10.2389,
+   "h24": 11.20402,
+   "price": 0.545769,
+   "mcap_rank": 57
+  },
+  "found": "2026-12-30T08:05:47Z"
+ },
+ {
+  "id": "reg:https://occ.gov/GENIUS",
+  "kind": "regulator",
+  "hint": "US OCC: OCC Accepting Applications and Waiver Requests for Payment Stablecoin Issuers",
+  "source": "https://occ.gov/GENIUS",
+  "data": {
+   "source": "US OCC"
+  },
+  "found": "2026-12-30T08:05:48Z"
  }
 ]
