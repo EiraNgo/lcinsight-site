@@ -520,5 +520,9 @@
  "price:magma-finance:20261230:down",
  "onchain:eth:0x70d805fcf169e222250d4775b026d5332d8c48df19040f3ee94649476ed02728",
  "price:memecore:20261230:up",
- "trend:redstone-oracles:20261230"
+ "trend:redstone-oracles:20261230",
+ "reg:https://www.sec.gov/Archives/edgar/data/2039461/000199937126028859/0001999371-26-028859-index.htm",
+ "reg:https://www.sec.gov/Archives/edgar/data/2041869/000199937126028857/0001999371-26-028857-index.htm",
+ "reg:https://www.sec.gov/Archives/edgar/data/2039505/000199937126028855/0001999371-26-028855-index.htm",
+ "hack:Bittensor:1798588800"
 ]
