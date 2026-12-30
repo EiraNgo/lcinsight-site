@@ -468,5 +468,39 @@
    "ch24": 243.84255233458515
   },
   "found": "2026-12-30T00:02:38Z"
+ },
+ {
+  "id": "trend:skyai:20261230",
+  "kind": "trending",
+  "hint": "SkyAI (SKYAI) trending #3 on CoinGecko, -64.4% 24h",
+  "source": "https://www.coingecko.com/en/coins/skyai",
+  "data": {
+   "ch24": -64.42348500531419
+  },
+  "found": "2026-12-30T01:48:03Z"
+ },
+ {
+  "id": "onchain:btc:c359e81035e69ea3bf2956821e34a0c72b645243d5dbcc9f664c672d8606b6e1",
+  "kind": "onchain",
+  "hint": "8,713.65 BTC moved in one transaction (block 982235); check Arkham labels: exchange reshuffle or news?",
+  "source": "https://mempool.space/tx/c359e81035e69ea3bf2956821e34a0c72b645243d5dbcc9f664c672d8606b6e1",
+  "data": {
+   "btc": 8713.6487,
+   "block": 982235,
+   "txid": "c359e81035e69ea3bf2956821e34a0c72b645243d5dbcc9f664c672d8606b6e1"
+  },
+  "found": "2026-12-30T01:49:07Z"
+ },
+ {
+  "id": "onchain:btc:92616b05b3df613b6655cea2fd48dab30aeb582630a2834cb628b5373169fea6",
+  "kind": "onchain",
+  "hint": "8,713.65 BTC moved in one transaction (block 982236); check Arkham labels: exchange reshuffle or news?",
+  "source": "https://mempool.space/tx/92616b05b3df613b6655cea2fd48dab30aeb582630a2834cb628b5373169fea6",
+  "data": {
+   "btc": 8713.6477,
+   "block": 982236,
+   "txid": "92616b05b3df613b6655cea2fd48dab30aeb582630a2834cb628b5373169fea6"
+  },
+  "found": "2026-12-30T01:49:09Z"
  }
 ]
