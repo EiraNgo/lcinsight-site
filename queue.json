@@ -1,15 +1,5 @@
 [
  {
-  "id": "trend:le-chonk:20261227",
-  "kind": "trending",
-  "hint": "Le Chonk (CHONK) trending #2 on CoinGecko, +226.6% 24h",
-  "source": "https://www.coingecko.com/en/coins/le-chonk",
-  "data": {
-   "ch24": 226.58441713628665
-  },
-  "found": "2026-12-27T12:21:04Z"
- },
- {
   "id": "price:bitway:20261227:down",
   "kind": "price",
   "hint": "Bitway (BTW) -1.2% in 1h, -28.2% in 24h, now $0.587857",
@@ -558,5 +548,35 @@
    "ch24": 109.51693127611264
   },
   "found": "2026-12-30T11:42:56Z"
+ },
+ {
+  "id": "reg:https://www.sec.gov/Archives/edgar/data/2039461/000199937126028859/0001999371-26-028859-index.htm",
+  "kind": "regulator",
+  "hint": "US SEC EDGAR 424B: 424B3 - Canary Litecoin ETF (0002039461) (Filer)",
+  "source": "https://www.sec.gov/Archives/edgar/data/2039461/000199937126028859/0001999371-26-028859-index.htm",
+  "data": {
+   "source": "US SEC EDGAR 424B"
+  },
+  "found": "2026-12-30T19:20:54Z"
+ },
+ {
+  "id": "reg:https://www.sec.gov/Archives/edgar/data/2041869/000199937126028857/0001999371-26-028857-index.htm",
+  "kind": "regulator",
+  "hint": "US SEC EDGAR 424B: 424B3 - Canary Marinade Solana ETF (0002041869) (Filer)",
+  "source": "https://www.sec.gov/Archives/edgar/data/2041869/000199937126028857/0001999371-26-028857-index.htm",
+  "data": {
+   "source": "US SEC EDGAR 424B"
+  },
+  "found": "2026-12-30T19:20:54Z"
+ },
+ {
+  "id": "reg:https://www.sec.gov/Archives/edgar/data/2039505/000199937126028855/0001999371-26-028855-index.htm",
+  "kind": "regulator",
+  "hint": "US SEC EDGAR 424B: 424B3 - Canary XRP ETF (0002039505) (Filer)",
+  "source": "https://www.sec.gov/Archives/edgar/data/2039505/000199937126028855/0001999371-26-028855-index.htm",
+  "data": {
+   "source": "US SEC EDGAR 424B"
+  },
+  "found": "2026-12-30T19:20:54Z"
  }
 ]
