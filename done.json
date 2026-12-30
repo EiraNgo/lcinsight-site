@@ -510,5 +510,8 @@
  "reg:https://www.sec.gov/Archives/edgar/data/2041869/000199937126028752/0001999371-26-028752-index.htm",
  "reg:https://www.sec.gov/Archives/edgar/data/2028834/000121390026133583/0001213900-26-133583-index.htm",
  "price:magma-finance:20261230:up",
- "trend:magma-finance:20261230"
+ "trend:magma-finance:20261230",
+ "trend:skyai:20261230",
+ "onchain:btc:c359e81035e69ea3bf2956821e34a0c72b645243d5dbcc9f664c672d8606b6e1",
+ "onchain:btc:92616b05b3df613b6655cea2fd48dab30aeb582630a2834cb628b5373169fea6"
 ]
