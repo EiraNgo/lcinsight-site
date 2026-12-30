@@ -1,18 +1,5 @@
 [
  {
-  "id": "price:bitway:20261227:down",
-  "kind": "price",
-  "hint": "Bitway (BTW) -1.2% in 1h, -28.2% in 24h, now $0.587857",
-  "source": "https://www.coingecko.com/en/coins/bitway",
-  "data": {
-   "h1": -1.2403,
-   "h24": -28.1599,
-   "price": 0.587857,
-   "mcap_rank": 100
-  },
-  "found": "2026-12-27T19:22:22Z"
- },
- {
   "id": "trend:le-chonk:20261228",
   "kind": "trending",
   "hint": "Le Chonk (CHONK) trending #1 on CoinGecko, +600232.3% 24h",
@@ -578,5 +565,19 @@
    "source": "US SEC EDGAR 424B"
   },
   "found": "2026-12-30T19:20:54Z"
+ },
+ {
+  "id": "hack:Bittensor:1798588800",
+  "kind": "hack",
+  "hint": "Bittensor hacked/exploited, ~$12.4M (Input Validation)",
+  "source": "https://defillama.com/hacks",
+  "data": {
+   "amount": 12360000,
+   "chain": [
+    "Bittensor"
+   ],
+   "technique": "Signature Verification Flaw"
+  },
+  "found": "2026-12-30T19:31:49Z"
  }
 ]
