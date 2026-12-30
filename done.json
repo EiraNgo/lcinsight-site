@@ -516,5 +516,6 @@
  "onchain:btc:92616b05b3df613b6655cea2fd48dab30aeb582630a2834cb628b5373169fea6",
  "onchain:btc:7b5ca4d766a637d8f5c6b581e20f638b50927440058085d3f77c60363b9a2084",
  "onchain:btc:935cc7e6d8e2059d0a1ce703235c913b8a6465e244e6218af8de7179541d9a05",
- "trend:starknet:20261230"
+ "trend:starknet:20261230",
+ "price:magma-finance:20261230:down"
 ]
