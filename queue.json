@@ -1,15 +1,5 @@
 [
  {
-  "id": "trend:tau-fa:20261227",
-  "kind": "trending",
-  "hint": "TAU FA (TAUFA) trending #2 on CoinGecko, -38.6% 24h",
-  "source": "https://www.coingecko.com/en/coins/tau-fa",
-  "data": {
-   "ch24": -38.62931843457006
-  },
-  "found": "2026-12-27T11:14:52Z"
- },
- {
   "id": "trend:le-chonk:20261227",
   "kind": "trending",
   "hint": "Le Chonk (CHONK) trending #2 on CoinGecko, +226.6% 24h",
@@ -558,5 +548,15 @@
    "source": "US OCC"
   },
   "found": "2026-12-30T08:05:48Z"
+ },
+ {
+  "id": "trend:redstone-oracles:20261230",
+  "kind": "trending",
+  "hint": "RedStone (RED) trending #3 on CoinGecko, +109.5% 24h",
+  "source": "https://www.coingecko.com/en/coins/redstone-oracles",
+  "data": {
+   "ch24": 109.51693127611264
+  },
+  "found": "2026-12-30T11:42:56Z"
  }
 ]
