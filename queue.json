@@ -1,22 +1,5 @@
 [
  {
-  "id": "hack:Coinbase:1798156800",
-  "kind": "hack",
-  "hint": "Coinbase hacked/exploited, ~$86.0M (Protocol Logic)",
-  "source": "https://defillama.com/hacks",
-  "data": {
-   "amount": 86000000,
-   "chain": [
-    "Ethereum",
-    "Base",
-    "Arbitrum",
-    "Optimism"
-   ],
-   "technique": "Deposit Logic Flaw"
-  },
-  "found": "2026-12-27T02:54:21Z"
- },
- {
   "id": "trend:magma-finance:20261227",
   "kind": "trending",
   "hint": "Magma Finance (MAGMA) trending #3 on CoinGecko, +65.8% 24h",
@@ -526,5 +509,15 @@
    "txid": "935cc7e6d8e2059d0a1ce703235c913b8a6465e244e6218af8de7179541d9a05"
   },
   "found": "2026-12-30T02:47:19Z"
+ },
+ {
+  "id": "trend:starknet:20261230",
+  "kind": "trending",
+  "hint": "Starknet (STRK) trending #2 on CoinGecko, +15.0% 24h",
+  "source": "https://www.coingecko.com/en/coins/starknet",
+  "data": {
+   "ch24": 15.038577434874375
+  },
+  "found": "2026-12-30T03:20:53Z"
  }
 ]
