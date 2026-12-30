@@ -605,5 +605,15 @@
    "mcap_rank": 83
   },
   "found": "2026-12-30T21:04:39Z"
+ },
+ {
+  "id": "trend:enjincoin:20261230",
+  "kind": "trending",
+  "hint": "Enjin Coin (ENJ) trending #1 on CoinGecko, +66.2% 24h",
+  "source": "https://www.coingecko.com/en/coins/enjincoin",
+  "data": {
+   "ch24": 66.16694988443902
+  },
+  "found": "2026-12-30T21:28:04Z"
  }
 ]
