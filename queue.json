@@ -445,5 +445,28 @@
    "source": "US SEC EDGAR 424B"
   },
   "found": "2026-12-29T22:08:07Z"
+ },
+ {
+  "id": "price:magma-finance:20261230:up",
+  "kind": "price",
+  "hint": "Magma Finance (MAGMA) +0.3% in 1h, +241.3% in 24h, now $3.62",
+  "source": "https://www.coingecko.com/en/coins/magma-finance",
+  "data": {
+   "h1": 0.2786,
+   "h24": 241.32616,
+   "price": 3.62,
+   "mcap_rank": 78
+  },
+  "found": "2026-12-30T00:02:38Z"
+ },
+ {
+  "id": "trend:magma-finance:20261230",
+  "kind": "trending",
+  "hint": "Magma Finance (MAGMA) trending #2 on CoinGecko, +243.8% 24h",
+  "source": "https://www.coingecko.com/en/coins/magma-finance",
+  "data": {
+   "ch24": 243.84255233458515
+  },
+  "found": "2026-12-30T00:02:38Z"
  }
 ]
