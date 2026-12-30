@@ -519,5 +519,6 @@
  "trend:starknet:20261230",
  "price:magma-finance:20261230:down",
  "onchain:eth:0x70d805fcf169e222250d4775b026d5332d8c48df19040f3ee94649476ed02728",
- "price:memecore:20261230:up"
+ "price:memecore:20261230:up",
+ "trend:redstone-oracles:20261230"
 ]
