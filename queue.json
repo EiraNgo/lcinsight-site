@@ -514,5 +514,17 @@
    "txid": "7b5ca4d766a637d8f5c6b581e20f638b50927440058085d3f77c60363b9a2084"
   },
   "found": "2026-12-30T02:24:12Z"
+ },
+ {
+  "id": "onchain:btc:935cc7e6d8e2059d0a1ce703235c913b8a6465e244e6218af8de7179541d9a05",
+  "kind": "onchain",
+  "hint": "7,744.70 BTC moved in one transaction (block 982241); check Arkham labels: exchange reshuffle or news?",
+  "source": "https://mempool.space/tx/935cc7e6d8e2059d0a1ce703235c913b8a6465e244e6218af8de7179541d9a05",
+  "data": {
+   "btc": 7744.6985,
+   "block": 982241,
+   "txid": "935cc7e6d8e2059d0a1ce703235c913b8a6465e244e6218af8de7179541d9a05"
+  },
+  "found": "2026-12-30T02:47:19Z"
  }
 ]
