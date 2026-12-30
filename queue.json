@@ -615,5 +615,31 @@
    "ch24": 66.16694988443902
   },
   "found": "2026-12-30T21:28:04Z"
+ },
+ {
+  "id": "onchain:eth:0x836bf04cc74fbb943376ec8bd361d342d92548c16d10f1257455503800c66e2c",
+  "kind": "onchain",
+  "hint": "73,287 ETH moved in one transfer 0xf30ba13e... -> 0x7d9557f7... (block 26745831); check Arkham labels",
+  "source": "https://etherscan.io/tx/0x836bf04cc74fbb943376ec8bd361d342d92548c16d10f1257455503800c66e2c",
+  "data": {
+   "eth": 73287.0,
+   "from": "0xf30ba13e4b04ce5dc4d254ae5fa95477800f0eb0",
+   "to": "0x7d9557f7cec9a8077379e6235cfcc60b93e2ef11",
+   "txid": "0x836bf04cc74fbb943376ec8bd361d342d92548c16d10f1257455503800c66e2c"
+  },
+  "found": "2026-12-30T21:41:04Z"
+ },
+ {
+  "id": "onchain:eth:0x654f1b851826221c34d1a22a863a331c3fae7cfe7c659b5adbccdb84bae81598",
+  "kind": "onchain",
+  "hint": "127,000 ETH moved in one transfer 0x7dafba1d... -> 0x8d05d992... (block 26745840); check Arkham labels",
+  "source": "https://etherscan.io/tx/0x654f1b851826221c34d1a22a863a331c3fae7cfe7c659b5adbccdb84bae81598",
+  "data": {
+   "eth": 127000.0,
+   "from": "0x7dafba1d69f6c01ae7567ffd7b046ca03b706f83",
+   "to": "0x8d05d9924fe935bd533a844271a1b2078eae6fcf",
+   "txid": "0x654f1b851826221c34d1a22a863a331c3fae7cfe7c659b5adbccdb84bae81598"
+  },
+  "found": "2026-12-30T21:41:06Z"
  }
 ]
