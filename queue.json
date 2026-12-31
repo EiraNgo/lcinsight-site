@@ -738,5 +738,15 @@
    "txid": "40c561e316d80702846cd5e54d9bc84307b6d9b3b9b1b9ecf2b6f84df8823eb2"
   },
   "found": "2026-12-31T09:00:28Z"
+ },
+ {
+  "id": "reg:https://www.sbv.gov.vn/w/ph%E1%BB%91i-h%E1%BB%A3p-li%C3%AAn-ng%C3%A0nh-trong-qu%E1%BA%A3n-l%C3%BD-tri%E1%BB%83n-khai-th%C3%AD-%C4%91i%E1%BB%83m-th%E1%BB%8B-tr%C6%B0%E1%BB%9Dng-t%C3%A0i-s%E1%BA%A3n-m%C3%A3-h%C3%B3a",
+  "kind": "regulator",
+  "hint": "Vietnam SBV: Ph\u1ed1i h\u1ee3p li\u00ean ng\u00e0nh trong qu\u1ea3n l\u00fd, tri\u1ec3n khai th\u00ed \u0111i\u1ec3m th\u1ecb tr\u01b0\u1eddng t\u00e0i s\u1ea3n m\u00e3 h\u00f3a",
+  "source": "https://www.sbv.gov.vn/w/ph%E1%BB%91i-h%E1%BB%A3p-li%C3%AAn-ng%C3%A0nh-trong-qu%E1%BA%A3n-l%C3%BD-tri%E1%BB%83n-khai-th%C3%AD-%C4%91i%E1%BB%83m-th%E1%BB%8B-tr%C6%B0%E1%BB%9Dng-t%C3%A0i-s%E1%BA%A3n-m%C3%A3-h%C3%B3a",
+  "data": {
+   "source": "Vietnam SBV"
+  },
+  "found": "2026-12-31T09:46:02Z"
  }
 ]

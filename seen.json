@@ -147,7 +147,7 @@
 "trend:magma-finance:20261229": "2026-12-29T01:52:15Z",
 "price:bitway:20261229:up": "2026-12-29T02:03:19Z",
 "trend:impossible-cloud-network-token:20261229": "2026-12-29T05:32:16Z",
-"_btc_h": 982420,
+"_btc_h": 982423,
 "onchain:watch:01b1354042a76fa59d4c8a88fa349326f3b4acee949a847c96e4c3fde861d07a": "2026-12-29T06:06:18Z",
 "onchain:watch:17c5fdeca3b59fe578ba623ec808c9e231df11137475fe4a0b6fe2c26969e74c": "2026-12-29T06:06:18Z",
 "_wat:16X587GLExTNijP1nyE8xGZFvuyg6NX1yR": "Mt. Gox hop|2026-12-29T06:06:18Z",
@@ -160,7 +160,7 @@
 "onchain:watch:8121f19b64e92a075e50dd78289e2882203515a3f2e0b10fdbfa39b48eb9aec7": "2026-12-29T06:06:21Z",
 "_wat:1P57vMf7jXLQQwrN2EXhX2fTap3ciDX5jW": "Mt. Gox hop|2026-12-29T06:06:21Z",
 "_wat:1221cwxoQ7oktzL2VRCKUfFdJXXzn1GkMf": "Mt. Gox hop|2026-12-29T06:06:21Z",
-"_eth_h": 26749403,
+"_eth_h": 26749461,
 "price:magma-finance:20261229:up": "2026-12-29T15:42:52Z",
 "reg:https://www.sec.gov/Archives/edgar/data/2061626/000121390026133267/0001213900-26-133267-index.htm": "2026-12-29T15:43:49Z",
 "onchain:watch:6de52cccff5bbdfdbaf3a6bc4a9c04c007242bb6146922c9a62eb7276eb3a0b0": "2026-12-29T15:44:13Z",
@@ -219,5 +219,6 @@
 "price:starknet:20261231:up": "2026-12-31T01:09:33Z",
 "trend:starknet:20261231": "2026-12-31T01:20:50Z",
 "onchain:btc:88dc0a24e419117a4743eebec35545164815b9bea3184033409d88017f0b09ac": "2026-12-31T02:18:25Z",
-"onchain:btc:40c561e316d80702846cd5e54d9bc84307b6d9b3b9b1b9ecf2b6f84df8823eb2": "2026-12-31T09:00:28Z"
+"onchain:btc:40c561e316d80702846cd5e54d9bc84307b6d9b3b9b1b9ecf2b6f84df8823eb2": "2026-12-31T09:00:28Z",
+"reg:https://www.sbv.gov.vn/w/ph%E1%BB%91i-h%E1%BB%A3p-li%C3%AAn-ng%C3%A0nh-trong-qu%E1%BA%A3n-l%C3%BD-tri%E1%BB%83n-khai-th%C3%AD-%C4%91i%E1%BB%83m-th%E1%BB%8B-tr%C6%B0%E1%BB%9Dng-t%C3%A0i-s%E1%BA%A3n-m%C3%A3-h%C3%B3a": "2026-12-31T09:46:02Z"
 }
