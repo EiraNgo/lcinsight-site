@@ -538,5 +538,6 @@
  "onchain:USDC:0xca516b6e79cd80cd05ba5a95fbae802a9ea4b59e9a417c4a59e5dfba3cfe71c3:0xd",
  "price:starknet:20261231:up",
  "trend:starknet:20261231",
- "onchain:btc:88dc0a24e419117a4743eebec35545164815b9bea3184033409d88017f0b09ac"
+ "onchain:btc:88dc0a24e419117a4743eebec35545164815b9bea3184033409d88017f0b09ac",
+ "onchain:btc:40c561e316d80702846cd5e54d9bc84307b6d9b3b9b1b9ecf2b6f84df8823eb2"
 ]
