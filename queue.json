@@ -704,5 +704,18 @@
    "txid": "0xca516b6e79cd80cd05ba5a95fbae802a9ea4b59e9a417c4a59e5dfba3cfe71c3"
   },
   "found": "2026-12-31T00:59:31Z"
+ },
+ {
+  "id": "price:starknet:20261231:up",
+  "kind": "price",
+  "hint": "Starknet (STRK) +4.7% in 1h, +26.7% in 24h, now $0.076043",
+  "source": "https://www.coingecko.com/en/coins/starknet",
+  "data": {
+   "h1": 4.6656,
+   "h24": 26.70827,
+   "price": 0.076043,
+   "mcap_rank": 88
+  },
+  "found": "2026-12-31T01:09:33Z"
  }
 ]
