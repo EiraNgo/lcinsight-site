@@ -758,5 +758,17 @@
    "ch24": 18.22796930469422
   },
   "found": "2026-12-31T10:08:36Z"
+ },
+ {
+  "id": "onchain:btc:2098683c3c30967ef3f28672f509ab70303c2f01f4f97daf178d2450147abd89",
+  "kind": "onchain",
+  "hint": "21,686.59 BTC moved in one transaction (block 982427); check Arkham labels: exchange reshuffle or news?",
+  "source": "https://mempool.space/tx/2098683c3c30967ef3f28672f509ab70303c2f01f4f97daf178d2450147abd89",
+  "data": {
+   "btc": 21686.5918,
+   "block": 982427,
+   "txid": "2098683c3c30967ef3f28672f509ab70303c2f01f4f97daf178d2450147abd89"
+  },
+  "found": "2026-12-31T10:21:08Z"
  }
 ]
