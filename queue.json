@@ -851,5 +851,18 @@
    "txid": "0x3fba1241b76d4dd214a02780eea2b80e98af817c6c033800f5fe77f6d5fe7899"
   },
   "found": "2026-12-31T16:53:50Z"
+ },
+ {
+  "id": "price:memecore:20261231:up",
+  "kind": "price",
+  "hint": "MemeCore (M) +5.3% in 1h, -27.7% in 24h, now $0.3556",
+  "source": "https://www.coingecko.com/en/coins/memecore",
+  "data": {
+   "h1": 5.3328,
+   "h24": -27.7257,
+   "price": 0.3556,
+   "mcap_rank": 68
+  },
+  "found": "2026-12-31T22:35:25Z"
  }
 ]
