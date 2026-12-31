@@ -34,7 +34,6 @@
 "_warm:US SEC EDGAR 19b-4": "2026-11-07T03:34:50Z",
 "_warm:US SEC EDGAR 424B": "2026-11-07T03:34:50Z",
 "_warm:US OCC": "2026-11-13T00:51:14Z",
-"reg:https://www.federalregister.gov/documents/2026/12/17/2026-25711/broker-dealer-financial-responsibility-rules-as-applied-to-tokenized-securities-and-non-security": "2026-12-17T11:24:31Z",
 "price:worldcoin-wld:20261217:down": "2026-12-17T16:02:15Z",
 "trend:ethena:20261217": "2026-12-17T16:13:35Z",
 "trend:velo:20261217": "2026-12-17T23:42:09Z",
@@ -147,7 +146,7 @@
 "trend:magma-finance:20261229": "2026-12-29T01:52:15Z",
 "price:bitway:20261229:up": "2026-12-29T02:03:19Z",
 "trend:impossible-cloud-network-token:20261229": "2026-12-29T05:32:16Z",
-"_btc_h": 982458,
+"_btc_h": 982460,
 "onchain:watch:01b1354042a76fa59d4c8a88fa349326f3b4acee949a847c96e4c3fde861d07a": "2026-12-29T06:06:18Z",
 "onchain:watch:17c5fdeca3b59fe578ba623ec808c9e231df11137475fe4a0b6fe2c26969e74c": "2026-12-29T06:06:18Z",
 "_wat:16X587GLExTNijP1nyE8xGZFvuyg6NX1yR": "Mt. Gox hop|2026-12-29T06:06:18Z",
@@ -160,7 +159,7 @@
 "onchain:watch:8121f19b64e92a075e50dd78289e2882203515a3f2e0b10fdbfa39b48eb9aec7": "2026-12-29T06:06:21Z",
 "_wat:1P57vMf7jXLQQwrN2EXhX2fTap3ciDX5jW": "Mt. Gox hop|2026-12-29T06:06:21Z",
 "_wat:1221cwxoQ7oktzL2VRCKUfFdJXXzn1GkMf": "Mt. Gox hop|2026-12-29T06:06:21Z",
-"_eth_h": 26750320,
+"_eth_h": 26750380,
 "price:magma-finance:20261229:up": "2026-12-29T15:42:52Z",
 "reg:https://www.sec.gov/Archives/edgar/data/2061626/000121390026133267/0001213900-26-133267-index.htm": "2026-12-29T15:43:49Z",
 "onchain:watch:6de52cccff5bbdfdbaf3a6bc4a9c04c007242bb6146922c9a62eb7276eb3a0b0": "2026-12-29T15:44:13Z",
@@ -224,5 +223,6 @@
 "trend:magma-finance:20261231": "2026-12-31T10:08:36Z",
 "onchain:btc:2098683c3c30967ef3f28672f509ab70303c2f01f4f97daf178d2450147abd89": "2026-12-31T10:21:08Z",
 "onchain:btc:78918fb00dc8df2089c2bb354d1376004d4512816351062f1f1ce2319aee7417": "2026-12-31T10:55:32Z",
-"price:magma-finance:20261231:down": "2026-12-31T11:06:04Z"
+"price:magma-finance:20261231:down": "2026-12-31T11:06:04Z",
+"onchain:eth:0xf056cf140b1afa04870a84813c0b6f44552e430c11cfcb55caaa61243954dbda": "2026-12-31T12:52:22Z"
 }

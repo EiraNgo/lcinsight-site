@@ -785,5 +785,18 @@
    "mcap_rank": 75
   },
   "found": "2026-12-31T11:06:04Z"
+ },
+ {
+  "id": "onchain:eth:0xf056cf140b1afa04870a84813c0b6f44552e430c11cfcb55caaa61243954dbda",
+  "kind": "onchain",
+  "hint": "25,761 ETH moved in one transfer 0x01c2651e... -> 0xcd531ae9... (block 26750352); check Arkham labels",
+  "source": "https://etherscan.io/tx/0xf056cf140b1afa04870a84813c0b6f44552e430c11cfcb55caaa61243954dbda",
+  "data": {
+   "eth": 25760.55,
+   "from": "0x01c2651e673bb8e30584681e13065becba3859e5",
+   "to": "0xcd531ae9efcce479654c4926dec5f6209531ca7b",
+   "txid": "0xf056cf140b1afa04870a84813c0b6f44552e430c11cfcb55caaa61243954dbda"
+  },
+  "found": "2026-12-31T12:52:22Z"
  }
 ]
