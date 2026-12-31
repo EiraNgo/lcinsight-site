@@ -544,5 +544,6 @@
  "trend:magma-finance:20261231",
  "onchain:btc:2098683c3c30967ef3f28672f509ab70303c2f01f4f97daf178d2450147abd89",
  "onchain:btc:78918fb00dc8df2089c2bb354d1376004d4512816351062f1f1ce2319aee7417",
- "price:magma-finance:20261231:down"
+ "price:magma-finance:20261231:down",
+ "onchain:eth:0xf056cf140b1afa04870a84813c0b6f44552e430c11cfcb55caaa61243954dbda"
 ]
