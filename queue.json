@@ -748,5 +748,15 @@
    "source": "Vietnam SBV"
   },
   "found": "2026-12-31T09:46:02Z"
+ },
+ {
+  "id": "trend:magma-finance:20261231",
+  "kind": "trending",
+  "hint": "Magma Finance (MAGMA) trending #3 on CoinGecko, +18.2% 24h",
+  "source": "https://www.coingecko.com/en/coins/magma-finance",
+  "data": {
+   "ch24": 18.22796930469422
+  },
+  "found": "2026-12-31T10:08:36Z"
  }
 ]
