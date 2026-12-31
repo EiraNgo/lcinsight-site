@@ -798,5 +798,15 @@
    "txid": "0xf056cf140b1afa04870a84813c0b6f44552e430c11cfcb55caaa61243954dbda"
   },
   "found": "2026-12-31T12:52:22Z"
+ },
+ {
+  "id": "reg:https://www.federalregister.gov/documents/2026/12/17/2026-25711/broker-dealer-financial-responsibility-rules-as-applied-to-tokenized-securities-and-non-security",
+  "kind": "regulator",
+  "hint": "US Federal Register: Broker-Dealer Financial Responsibility Rules as Applied to Tokenized Securities and Non-Security Crypto Assets",
+  "source": "https://www.federalregister.gov/documents/2026/12/17/2026-25711/broker-dealer-financial-responsibility-rules-as-applied-to-tokenized-securities-and-non-security",
+  "data": {
+   "source": "US Federal Register"
+  },
+  "found": "2026-12-31T13:02:34Z"
  }
 ]
