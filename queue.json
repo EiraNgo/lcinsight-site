@@ -1,18 +1,5 @@
 [
  {
-  "id": "price:bitway:20261228:down",
-  "kind": "price",
-  "hint": "Bitway (BTW) -1.1% in 1h, -25.7% in 24h, now $0.546557",
-  "source": "https://www.coingecko.com/en/coins/bitway",
-  "data": {
-   "h1": -1.1182,
-   "h24": -25.68695,
-   "price": 0.546557,
-   "mcap_rank": 100
-  },
-  "found": "2026-12-28T04:40:15Z"
- },
- {
   "id": "trend:magma-finance:20261228",
   "kind": "trending",
   "hint": "Magma Finance (MAGMA) trending #1 on CoinGecko, +55.1% 24h",
@@ -739,5 +726,17 @@
    "txid": "88dc0a24e419117a4743eebec35545164815b9bea3184033409d88017f0b09ac"
   },
   "found": "2026-12-31T02:18:25Z"
+ },
+ {
+  "id": "onchain:btc:40c561e316d80702846cd5e54d9bc84307b6d9b3b9b1b9ecf2b6f84df8823eb2",
+  "kind": "onchain",
+  "hint": "21,687.14 BTC moved in one transaction (block 982414); check Arkham labels: exchange reshuffle or news?",
+  "source": "https://mempool.space/tx/40c561e316d80702846cd5e54d9bc84307b6d9b3b9b1b9ecf2b6f84df8823eb2",
+  "data": {
+   "btc": 21687.1404,
+   "block": 982414,
+   "txid": "40c561e316d80702846cd5e54d9bc84307b6d9b3b9b1b9ecf2b6f84df8823eb2"
+  },
+  "found": "2026-12-31T09:00:28Z"
  }
 ]
