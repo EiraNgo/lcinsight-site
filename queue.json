@@ -801,5 +801,30 @@
    "mcap_rank": 67
   },
   "found": "2026-12-31T16:14:18Z"
+ },
+ {
+  "id": "onchain:btc:37bf931c0b58a30c7a91a567b0134a12db54144dc7e6c7d934b1901ff9bfc0fb",
+  "kind": "onchain",
+  "hint": "21,671.12 BTC moved in one transaction (block 982482); check Arkham labels: exchange reshuffle or news?",
+  "source": "https://mempool.space/tx/37bf931c0b58a30c7a91a567b0134a12db54144dc7e6c7d934b1901ff9bfc0fb",
+  "data": {
+   "btc": 21671.124,
+   "block": 982482,
+   "txid": "37bf931c0b58a30c7a91a567b0134a12db54144dc7e6c7d934b1901ff9bfc0fb"
+  },
+  "found": "2026-12-31T16:40:30Z"
+ },
+ {
+  "id": "onchain:eth:0x00e494432c3b376301a5d9f9c814eaae4a33d39819c28d4c7e098d92f9637d3f",
+  "kind": "onchain",
+  "hint": "39,559 ETH moved in one transfer 0x2ed1c622... -> 0xceb69f63... (block 26751472); check Arkham labels",
+  "source": "https://etherscan.io/tx/0x00e494432c3b376301a5d9f9c814eaae4a33d39819c28d4c7e098d92f9637d3f",
+  "data": {
+   "eth": 39559.22,
+   "from": "0x2ed1c6227dd3e9228157c9c9e645732e8b1f73e9",
+   "to": "0xceb69f6342ece283b2f5c9088ff249b5d0ae66ea",
+   "txid": "0x00e494432c3b376301a5d9f9c814eaae4a33d39819c28d4c7e098d92f9637d3f"
+  },
+  "found": "2026-12-31T16:41:19Z"
  }
 ]
