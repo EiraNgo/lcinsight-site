@@ -1,15 +1,5 @@
 [
  {
-  "id": "trend:le-chonk:20261228",
-  "kind": "trending",
-  "hint": "Le Chonk (CHONK) trending #1 on CoinGecko, +600232.3% 24h",
-  "source": "https://www.coingecko.com/en/coins/le-chonk",
-  "data": {
-   "ch24": 600232.3252762625
-  },
-  "found": "2026-12-28T00:08:55Z"
- },
- {
   "id": "price:bitway:20261228:down",
   "kind": "price",
   "hint": "Bitway (BTW) -1.1% in 1h, -25.7% in 24h, now $0.546557",
@@ -653,5 +643,28 @@
    "txid": "7c8ddd9e077ba976c1ae465cc2bfab7279d40d121474c79187742b97d8835724"
   },
   "found": "2026-12-30T22:26:49Z"
+ },
+ {
+  "id": "price:magma-finance:20261231:up",
+  "kind": "price",
+  "hint": "Magma Finance (MAGMA) +13.5% in 1h, -1.6% in 24h, now $3.61",
+  "source": "https://www.coingecko.com/en/coins/magma-finance",
+  "data": {
+   "h1": 13.5396,
+   "h24": -1.62895,
+   "price": 3.61,
+   "mcap_rank": 79
+  },
+  "found": "2026-12-31T00:10:06Z"
+ },
+ {
+  "id": "trend:enjincoin:20261231",
+  "kind": "trending",
+  "hint": "Enjin Coin (ENJ) trending #3 on CoinGecko, +36.7% 24h",
+  "source": "https://www.coingecko.com/en/coins/enjincoin",
+  "data": {
+   "ch24": 36.70214296013073
+  },
+  "found": "2026-12-31T00:10:06Z"
  }
 ]
