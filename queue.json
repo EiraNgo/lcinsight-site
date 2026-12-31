@@ -1,25 +1,5 @@
 [
  {
-  "id": "trend:home:20261228",
-  "kind": "trending",
-  "hint": "HOME (HOME) trending #2 on CoinGecko, +62.5% 24h",
-  "source": "https://www.coingecko.com/en/coins/home",
-  "data": {
-   "ch24": 62.45677985192444
-  },
-  "found": "2026-12-28T14:24:26Z"
- },
- {
-  "id": "reg:https://www.occ.gov/topics/charters-and-licensing/digital-assets-licensing-applications/index-digital-assets-licensing-applications.html",
-  "kind": "regulator",
-  "hint": "US OCC: Digital Assets Licensing Applications",
-  "source": "https://www.occ.gov/topics/charters-and-licensing/digital-assets-licensing-applications/index-digital-assets-licensing-applications.html",
-  "data": {
-   "source": "US OCC"
-  },
-  "found": "2026-12-28T15:20:12Z"
- },
- {
   "id": "trend:venice-token:20261229",
   "kind": "trending",
   "hint": "Venice Token (VVV) trending #1 on CoinGecko, +16.3% 24h",
@@ -808,5 +788,18 @@
    "source": "US Federal Register"
   },
   "found": "2026-12-31T13:02:34Z"
+ },
+ {
+  "id": "price:memecore:20261231:down",
+  "kind": "price",
+  "hint": "MemeCore (M) -4.0% in 1h, -28.6% in 24h, now $0.363939",
+  "source": "https://www.coingecko.com/en/coins/memecore",
+  "data": {
+   "h1": -3.996,
+   "h24": -28.62375,
+   "price": 0.363939,
+   "mcap_rank": 67
+  },
+  "found": "2026-12-31T16:14:18Z"
  }
 ]
