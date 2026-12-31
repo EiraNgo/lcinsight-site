@@ -1,15 +1,5 @@
 [
  {
-  "id": "trend:magma-finance:20261228",
-  "kind": "trending",
-  "hint": "Magma Finance (MAGMA) trending #1 on CoinGecko, +55.1% 24h",
-  "source": "https://www.coingecko.com/en/coins/magma-finance",
-  "data": {
-   "ch24": 55.090352279841156
-  },
-  "found": "2026-12-28T10:57:06Z"
- },
- {
   "id": "trend:home:20261228",
   "kind": "trending",
   "hint": "HOME (HOME) trending #2 on CoinGecko, +62.5% 24h",
@@ -782,5 +772,18 @@
    "txid": "78918fb00dc8df2089c2bb354d1376004d4512816351062f1f1ce2319aee7417"
   },
   "found": "2026-12-31T10:55:32Z"
+ },
+ {
+  "id": "price:magma-finance:20261231:down",
+  "kind": "price",
+  "hint": "Magma Finance (MAGMA) -20.0% in 1h, -7.8% in 24h, now $3.74",
+  "source": "https://www.coingecko.com/en/coins/magma-finance",
+  "data": {
+   "h1": -20.0485,
+   "h24": -7.76389,
+   "price": 3.74,
+   "mcap_rank": 75
+  },
+  "found": "2026-12-31T11:06:04Z"
  }
 ]
