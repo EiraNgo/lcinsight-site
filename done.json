@@ -530,5 +530,10 @@
  "trend:enjincoin:20261230",
  "onchain:eth:0x836bf04cc74fbb943376ec8bd361d342d92548c16d10f1257455503800c66e2c",
  "onchain:eth:0x654f1b851826221c34d1a22a863a331c3fae7cfe7c659b5adbccdb84bae81598",
- "onchain:btc:7c8ddd9e077ba976c1ae465cc2bfab7279d40d121474c79187742b97d8835724"
+ "onchain:btc:7c8ddd9e077ba976c1ae465cc2bfab7279d40d121474c79187742b97d8835724",
+ "price:magma-finance:20261231:up",
+ "trend:enjincoin:20261231",
+ "price:starknet:20261231:down",
+ "onchain:btc:9fb680af7fcdca85e1e4b011cc6c00333839d6319aa6e68543bff4f0b7f6c263",
+ "onchain:USDC:0xca516b6e79cd80cd05ba5a95fbae802a9ea4b59e9a417c4a59e5dfba3cfe71c3:0xd"
 ]
