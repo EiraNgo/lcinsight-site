@@ -666,5 +666,30 @@
    "ch24": 36.70214296013073
   },
   "found": "2026-12-31T00:10:06Z"
+ },
+ {
+  "id": "price:starknet:20261231:down",
+  "kind": "price",
+  "hint": "Starknet (STRK) -0.3% in 1h, +25.1% in 24h, now $0.07365",
+  "source": "https://www.coingecko.com/en/coins/starknet",
+  "data": {
+   "h1": -0.3131,
+   "h24": 25.09075,
+   "price": 0.07365,
+   "mcap_rank": 89
+  },
+  "found": "2026-12-31T00:21:50Z"
+ },
+ {
+  "id": "onchain:btc:9fb680af7fcdca85e1e4b011cc6c00333839d6319aa6e68543bff4f0b7f6c263",
+  "kind": "onchain",
+  "hint": "21,709.63 BTC moved in one transaction (block 982380); check Arkham labels: exchange reshuffle or news?",
+  "source": "https://mempool.space/tx/9fb680af7fcdca85e1e4b011cc6c00333839d6319aa6e68543bff4f0b7f6c263",
+  "data": {
+   "btc": 21709.629,
+   "block": 982380,
+   "txid": "9fb680af7fcdca85e1e4b011cc6c00333839d6319aa6e68543bff4f0b7f6c263"
+  },
+  "found": "2026-12-31T00:22:59Z"
  }
 ]
