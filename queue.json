@@ -826,5 +826,30 @@
    "txid": "0x00e494432c3b376301a5d9f9c814eaae4a33d39819c28d4c7e098d92f9637d3f"
   },
   "found": "2026-12-31T16:41:19Z"
+ },
+ {
+  "id": "onchain:btc:d65320a4896039ae7081c20472a7fd9ba5a7bce3faa0f92484367ede54110704",
+  "kind": "onchain",
+  "hint": "10,373.51 BTC moved in one transaction (block 982485); check Arkham labels: exchange reshuffle or news?",
+  "source": "https://mempool.space/tx/d65320a4896039ae7081c20472a7fd9ba5a7bce3faa0f92484367ede54110704",
+  "data": {
+   "btc": 10373.5106,
+   "block": 982485,
+   "txid": "d65320a4896039ae7081c20472a7fd9ba5a7bce3faa0f92484367ede54110704"
+  },
+  "found": "2026-12-31T16:52:57Z"
+ },
+ {
+  "id": "onchain:USDC:0x3fba1241b76d4dd214a02780eea2b80e98af817c6c033800f5fe77f6d5fe7899:0x132",
+  "kind": "onchain",
+  "hint": "179 million USDC burned on Ethereum (block 26751526)",
+  "source": "https://etherscan.io/tx/0x3fba1241b76d4dd214a02780eea2b80e98af817c6c033800f5fe77f6d5fe7899",
+  "data": {
+   "token": "USDC",
+   "usd": 179321868.83,
+   "action": "burned",
+   "txid": "0x3fba1241b76d4dd214a02780eea2b80e98af817c6c033800f5fe77f6d5fe7899"
+  },
+  "found": "2026-12-31T16:53:50Z"
  }
 ]
