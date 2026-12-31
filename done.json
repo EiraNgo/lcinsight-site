@@ -535,5 +535,7 @@
  "trend:enjincoin:20261231",
  "price:starknet:20261231:down",
  "onchain:btc:9fb680af7fcdca85e1e4b011cc6c00333839d6319aa6e68543bff4f0b7f6c263",
- "onchain:USDC:0xca516b6e79cd80cd05ba5a95fbae802a9ea4b59e9a417c4a59e5dfba3cfe71c3:0xd"
+ "onchain:USDC:0xca516b6e79cd80cd05ba5a95fbae802a9ea4b59e9a417c4a59e5dfba3cfe71c3:0xd",
+ "price:starknet:20261231:up",
+ "trend:starknet:20261231"
 ]
