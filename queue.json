@@ -691,5 +691,18 @@
    "txid": "9fb680af7fcdca85e1e4b011cc6c00333839d6319aa6e68543bff4f0b7f6c263"
   },
   "found": "2026-12-31T00:22:59Z"
+ },
+ {
+  "id": "onchain:USDC:0xca516b6e79cd80cd05ba5a95fbae802a9ea4b59e9a417c4a59e5dfba3cfe71c3:0xd",
+  "kind": "onchain",
+  "hint": "232 million USDC minted on Ethereum (block 26746805)",
+  "source": "https://etherscan.io/tx/0xca516b6e79cd80cd05ba5a95fbae802a9ea4b59e9a417c4a59e5dfba3cfe71c3",
+  "data": {
+   "token": "USDC",
+   "usd": 231626507.5,
+   "action": "minted",
+   "txid": "0xca516b6e79cd80cd05ba5a95fbae802a9ea4b59e9a417c4a59e5dfba3cfe71c3"
+  },
+  "found": "2026-12-31T00:59:31Z"
  }
 ]
