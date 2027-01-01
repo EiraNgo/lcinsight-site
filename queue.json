@@ -1,101 +1,5 @@
 [
  {
-  "id": "trend:impossible-cloud-network-token:20261229",
-  "kind": "trending",
-  "hint": "Impossible Cloud Network Token (ICNT) trending #3 on CoinGecko, +74.5% 24h",
-  "source": "https://www.coingecko.com/en/coins/impossible-cloud-network-token",
-  "data": {
-   "ch24": 74.49799463314001
-  },
-  "found": "2026-12-29T05:32:16Z"
- },
- {
-  "id": "owner:mtgox-34358-btc:20261229",
-  "kind": "owner",
-  "priority": 1,
-  "hint": "Mt. Gox wallets moved 34,358 BTC on Dec 28, 2026 (BTC, not ETH). Full verified brief: ASSIGNMENT, DECEMBER 29, 2026 in site NEWSROOM.md",
-  "source": "https://mempool.space/tx/17c5fdeca3b59fe578ba623ec808c9e231df11137475fe4a0b6fe2c26969e74c",
-  "found": "2026-12-29T05:40:45Z"
- },
- {
-  "id": "onchain:watch:01b1354042a76fa59d4c8a88fa349326f3b4acee949a847c96e4c3fde861d07a",
-  "kind": "onchain",
-  "hint": "Mt. Gox (Arkham label) moved 24,051.76 BTC (Dec 28 04:48 UTC) to 16uquPGH... 24,051.76 BTC, 1849uEVz... 0.00 BTC",
-  "source": "https://mempool.space/tx/01b1354042a76fa59d4c8a88fa349326f3b4acee949a847c96e4c3fde861d07a",
-  "data": {
-   "label": "Mt. Gox (Arkham label)",
-   "from": "1N7jWmv63mkMdsYzbNUVHbEYDQfcq1u8Yp",
-   "btc": 24051.7573,
-   "txid": "01b1354042a76fa59d4c8a88fa349326f3b4acee949a847c96e4c3fde861d07a"
-  },
-  "found": "2026-12-29T06:06:18Z"
- },
- {
-  "id": "onchain:watch:17c5fdeca3b59fe578ba623ec808c9e231df11137475fe4a0b6fe2c26969e74c",
-  "kind": "onchain",
-  "hint": "Mt. Gox (Arkham label) moved 24,051.76 BTC (Dec 28 04:27 UTC) to 16X587GL... 24,051.76 BTC, 1HwGkX9j... 0.00 BTC",
-  "source": "https://mempool.space/tx/17c5fdeca3b59fe578ba623ec808c9e231df11137475fe4a0b6fe2c26969e74c",
-  "data": {
-   "label": "Mt. Gox (Arkham label)",
-   "from": "1N7jWmv63mkMdsYzbNUVHbEYDQfcq1u8Yp",
-   "btc": 24051.7583,
-   "txid": "17c5fdeca3b59fe578ba623ec808c9e231df11137475fe4a0b6fe2c26969e74c"
-  },
-  "found": "2026-12-29T06:06:18Z"
- },
- {
-  "id": "onchain:watch:9c06b49ec3a8d69abe4c45f886c6e718ed10e7526988c14af6790e80213cbe1a",
-  "kind": "onchain",
-  "hint": "Mt. Gox (Arkham label) moved 10,306.35 BTC (Dec 28 04:53 UTC) to 145FTBWi... 10,306.35 BTC, 1Ss4GzKN... 0.00 BTC",
-  "source": "https://mempool.space/tx/9c06b49ec3a8d69abe4c45f886c6e718ed10e7526988c14af6790e80213cbe1a",
-  "data": {
-   "label": "Mt. Gox (Arkham label)",
-   "from": "14FEEMRhaUwMbhf2rA1cFXmS1Zuk9nc9eq",
-   "btc": 10306.3462,
-   "txid": "9c06b49ec3a8d69abe4c45f886c6e718ed10e7526988c14af6790e80213cbe1a"
-  },
-  "found": "2026-12-29T06:06:19Z"
- },
- {
-  "id": "onchain:watch:b4d41714ae5dfb2b05f226f7f6bec1f36ed7d1609e0d0120cb1b832d69e5b654",
-  "kind": "onchain",
-  "hint": "Mt. Gox (Arkham label) moved 10,306.35 BTC (Dec 28 04:36 UTC) to 1CXk18bD... 10,306.35 BTC, 1P57vMf7... 0.00 BTC",
-  "source": "https://mempool.space/tx/b4d41714ae5dfb2b05f226f7f6bec1f36ed7d1609e0d0120cb1b832d69e5b654",
-  "data": {
-   "label": "Mt. Gox (Arkham label)",
-   "from": "14FEEMRhaUwMbhf2rA1cFXmS1Zuk9nc9eq",
-   "btc": 10306.3472,
-   "txid": "b4d41714ae5dfb2b05f226f7f6bec1f36ed7d1609e0d0120cb1b832d69e5b654"
-  },
-  "found": "2026-12-29T06:06:19Z"
- },
- {
-  "id": "onchain:watch:c8eb50ee575da4790846a59a44206476c167ddf0e3beaf01dea2cd0fd694cfc2",
-  "kind": "onchain",
-  "hint": "Mt. Gox hop (received 24,051.76 BTC on Dec 28, 2026) moved 24,051.76 BTC (Dec 28 04:48 UTC) to 19UJKnoY... 18,051.66 BTC, 1HwGkX9j... 6,000.10 BTC",
-  "source": "https://mempool.space/tx/c8eb50ee575da4790846a59a44206476c167ddf0e3beaf01dea2cd0fd694cfc2",
-  "data": {
-   "label": "Mt. Gox hop (received 24,051.76 BTC on Dec 28, 2026)",
-   "from": "16uquPGH4MiMrDYRQVY4d29pyDjbRwHu6J",
-   "btc": 24051.7563,
-   "txid": "c8eb50ee575da4790846a59a44206476c167ddf0e3beaf01dea2cd0fd694cfc2"
-  },
-  "found": "2026-12-29T06:06:20Z"
- },
- {
-  "id": "onchain:watch:8121f19b64e92a075e50dd78289e2882203515a3f2e0b10fdbfa39b48eb9aec7",
-  "kind": "onchain",
-  "hint": "Mt. Gox hop (received 10,306.35 BTC on Dec 28, 2026) moved 10,306.35 BTC (Dec 28 05:02 UTC) to 1P57vMf7... 6,000.10 BTC, 1221cwxo... 4,306.25 BTC",
-  "source": "https://mempool.space/tx/8121f19b64e92a075e50dd78289e2882203515a3f2e0b10fdbfa39b48eb9aec7",
-  "data": {
-   "label": "Mt. Gox hop (received 10,306.35 BTC on Dec 28, 2026)",
-   "from": "145FTBWimHRGuKngaAnv9t5YtFRd3d3uQi",
-   "btc": 10306.3452,
-   "txid": "8121f19b64e92a075e50dd78289e2882203515a3f2e0b10fdbfa39b48eb9aec7"
-  },
-  "found": "2026-12-29T06:06:21Z"
- },
- {
   "id": "price:magma-finance:20261229:up",
   "kind": "price",
   "hint": "Magma Finance (MAGMA) +11.3% in 1h, +383.3% in 24h, now $3.47",
@@ -890,5 +794,15 @@
    "mcap_rank": 75
   },
   "found": "2027-01-01T05:08:42Z"
+ },
+ {
+  "id": "trend:bitway:20270101",
+  "kind": "trending",
+  "hint": "Bitway (BTW) trending #3 on CoinGecko, -15.5% 24h",
+  "source": "https://www.coingecko.com/en/coins/bitway",
+  "data": {
+   "ch24": -15.521663983474735
+  },
+  "found": "2027-01-01T06:48:22Z"
  }
 ]
