@@ -34,9 +34,6 @@
 "_warm:US SEC EDGAR 19b-4": "2026-11-07T03:34:50Z",
 "_warm:US SEC EDGAR 424B": "2026-11-07T03:34:50Z",
 "_warm:US OCC": "2026-11-13T00:51:14Z",
-"trend:antseed:20261218": "2026-12-18T15:31:21Z",
-"reg:https://www.sec.gov/Archives/edgar/data/2103976/000110465926139076/0001104659-26-139076-index.htm": "2026-12-18T20:01:02Z",
-"reg:https://www.sec.gov/Archives/edgar/data/2103547/000110465926139074/0001104659-26-139074-index.htm": "2026-12-18T20:01:02Z",
 "trend:extended-2:20261218": "2026-12-18T23:43:17Z",
 "trend:extended-2:20261219": "2026-12-19T00:05:33Z",
 "trend:gala:20261219": "2026-12-19T00:38:54Z",
@@ -136,7 +133,7 @@
 "trend:magma-finance:20261229": "2026-12-29T01:52:15Z",
 "price:bitway:20261229:up": "2026-12-29T02:03:19Z",
 "trend:impossible-cloud-network-token:20261229": "2026-12-29T05:32:16Z",
-"_btc_h": 982674,
+"_btc_h": 982675,
 "onchain:watch:01b1354042a76fa59d4c8a88fa349326f3b4acee949a847c96e4c3fde861d07a": "2026-12-29T06:06:18Z",
 "onchain:watch:17c5fdeca3b59fe578ba623ec808c9e231df11137475fe4a0b6fe2c26969e74c": "2026-12-29T06:06:18Z",
 "_wat:16X587GLExTNijP1nyE8xGZFvuyg6NX1yR": "Mt. Gox hop|2026-12-29T06:06:18Z",
@@ -149,7 +146,7 @@
 "onchain:watch:8121f19b64e92a075e50dd78289e2882203515a3f2e0b10fdbfa39b48eb9aec7": "2026-12-29T06:06:21Z",
 "_wat:1P57vMf7jXLQQwrN2EXhX2fTap3ciDX5jW": "Mt. Gox hop|2026-12-29T06:06:21Z",
 "_wat:1221cwxoQ7oktzL2VRCKUfFdJXXzn1GkMf": "Mt. Gox hop|2026-12-29T06:06:21Z",
-"_eth_h": 26760301,
+"_eth_h": 26760359,
 "price:magma-finance:20261229:up": "2026-12-29T15:42:52Z",
 "reg:https://www.sec.gov/Archives/edgar/data/2061626/000121390026133267/0001213900-26-133267-index.htm": "2026-12-29T15:43:49Z",
 "onchain:watch:6de52cccff5bbdfdbaf3a6bc4a9c04c007242bb6146922c9a62eb7276eb3a0b0": "2026-12-29T15:44:13Z",
@@ -229,5 +226,6 @@
 "price:memecore:20270101:down": "2027-01-01T05:08:42Z",
 "trend:bitway:20270101": "2027-01-01T06:48:22Z",
 "price:magma-finance:20270101:down": "2027-01-01T07:12:51Z",
-"onchain:btc:88eef4587c17ce31c4eb26bdae44f2bfaee5db6479be35b86f024a4a26e4c570": "2027-01-01T12:42:06Z"
+"onchain:btc:88eef4587c17ce31c4eb26bdae44f2bfaee5db6479be35b86f024a4a26e4c570": "2027-01-01T12:42:06Z",
+"onchain:btc:c0dd7fe24b381e2ac39572d8a1de7caa0bcb32d509bca0f66944305bee63c594": "2027-01-01T22:23:20Z"
 }
