@@ -1,5 +1,72 @@
 [
 {
+"slug": "bither-bitcoin-wallet-ends-security-maintenance-what-to-do",
+"url": "https://lcinsight.net/news/bitcoin-wallet-bither-ends-security-updates-on-january-1-and-pulls-its.html",
+"title": "Bitcoin wallet Bither ends security updates on January 1 and pulls its downloads. 5 steps for users",
+"dek": "Bither, a mobile Bitcoin wallet, ceased operations and security maintenance on January 1, 2027. Installed apps still work, but no bugs will be fixed, no new versions will ship and old ones are leaving official download channels.",
+"category": "Security",
+"guide": false,
+"hot": false,
+"published": "2027-01-01T01:05:00-05:00",
+"image": "https://lcinsight.net/og/bither-bitcoin-wallet-ends-security-maintenance-what-to-do.jpg",
+"hashtags": [
+"#Bitcoin",
+"#Wallets",
+"#Security",
+"#BitcoinCore"
+]
+},
+{
+"slug": "bitcoin-falls-4-percent-to-49100-on-new-years-day-fear-index-19",
+"url": "https://lcinsight.net/news/bitcoin-starts-2027-down-4-percent-at-49-100-as-big-hyperliquid.html",
+"title": "Bitcoin starts 2027 down 4% at $49,100 as big Hyperliquid traders bet 3 to 1 on more losses",
+"dek": "Bitcoin slipped to about $49,100 in the first hour of 2027, a day after it climbed back above $51,000. The fear index held at 19, and DeepSea's tracked Hyperliquid traders hold 75% of their bitcoin bets short.",
+"category": "Markets",
+"guide": false,
+"hot": true,
+"published": "2027-01-01T01:00:00-05:00",
+"image": "https://lcinsight.net/og/bitcoin-falls-4-percent-to-49100-on-new-years-day-fear-index-19.jpg",
+"hashtags": [
+"#DeepSea",
+"#Desea",
+"#Bitcoin",
+"#BitcoinPrice",
+"#Derivatives"
+],
+"x_thread": [
+"⚡ Bitcoin starts 2027 down 4% at $49,100 as big Hyperliquid traders bet 3 to 1 on more losses\n\nBitcoin slipped to about $49,100 in the first hour of 2027, a day after it climbed back above $51,000.",
+"Bitcoin traded at $49,117 at 12:41 a.m. ET on January 1, down 4.1% in 24 hours, CoinGecko shows.",
+"The Crypto Fear and Greed Index read 19, Extreme Fear, the same as a day earlier.",
+"DeepSea counts 75% of the money in its 108 tracked Hyperliquid bitcoin wallets on the short side.",
+"Full story, with every source 👇\nhttps://lcinsight.net/news/bitcoin-starts-2027-down-4-percent-at-49-100-as-big-hyperliquid.html\n#DeepSea #Desea"
+]
+},
+{
+"slug": "stablecoins-shrank-22-6-billion-in-2026-defillama",
+"url": "https://lcinsight.net/news/stablecoins-shrank-22-6-billion-in-2026-as-usdt-and-usdc-lost-almost.html",
+"title": "Stablecoins shrank $22.6 billion in 2026 as USDT and USDC lost almost $25 billion",
+"dek": "Total stablecoin supply fell 7.5% in 2026, from $303.7 billion to $281.0 billion on DefiLlama, the first yearly drop since 2023. USDT and USDC shed almost $25 billion between them, while RLUSD and USDG more than doubled.",
+"category": "Markets",
+"guide": false,
+"hot": true,
+"published": "2027-01-01T00:55:00-05:00",
+"image": "https://lcinsight.net/og/stablecoins-shrank-22-6-billion-in-2026-defillama.jpg",
+"hashtags": [
+"#Stablecoins",
+"#DefiLlama",
+"#USDT",
+"#USDC",
+"#Tron"
+],
+"x_thread": [
+"📉 Stablecoins shrank $22.6 billion in 2026 as USDT and USDC lost almost $25 billion\n\nTotal stablecoin supply fell 7.5% in 2026, from $303.7 billion to $281.0 billion on DefiLlama, the first yearly drop since 2023.",
+"DefiLlama's stablecoin total fell from $303.67 billion on December 31, 2025, to $281.03 billion on December 31, 2026, a drop of $22.65 billion or 7.5%.",
+"USDT lost $17.8 billion (down 9.5%) and USDC lost $7.0 billion (down 9.2%), more than the whole market's decline.",
+"Stablecoins on Ethereum fell $27.0 billion, while Tron gained $8.1 billion.",
+"Full story, with every source 👇\nhttps://lcinsight.net/news/stablecoins-shrank-22-6-billion-in-2026-as-usdt-and-usdc-lost-almost.html\n#Stablecoins #DefiLlama"
+]
+},
+{
 "slug": "bitcoin-first-back-to-back-losing-years-2026",
 "url": "https://lcinsight.net/news/bitcoin-is-hours-from-its-first-back-to-back-losing-years-down-42.html",
 "title": "Bitcoin is hours from its first back-to-back losing years, down 42% in 2026",
@@ -4603,80 +4670,6 @@
 "CoinGecko's hourly prices put it near $3.67 at 4 a.m. ET and $4.62 at 7:03 a.m., a rise of about 26% in three hours. It is about 13% below its $5.33 record of November 22.",
 "CoinGecko's ticker list sums to about $91.1 million of trading in 24 hours. A PancakeSwap pool on BNB Chain carried about 33%, Upbit's won market about 29%.",
 "Full story, with every source 👇\nhttps://lcinsight.net/news/pieverse-jumps-48-percent-in-a-day-to-4-65-about-13-percent-short-of.html\n#Pieverse #PIEVERSE"
-]
-},
-{
-"slug": "uk-fca-bank-of-england-18-step-tokenization-roadmap-2028",
-"url": "https://lcinsight.net/news/uk-sets-18-step-plan-to-put-securities-on-blockchains-permanent-rules.html",
-"title": "UK sets 18-step plan to put securities on blockchains, permanent rules due by mid-2028",
-"dek": "The Financial Conduct Authority and the Bank of England published a joint roadmap for tokenized wholesale markets on December 7, 2026. It sets a permanent regime for issuing and settling tokenized securities by mid-2028 and full links to central bank money in 2028.",
-"category": "Policy",
-"guide": false,
-"hot": true,
-"published": "2026-12-07T07:15:00-05:00",
-"image": "https://lcinsight.net/og/uk-fca-bank-of-england-18-step-tokenization-roadmap-2028.jpg",
-"hashtags": [
-"#UK",
-"#Tokenization",
-"#Regulation",
-"#RWA"
-],
-"x_thread": [
-"⚡ UK sets 18-step plan to put securities on blockchains, permanent rules due by mid-2028\n\nThe Financial Conduct Authority and the Bank of England published a joint roadmap for tokenized wholesale markets on December 7, 2026.",
-"A permanent regime for issuing and settling tokenized securities is due by mid-2028.",
-"Tokenized activity is to be fully linked with central bank money in 2028, through the Bank's Synchronisation Service.",
-"The regulators cite an estimate of up to £33 billion a year added to UK GDP by 2035.",
-"Full story, with every source 👇\nhttps://lcinsight.net/news/uk-sets-18-step-plan-to-put-securities-on-blockchains-permanent-rules.html\n#UK #Tokenization"
-]
-},
-{
-"slug": "uni-sharks-flip-sold-4-58m-two-days-after-net-buying",
-"url": "https://lcinsight.net/news/uni-sharks-sold-4-58-million-in-a-day-two-days-after-they-were-its-top.html",
-"title": "UNI sharks sold $4.58 million in a day, two days after they were its top net buyers",
-"dek": "DeepSea, Etherscan and CoinGecko data shows five shark wallets were net sellers of Uniswap's UNI on Ethereum, a reversal from DeepSea's December 5 table, where sharks were UNI's top net buyers.",
-"category": "Markets",
-"guide": false,
-"hot": true,
-"published": "2026-12-07T07:00:00-05:00",
-"image": "https://lcinsight.net/og/uni-sharks-flip-sold-4-58m-two-days-after-net-buying.jpg",
-"hashtags": [
-"#DeepSea",
-"#Desea",
-"#Uniswap",
-"#UNI",
-"#Sharks"
-],
-"x_thread": [
-"🐋 UNI sharks sold $4.58 million in a day, two days after they were its top net buyers\n\nDeepSea, Etherscan and CoinGecko data shows five shark wallets were net sellers of Uniswap's UNI on Ethereum, a reversal from DeepSea's December 5 table, where sharks were UNI's top…",
-"DeepSea's 24-hour table, built at 6:34 a.m. ET on December 7, shows 5 shark wallets sold $4,582,978 of UNI on Ethereum and bought $445,033, in 69 trades.",
-"That net $4.14 million of selling ranked UNI third of 40 tokens on the table's selling list.",
-"On December 5, the same table had 5 shark wallets as net UNI buyers of $2.45 million, the most of any token.",
-"Full story, with every source 👇\nhttps://lcinsight.net/news/uni-sharks-sold-4-58-million-in-a-day-two-days-after-they-were-its-top.html\n#DeepSea #Desea"
-]
-},
-{
-"slug": "top-stablecoins-shrank-9-3-billion-in-a-month-usdt-down-4-3b",
-"url": "https://lcinsight.net/news/top-stablecoins-shrank-9-3-billion-in-a-month-as-usdt-lost-4-3-billion.html",
-"title": "Top stablecoins shrank $9.3 billion in a month as USDT lost $4.3 billion",
-"dek": "Through bitcoin's slide to the low $40,000s, the dollar coins that fund crypto trading shrank. Tether's USDT, Circle's USDC, USDS and USD1 led the drop, while Ripple's RLUSD and Ethena's USDe grew.",
-"category": "Markets",
-"guide": false,
-"hot": true,
-"published": "2026-12-07T06:50:00-05:00",
-"image": "https://lcinsight.net/og/top-stablecoins-shrank-9-3-billion-in-a-month-usdt-down-4-3b.jpg",
-"hashtags": [
-"#Stablecoins",
-"#OnChainData",
-"#USDT",
-"#USDC",
-"#USD1"
-],
-"x_thread": [
-"📉 Top stablecoins shrank $9.3 billion in a month as USDT lost $4.3 billion\n\nThrough bitcoin's slide to the low $40,000s, the dollar coins that fund crypto trading shrank. Tether's USDT, Circle's USDC, USDS and USD1 led the drop, while Ripple's RLUSD and Ethena's USDe…",
-"Eight of the ten largest stablecoins had a combined supply $9.33 billion lower at 6:40 a.m. ET on December 7 than at 7 p.m. ET on November 7, CoinGecko's daily data shows.",
-"USDT fell $4.35 billion to 172.68 billion tokens, USDS fell $1.74 billion, USDC $1.53 billion and USD1 $1.32 billion.",
-"Since November 30, the same eight coins are down only $817 million, because USDS added $835 million. Bitcoin traded at $47,750 at 6:40 a.m. ET.",
-"Full story, with every source 👇\nhttps://lcinsight.net/news/top-stablecoins-shrank-9-3-billion-in-a-month-as-usdt-lost-4-3-billion.html\n#Stablecoins #OnChainData"
 ]
 }
 ]
