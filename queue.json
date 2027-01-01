@@ -877,5 +877,18 @@
    "source": "US SEC"
   },
   "found": "2027-01-01T04:20:14Z"
+ },
+ {
+  "id": "price:memecore:20270101:down",
+  "kind": "price",
+  "hint": "MemeCore (M) -12.2% in 1h, -38.0% in 24h, now $0.295993",
+  "source": "https://www.coingecko.com/en/coins/memecore",
+  "data": {
+   "h1": -12.2125,
+   "h24": -38.0465,
+   "price": 0.295993,
+   "mcap_rank": 75
+  },
+  "found": "2027-01-01T05:08:42Z"
  }
 ]
