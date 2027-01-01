@@ -152,7 +152,7 @@
 "onchain:watch:8121f19b64e92a075e50dd78289e2882203515a3f2e0b10fdbfa39b48eb9aec7": "2026-12-29T06:06:21Z",
 "_wat:1P57vMf7jXLQQwrN2EXhX2fTap3ciDX5jW": "Mt. Gox hop|2026-12-29T06:06:21Z",
 "_wat:1221cwxoQ7oktzL2VRCKUfFdJXXzn1GkMf": "Mt. Gox hop|2026-12-29T06:06:21Z",
-"_eth_h": 26755792,
+"_eth_h": 26755851,
 "price:magma-finance:20261229:up": "2026-12-29T15:42:52Z",
 "reg:https://www.sec.gov/Archives/edgar/data/2061626/000121390026133267/0001213900-26-133267-index.htm": "2026-12-29T15:43:49Z",
 "onchain:watch:6de52cccff5bbdfdbaf3a6bc4a9c04c007242bb6146922c9a62eb7276eb3a0b0": "2026-12-29T15:44:13Z",
@@ -230,5 +230,6 @@
 "trend:magma-finance:20270101": "2027-01-01T04:07:25Z",
 "reg:https://www.sec.gov/newsroom/press-releases/2026-115-sec-eight-entities-used-fake-crypto-asset-trading-platforms-steal-more-37-million-us-investors": "2027-01-01T04:20:14Z",
 "price:memecore:20270101:down": "2027-01-01T05:08:42Z",
-"trend:bitway:20270101": "2027-01-01T06:48:22Z"
+"trend:bitway:20270101": "2027-01-01T06:48:22Z",
+"price:magma-finance:20270101:down": "2027-01-01T07:12:51Z"
 }

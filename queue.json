@@ -804,5 +804,18 @@
    "ch24": -15.521663983474735
   },
   "found": "2027-01-01T06:48:22Z"
+ },
+ {
+  "id": "price:magma-finance:20270101:down",
+  "kind": "price",
+  "hint": "Magma Finance (MAGMA) -12.6% in 1h, -43.2% in 24h, now $2.8",
+  "source": "https://www.coingecko.com/en/coins/magma-finance",
+  "data": {
+   "h1": -12.6286,
+   "h24": -43.1749,
+   "price": 2.8,
+   "mcap_rank": 91
+  },
+  "found": "2027-01-01T07:12:51Z"
  }
 ]
