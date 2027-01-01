@@ -556,5 +556,6 @@
  "price:magma-finance:20270101:up",
  "trend:magma-finance:20270101",
  "price:memecore:20270101:down",
- "trend:bitway:20270101"
+ "trend:bitway:20270101",
+ "price:magma-finance:20270101:down"
 ]
