@@ -1,38 +1,5 @@
 [
  {
-  "id": "trend:venice-token:20261229",
-  "kind": "trending",
-  "hint": "Venice Token (VVV) trending #1 on CoinGecko, +16.3% 24h",
-  "source": "https://www.coingecko.com/en/coins/venice-token",
-  "data": {
-   "ch24": 16.30431518733713
-  },
-  "found": "2026-12-29T00:35:27Z"
- },
- {
-  "id": "trend:magma-finance:20261229",
-  "kind": "trending",
-  "hint": "Magma Finance (MAGMA) trending #2 on CoinGecko, +135.4% 24h",
-  "source": "https://www.coingecko.com/en/coins/magma-finance",
-  "data": {
-   "ch24": 135.43489269760786
-  },
-  "found": "2026-12-29T01:52:15Z"
- },
- {
-  "id": "price:bitway:20261229:up",
-  "kind": "price",
-  "hint": "Bitway (BTW) +14.2% in 1h, +10.7% in 24h, now $0.634824",
-  "source": "https://www.coingecko.com/en/coins/bitway",
-  "data": {
-   "h1": 14.2425,
-   "h24": 10.71564,
-   "price": 0.634824,
-   "mcap_rank": 99
-  },
-  "found": "2026-12-29T02:03:19Z"
- },
- {
   "id": "trend:impossible-cloud-network-token:20261229",
   "kind": "trending",
   "hint": "Impossible Cloud Network Token (ICNT) trending #3 on CoinGecko, +74.5% 24h",
@@ -864,5 +831,41 @@
    "mcap_rank": 68
   },
   "found": "2026-12-31T22:35:25Z"
+ },
+ {
+  "id": "price:memecore:20270101:up",
+  "kind": "price",
+  "hint": "MemeCore (M) +22.1% in 1h, -23.4% in 24h, now $0.372638",
+  "source": "https://www.coingecko.com/en/coins/memecore",
+  "data": {
+   "h1": 22.0935,
+   "h24": -23.38287,
+   "price": 0.372638,
+   "mcap_rank": 67
+  },
+  "found": "2027-01-01T04:07:25Z"
+ },
+ {
+  "id": "price:magma-finance:20270101:up",
+  "kind": "price",
+  "hint": "Magma Finance (MAGMA) +5.5% in 1h, -42.3% in 24h, now $2.57",
+  "source": "https://www.coingecko.com/en/coins/magma-finance",
+  "data": {
+   "h1": 5.4671,
+   "h24": -42.28592,
+   "price": 2.57,
+   "mcap_rank": 98
+  },
+  "found": "2027-01-01T04:07:25Z"
+ },
+ {
+  "id": "trend:magma-finance:20270101",
+  "kind": "trending",
+  "hint": "Magma Finance (MAGMA) trending #1 on CoinGecko, -42.1% 24h",
+  "source": "https://www.coingecko.com/en/coins/magma-finance",
+  "data": {
+   "ch24": -42.07379019391518
+  },
+  "found": "2027-01-01T04:07:25Z"
  }
 ]
