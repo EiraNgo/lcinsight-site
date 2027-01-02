@@ -1,15 +1,5 @@
 [
  {
-  "id": "trend:redstone-oracles:20261230",
-  "kind": "trending",
-  "hint": "RedStone (RED) trending #3 on CoinGecko, +109.5% 24h",
-  "source": "https://www.coingecko.com/en/coins/redstone-oracles",
-  "data": {
-   "ch24": 109.51693127611264
-  },
-  "found": "2026-12-30T11:42:56Z"
- },
- {
   "id": "reg:https://www.sec.gov/Archives/edgar/data/2039461/000199937126028859/0001999371-26-028859-index.htm",
   "kind": "regulator",
   "hint": "US SEC EDGAR 424B: 424B3 - Canary Litecoin ETF (0002039461) (Filer)",
@@ -649,5 +639,17 @@
    "ch24": 45.99157001562717
   },
   "found": "2027-01-02T09:22:37Z"
+ },
+ {
+  "id": "onchain:btc:82ef87d53ef9c0cf1586b25d5da0b71eb7a9ffff68f866bc989128798e586a96",
+  "kind": "onchain",
+  "hint": "21,746.51 BTC moved in one transaction (block 982761); check Arkham labels: exchange reshuffle or news?",
+  "source": "https://mempool.space/tx/82ef87d53ef9c0cf1586b25d5da0b71eb7a9ffff68f866bc989128798e586a96",
+  "data": {
+   "btc": 21746.5077,
+   "block": 982761,
+   "txid": "82ef87d53ef9c0cf1586b25d5da0b71eb7a9ffff68f866bc989128798e586a96"
+  },
+  "found": "2027-01-02T12:17:11Z"
  }
 ]
