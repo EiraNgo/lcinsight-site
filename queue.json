@@ -1,18 +1,5 @@
 [
  {
-  "id": "price:magma-finance:20261230:down",
-  "kind": "price",
-  "hint": "Magma Finance (MAGMA) -13.5% in 1h, +301.9% in 24h, now $3.79",
-  "source": "https://www.coingecko.com/en/coins/magma-finance",
-  "data": {
-   "h1": -13.5357,
-   "h24": 301.85542,
-   "price": 3.79,
-   "mcap_rank": 72
-  },
-  "found": "2026-12-30T05:08:30Z"
- },
- {
   "id": "onchain:eth:0x70d805fcf169e222250d4775b026d5332d8c48df19040f3ee94649476ed02728",
   "kind": "onchain",
   "hint": "26,283 ETH moved in one transfer 0x690c3eeb... -> 0x5a52e96b... (block 26741552); check Arkham labels",
@@ -628,5 +615,15 @@
    "ch24": 19.095170257199108
   },
   "found": "2027-01-02T04:18:30Z"
+ },
+ {
+  "id": "trend:avantis:20270102",
+  "kind": "trending",
+  "hint": "Veranta (AVNT) trending #3 on CoinGecko, +16.4% 24h",
+  "source": "https://www.coingecko.com/en/coins/avantis",
+  "data": {
+   "ch24": 16.418948334631025
+  },
+  "found": "2027-01-02T05:17:48Z"
  }
 ]
