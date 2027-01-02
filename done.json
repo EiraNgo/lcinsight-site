@@ -569,5 +569,6 @@
  "trend:avantis:20270102",
  "price:magma-finance:20270102:up",
  "onchain:btc:5f9835bf73f4593246dc1b7ef6c2b3ea0a0f997b60f3d1edc7141b90c1235cba",
- "onchain:btc:153ef47eaf1d529ba0571028be031827531f161e0679d68692b8846b37fbea47"
+ "onchain:btc:153ef47eaf1d529ba0571028be031827531f161e0679d68692b8846b37fbea47",
+ "price:memecore:20270102:down"
 ]
