@@ -639,5 +639,15 @@
    "mcap_rank": 61
   },
   "found": "2027-01-02T08:58:05Z"
+ },
+ {
+  "id": "trend:comedian:20270102",
+  "kind": "trending",
+  "hint": "Comedian (BAN) trending #3 on CoinGecko, +46.0% 24h",
+  "source": "https://www.coingecko.com/en/coins/comedian",
+  "data": {
+   "ch24": 45.99157001562717
+  },
+  "found": "2027-01-02T09:22:37Z"
  }
 ]
