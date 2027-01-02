@@ -563,5 +563,6 @@
  "onchain:eth:0x7f5c2d0a22e3c763efcb58423019ecd612c7d3d75efa37f9e73ad5e8d88c9900",
  "price:memecore:20270102:up",
  "price:magma-finance:20270102:down",
- "trend:magma-finance:20270102"
+ "trend:magma-finance:20270102",
+ "hack:Relay:1798761600"
 ]
