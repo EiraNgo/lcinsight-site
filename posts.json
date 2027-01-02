@@ -1,5 +1,80 @@
 [
 {
+"slug": "bitfinex-sent-40-million-usdt-to-one-okx-deposit-address",
+"url": "https://lcinsight.net/news/bitfinex-sent-40-million-in-usdt-to-a-single-okx-deposit-address-in-18.html",
+"title": "Bitfinex sent $40 million in USDT to a single OKX deposit address in 18 hours",
+"dek": "As bitcoin slid on New Year's Day, DeepSea flagged a steady stream of Tether leaving Bitfinex. Etherscan shows all 11 transfers went to one address tagged as an OKX deposit address.",
+"category": "Exchanges",
+"guide": false,
+"hot": true,
+"published": "2027-01-02T01:00:00-05:00",
+"image": "https://lcinsight.net/og/bitfinex-sent-40-million-usdt-to-one-okx-deposit-address.jpg",
+"hashtags": [
+"#DeepSea",
+"#Desea",
+"#ExchangeFlows",
+"#USDT",
+"#OKX"
+],
+"x_thread": [
+"⚡ Bitfinex sent $40 million in USDT to a single OKX deposit address in 18 hours\n\nAs bitcoin slid on New Year's Day, DeepSea flagged a steady stream of Tether leaving Bitfinex. Etherscan shows all 11 transfers went to one address tagged as an OKX deposit address.",
+"DeepSea's list of Bitfinex's largest on-chain transfers shows 11 USDT payments from the exchange's hot wallet to one address, worth $40.31 million, between 5:47 a.m. ET on January 1 and 12:09 a.m. ET on January 2.",
+"Etherscan tags the receiving address as an OKX deposit address, so the money moved from one exchange to an account at another. Who owns that account is not public.",
+"In the same window, one Bitfinex deposit address sent $32.44 million in USDT into the exchange in 11 transfers.",
+"Full story, with every source 👇\nhttps://lcinsight.net/news/bitfinex-sent-40-million-in-usdt-to-a-single-okx-deposit-address-in-18.html\n#DeepSea #Desea"
+]
+},
+{
+"slug": "bitcoin-slides-to-46800-as-fear-index-drops-to-12",
+"url": "https://lcinsight.net/news/bitcoin-slides-to-46-800-as-fear-index-hits-12-and-futures-funding.html",
+"title": "Bitcoin slides to $46,800 as fear index hits 12 and futures funding turns negative",
+"dek": "Bitcoin fell another 4.7% in 24 hours, back to late December levels. Ether lost 4.3%, the market mood gauge sank to 12, and short sellers on Hyperliquid and OKX are now paying to hold their bets.",
+"category": "Markets",
+"guide": false,
+"hot": true,
+"published": "2027-01-02T00:50:00-05:00",
+"image": "https://lcinsight.net/og/bitcoin-slides-to-46800-as-fear-index-drops-to-12.jpg",
+"hashtags": [
+"#Bitcoin",
+"#Ether",
+"#PriceMoves",
+"#Derivatives",
+"#Hyperliquid"
+],
+"x_thread": [
+"📉 Bitcoin slides to $46,800 as fear index hits 12 and futures funding turns negative\n\nBitcoin fell another 4.7% in 24 hours, back to late December levels. Ether lost 4.3%, the market mood gauge sank to 12, and short sellers on Hyperliquid and OKX are now paying to hold…",
+"Bitcoin traded at $46,790 at 12:37 a.m. ET on January 2, down 4.7% in 24 hours, CoinGecko shows.",
+"The Crypto Fear and Greed Index fell to 12, Extreme Fear, from 19 a day earlier.",
+"Bitcoin funding turned slightly negative on Hyperliquid and OKX, so shorts now pay longs.",
+"Full story, with every source 👇\nhttps://lcinsight.net/news/bitcoin-slides-to-46-800-as-fear-index-hits-12-and-futures-funding.html\n#Bitcoin #Ether"
+]
+},
+{
+"slug": "relay-bridge-exploit-10-9-million-fake-eth-deposits",
+"url": "https://lcinsight.net/news/relay-bridge-lost-about-10-9-million-after-208-fake-eth-deposits.html",
+"title": "Relay bridge lost about $10.9 million after 208 fake ETH deposits, DefiLlama says",
+"dek": "An attacker got Relay's Ethereum deposit contract to count its own ETH as about 6,200 ETH of new deposits, then collected real funds on other chains, DefiLlama's hack log shows. Relay paused every chain for hours on New Year's Day.",
+"category": "Security",
+"guide": false,
+"hot": true,
+"published": "2027-01-02T00:50:00-05:00",
+"image": "https://lcinsight.net/og/relay-bridge-exploit-10-9-million-fake-eth-deposits.jpg",
+"hashtags": [
+"#Hacks",
+"#Bridges",
+"#Ethereum",
+"#DefiLlama",
+"#Security"
+],
+"x_thread": [
+"🚨 Relay bridge lost about $10.9 million after 208 fake ETH deposits, DefiLlama says\n\nAn attacker got Relay's Ethereum deposit contract to count its own ETH as about 6,200 ETH of new deposits, then collected real funds on other chains, DefiLlama's hack log shows.",
+"DefiLlama logs a loss of about $10.9 million at the Relay cross-chain bridge on January 1, 2027, across 11 chains.",
+"Relay paused swaps and bridges on all supported chains at 2:57 a.m. ET and began restoring service in stages about 10:26 a.m. ET.",
+"Relay's status page says no user funds are at risk. It has not published a loss figure or named the attacker.",
+"Full story, with every source 👇\nhttps://lcinsight.net/news/relay-bridge-lost-about-10-9-million-after-208-fake-eth-deposits.html\n#Hacks #Bridges"
+]
+},
+{
 "slug": "four-exchanges-ended-2026-with-156600-more-bitcoin-defillama",
 "url": "https://lcinsight.net/news/four-big-exchanges-ended-2026-with-156-600-more-bitcoin-up-17-percent.html",
 "title": "Four big exchanges ended 2026 with 156,600 more bitcoin, up 17%. OKX grew by two-thirds",
@@ -4597,81 +4672,6 @@
 "Its 24-hour range ran from $0.040 to $0.096. The top was about 4.6 times its all-time low of $0.0206 from December 4.",
 "ZetaChain's own pages give no reason for the move. Its chain stops at block 20,755,000, expected midnight to 1 a.m. ET on December 10, and ZETA moves to Solana 1:1.",
 "Full story, with every source 👇\nhttps://lcinsight.net/news/zeta-hit-0-096-4-6-times-its-record-low-then-fell-29-percent-as-the.html\n#ZetaChain #ZETA"
-]
-},
-{
-"slug": "one-trade-sold-37m-of-cbbtc-another-bought-32-8m-weeth",
-"url": "https://lcinsight.net/news/one-trade-sold-37m-of-cbbtc-another-bought-32-8m-weeth.html",
-"title": "One trade sold $37M of Coinbase's wrapped bitcoin as two wallets bought $32.8M of weETH",
-"dek": "The largest sale on DeepSea's 24-hour shark table for Ethereum was a single $37 million cbBTC trade. The top buy was $32.8 million of weETH, a staked ether token.",
-"category": "Markets",
-"guide": false,
-"hot": true,
-"published": "2026-12-08T01:05:00-05:00",
-"image": "https://lcinsight.net/og/one-trade-sold-37m-of-cbbtc-another-bought-32-8m-weeth.jpg",
-"hashtags": [
-"#DeepSea",
-"#Desea",
-"#CbBTC",
-"#Bitcoin",
-"#Ether"
-],
-"x_thread": [
-"⚡ One trade sold $37M of Coinbase's wrapped bitcoin as two wallets bought $32.8M of weETH\n\nThe largest sale on DeepSea's 24-hour shark table for Ethereum was a single $37 million cbBTC trade. The top buy was $32.8 million of weETH, a staked ether token.",
-"DeepSea's 24-hour table, built at 12:35 a.m. ET on December 8, shows one shark wallet sold $37,000,000 of cbBTC in one trade and bought none.",
-"The same table shows 2 shark wallets bought $32,831,724 of weETH in 2 trades, the top row on its buying list.",
-"The weETH buys are about 3.7 times the $8.8 million of weETH trading CoinGecko counted in the day.",
-"Full story, with every source 👇\nhttps://lcinsight.net/news/one-trade-sold-37m-of-cbbtc-another-bought-32-8m-weeth.html\n#DeepSea #Desea"
-]
-},
-{
-"slug": "one-wallet-made-6008-trades-worth-193m-in-a-day",
-"url": "https://lcinsight.net/news/one-wallet-made-6-008-trades-worth-193-6m-in-a-day-about-one-every-14.html",
-"title": "One wallet made 6,008 trades worth $193.6M in a day, about one every 14 seconds",
-"dek": "Data from DeepSea and CoinGecko shows an unnamed Ethereum wallet trading dozens of tokens around the clock, from $821,893 of WBTC to $35 trades.",
-"category": "Markets",
-"guide": false,
-"hot": true,
-"published": "2026-12-08T01:05:00-05:00",
-"image": "https://lcinsight.net/og/one-wallet-made-6008-trades-worth-193m-in-a-day.jpg",
-"hashtags": [
-"#DeepSea",
-"#Desea",
-"#Sharks",
-"#SmartMoney",
-"#WBTC"
-],
-"x_thread": [
-"⚡ One wallet made 6,008 trades worth $193.6M in a day, about one every 14 seconds\n\nData from DeepSea and CoinGecko shows an unnamed Ethereum wallet trading dozens of tokens around the clock, from $821,893 of WBTC to $35 trades.",
-"DeepSea's 24-hour table, built at 12:35 a.m. ET on December 8, shows one shark wallet on Ethereum bought $89,809,063 and sold $103,755,960 in 6,008 trades.",
-"That is $193.6 million in total, an average of about $32,200 per trade and one trade every 14 seconds.",
-"Its biggest trade between 12:30 and 12:41 a.m. ET was a sale of 17.36 WBTC for $821,893, a price in line with CoinGecko's $47,319.",
-"Full story, with every source 👇\nhttps://lcinsight.net/news/one-wallet-made-6-008-trades-worth-193-6m-in-a-day-about-one-every-14.html\n#DeepSea #Desea"
-]
-},
-{
-"slug": "usdt-supply-fell-785m-in-one-hour-after-four-flat-days",
-"url": "https://lcinsight.net/news/usdts-supply-fell-785-million-in-one-hour-after-four-days-without-a.html",
-"title": "USDT's supply fell 785 million in one hour after four days without a change",
-"dek": "CoinGecko's hourly data shows the largest stablecoin shrinking by 784.7 million tokens on Monday evening, while USDC grew $474 million in a day.",
-"category": "Markets",
-"guide": false,
-"hot": true,
-"published": "2026-12-08T01:05:00-05:00",
-"image": "https://lcinsight.net/og/usdt-supply-fell-785m-in-one-hour-after-four-flat-days.jpg",
-"hashtags": [
-"#USDT",
-"#Tether",
-"#USDC",
-"#Stablecoins",
-"#OnChainData"
-],
-"x_thread": [
-"📉 USDT's supply fell 785 million in one hour after four days without a change\n\nCoinGecko's hourly data shows the largest stablecoin shrinking by 784.7 million tokens on Monday evening, while USDC grew $474 million in a day.",
-"USDT's supply fell from 172.68 billion to 171.89 billion tokens between 6 p.m. and 7 p.m. ET on December 7, CoinGecko's hourly data shows, after about 92 hours without a change.",
-"That was USDT's biggest one-hour change in seven days, larger than the 598.6 million drop on December 3.",
-"USDC's market value rose $474 million to $69.32 billion between 1 a.m. ET on December 7 and 12:41 a.m. ET on December 8.",
-"Full story, with every source 👇\nhttps://lcinsight.net/news/usdts-supply-fell-785-million-in-one-hour-after-four-days-without-a.html\n#USDT #Tether"
 ]
 }
 ]
