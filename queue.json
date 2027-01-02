@@ -618,5 +618,15 @@
    "technique": "Bridge Logic Flaw"
   },
   "found": "2027-01-02T03:54:51Z"
+ },
+ {
+  "id": "trend:skyai:20270102",
+  "kind": "trending",
+  "hint": "SkyAI (SKYAI) trending #3 on CoinGecko, +19.1% 24h",
+  "source": "https://www.coingecko.com/en/coins/skyai",
+  "data": {
+   "ch24": 19.095170257199108
+  },
+  "found": "2027-01-02T04:18:30Z"
  }
 ]
