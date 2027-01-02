@@ -34,8 +34,6 @@
 "_warm:US SEC EDGAR 19b-4": "2026-11-07T03:34:50Z",
 "_warm:US SEC EDGAR 424B": "2026-11-07T03:34:50Z",
 "_warm:US OCC": "2026-11-13T00:51:14Z",
-"trend:river:20261219": "2026-12-19T05:29:58Z",
-"trend:initia:20261219": "2026-12-19T06:08:16Z",
 "trend:bittensor:20261219": "2026-12-19T14:14:28Z",
 "reg:https://www.federalregister.gov/documents/2026/10/23/2026-21706/implementing-the-guiding-and-establishing-national-innovation-for-us-stablecoins-act-for-the": "2026-12-19T14:25:49Z",
 "reg:https://www.federalregister.gov/documents/2026/10/13/2026-20888/regulation-crypto-asset-transactions-and-regulation-crypto-asset-markets": "2026-12-19T14:25:49Z",
@@ -129,7 +127,7 @@
 "trend:magma-finance:20261229": "2026-12-29T01:52:15Z",
 "price:bitway:20261229:up": "2026-12-29T02:03:19Z",
 "trend:impossible-cloud-network-token:20261229": "2026-12-29T05:32:16Z",
-"_btc_h": 982726,
+"_btc_h": 982727,
 "onchain:watch:01b1354042a76fa59d4c8a88fa349326f3b4acee949a847c96e4c3fde861d07a": "2026-12-29T06:06:18Z",
 "onchain:watch:17c5fdeca3b59fe578ba623ec808c9e231df11137475fe4a0b6fe2c26969e74c": "2026-12-29T06:06:18Z",
 "_wat:16X587GLExTNijP1nyE8xGZFvuyg6NX1yR": "Mt. Gox hop|2026-12-29T06:06:18Z",
@@ -142,7 +140,7 @@
 "onchain:watch:8121f19b64e92a075e50dd78289e2882203515a3f2e0b10fdbfa39b48eb9aec7": "2026-12-29T06:06:21Z",
 "_wat:1P57vMf7jXLQQwrN2EXhX2fTap3ciDX5jW": "Mt. Gox hop|2026-12-29T06:06:21Z",
 "_wat:1221cwxoQ7oktzL2VRCKUfFdJXXzn1GkMf": "Mt. Gox hop|2026-12-29T06:06:21Z",
-"_eth_h": 26762895,
+"_eth_h": 26762953,
 "price:magma-finance:20261229:up": "2026-12-29T15:42:52Z",
 "reg:https://www.sec.gov/Archives/edgar/data/2061626/000121390026133267/0001213900-26-133267-index.htm": "2026-12-29T15:43:49Z",
 "onchain:watch:6de52cccff5bbdfdbaf3a6bc4a9c04c007242bb6146922c9a62eb7276eb3a0b0": "2026-12-29T15:44:13Z",
@@ -230,5 +228,7 @@
 "trend:magma-finance:20270102": "2027-01-02T02:55:54Z",
 "hack:Relay:1798761600": "2027-01-02T03:54:51Z",
 "trend:skyai:20270102": "2027-01-02T04:18:30Z",
-"trend:avantis:20270102": "2027-01-02T05:17:48Z"
+"trend:avantis:20270102": "2027-01-02T05:17:48Z",
+"price:magma-finance:20270102:up": "2027-01-02T07:05:09Z",
+"onchain:btc:5f9835bf73f4593246dc1b7ef6c2b3ea0a0f997b60f3d1edc7141b90c1235cba": "2027-01-02T07:06:26Z"
 }
